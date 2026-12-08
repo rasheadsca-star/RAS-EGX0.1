@@ -1,12 +1,12 @@
 {
   "ok": true,
   "engine": "v10_0_mubasher_alternative_sources_loop",
-  "generatedAt": "2026-12-08T20:35:08.007Z",
+  "generatedAt": "2026-12-08T23:36:34.812Z",
   "summary": {
     "sources": 6,
     "sourcesOk": 5,
-    "currentSourcesOk": 1,
-    "staleFallbackSources": 4,
+    "currentSourcesOk": 0,
+    "staleFallbackSources": 5,
     "totalRows": 944,
     "uniqueSymbols": 222
   },
@@ -71,9 +71,9 @@
       "ok": false,
       "currentRunOk": false,
       "staleFallback": false,
-      "httpStatus": 404,
+      "httpStatus": 429,
       "count": 0,
-      "error": "no rows parsed; status 404",
+      "error": "no rows parsed; status 429",
       "attempt": 1
     },
     {
@@ -82,11 +82,11 @@
       "title": "Mubasher EGX Price Board",
       "url": "https://www.mubasher.info/markets/EGX",
       "ok": true,
-      "currentRunOk": true,
-      "staleFallback": false,
+      "currentRunOk": false,
+      "staleFallback": true,
       "httpStatus": 200,
       "count": 24,
-      "error": "",
+      "error": "current source unavailable; preserved last good rows",
       "attempt": 1
     }
   ],
@@ -166,7 +166,7 @@
       "symbol": "ABUK",
       "name": "أبو قير للأسمدة",
       "sourceCount": 4,
-      "currentExternalSourceCount": 1,
+      "currentExternalSourceCount": 0,
       "sources": {
         "volume": {
           "sourceId": "mubasherVolume",
@@ -234,8 +234,8 @@
         "priceBoard": {
           "sourceId": "mubasherPrices",
           "title": "Mubasher EGX Price Board",
-          "currentRunOk": true,
-          "staleFallback": false,
+          "currentRunOk": false,
+          "staleFallback": true,
           "row": {
             "symbol": "ABUK",
             "sourceId": "mubasherPrices",
@@ -1605,7 +1605,7 @@
       "symbol": "ARCC",
       "name": "العربية للأسمنت",
       "sourceCount": 4,
-      "currentExternalSourceCount": 1,
+      "currentExternalSourceCount": 0,
       "sources": {
         "volume": {
           "sourceId": "mubasherVolume",
@@ -1673,8 +1673,8 @@
         "priceBoard": {
           "sourceId": "mubasherPrices",
           "title": "Mubasher EGX Price Board",
-          "currentRunOk": true,
-          "staleFallback": false,
+          "currentRunOk": false,
+          "staleFallback": true,
           "row": {
             "symbol": "ARCC",
             "sourceId": "mubasherPrices",
@@ -3284,7 +3284,7 @@
       "symbol": "COMI",
       "name": "البنك التجاري الدولي",
       "sourceCount": 4,
-      "currentExternalSourceCount": 1,
+      "currentExternalSourceCount": 0,
       "sources": {
         "volume": {
           "sourceId": "mubasherVolume",
@@ -3352,8 +3352,8 @@
         "priceBoard": {
           "sourceId": "mubasherPrices",
           "title": "Mubasher EGX Price Board",
-          "currentRunOk": true,
-          "staleFallback": false,
+          "currentRunOk": false,
+          "staleFallback": true,
           "row": {
             "symbol": "COMI",
             "sourceId": "mubasherPrices",
@@ -3898,7 +3898,7 @@
       "symbol": "DEIN",
       "name": "دلتا للتأمين",
       "sourceCount": 2,
-      "currentExternalSourceCount": 1,
+      "currentExternalSourceCount": 0,
       "sources": {
         "supportResistance": {
           "sourceId": "mubasherSupportResistance",
@@ -3922,8 +3922,8 @@
         "priceBoard": {
           "sourceId": "mubasherPrices",
           "title": "Mubasher EGX Price Board",
-          "currentRunOk": true,
-          "staleFallback": false,
+          "currentRunOk": false,
+          "staleFallback": true,
           "row": {
             "symbol": "DEIN",
             "sourceId": "mubasherPrices",
@@ -7166,7 +7166,7 @@
       "symbol": "GTWL",
       "name": "جولدن تكس",
       "sourceCount": 4,
-      "currentExternalSourceCount": 1,
+      "currentExternalSourceCount": 0,
       "sources": {
         "volume": {
           "sourceId": "mubasherVolume",
@@ -7234,8 +7234,8 @@
         "priceBoard": {
           "sourceId": "mubasherPrices",
           "title": "Mubasher EGX Price Board",
-          "currentRunOk": true,
-          "staleFallback": false,
+          "currentRunOk": false,
+          "staleFallback": true,
           "row": {
             "symbol": "GTWL",
             "sourceId": "mubasherPrices",
@@ -7682,7 +7682,7 @@
       "symbol": "INFI",
       "name": "الإسماعيلية الوطنية للصناعات الغذائية",
       "sourceCount": 4,
-      "currentExternalSourceCount": 1,
+      "currentExternalSourceCount": 0,
       "sources": {
         "volume": {
           "sourceId": "mubasherVolume",
@@ -7750,8 +7750,8 @@
         "priceBoard": {
           "sourceId": "mubasherPrices",
           "title": "Mubasher EGX Price Board",
-          "currentRunOk": true,
-          "staleFallback": false,
+          "currentRunOk": false,
+          "staleFallback": true,
           "row": {
             "symbol": "INFI",
             "sourceId": "mubasherPrices",
@@ -9077,7 +9077,7 @@
       "symbol": "MFPC",
       "name": "موبكو",
       "sourceCount": 4,
-      "currentExternalSourceCount": 1,
+      "currentExternalSourceCount": 0,
       "sources": {
         "volume": {
           "sourceId": "mubasherVolume",
@@ -9145,8 +9145,8 @@
         "priceBoard": {
           "sourceId": "mubasherPrices",
           "title": "Mubasher EGX Price Board",
-          "currentRunOk": true,
-          "staleFallback": false,
+          "currentRunOk": false,
+          "staleFallback": true,
           "row": {
             "symbol": "MFPC",
             "sourceId": "mubasherPrices",
@@ -12291,7 +12291,7 @@
       "symbol": "RREI",
       "name": "العربية للاستثمارات العقارية",
       "sourceCount": 4,
-      "currentExternalSourceCount": 1,
+      "currentExternalSourceCount": 0,
       "sources": {
         "volume": {
           "sourceId": "mubasherVolume",
@@ -12359,8 +12359,8 @@
         "priceBoard": {
           "sourceId": "mubasherPrices",
           "title": "Mubasher EGX Price Board",
-          "currentRunOk": true,
-          "staleFallback": false,
+          "currentRunOk": false,
+          "staleFallback": true,
           "row": {
             "symbol": "RREI",
             "sourceId": "mubasherPrices",
@@ -13189,7 +13189,7 @@
       "symbol": "SPIN",
       "name": "سبينالكس",
       "sourceCount": 4,
-      "currentExternalSourceCount": 1,
+      "currentExternalSourceCount": 0,
       "sources": {
         "volume": {
           "sourceId": "mubasherVolume",
@@ -13257,8 +13257,8 @@
         "priceBoard": {
           "sourceId": "mubasherPrices",
           "title": "Mubasher EGX Price Board",
-          "currentRunOk": true,
-          "staleFallback": false,
+          "currentRunOk": false,
+          "staleFallback": true,
           "row": {
             "symbol": "SPIN",
             "sourceId": "mubasherPrices",
@@ -14628,7 +14628,7 @@
       "symbol": "ZEOT",
       "name": "الزيوت المستخلصة",
       "sourceCount": 4,
-      "currentExternalSourceCount": 1,
+      "currentExternalSourceCount": 0,
       "sources": {
         "volume": {
           "sourceId": "mubasherVolume",
@@ -14696,8 +14696,8 @@
         "priceBoard": {
           "sourceId": "mubasherPrices",
           "title": "Mubasher EGX Price Board",
-          "currentRunOk": true,
-          "staleFallback": false,
+          "currentRunOk": false,
+          "staleFallback": true,
           "row": {
             "symbol": "ZEOT",
             "sourceId": "mubasherPrices",
