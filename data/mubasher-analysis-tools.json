@@ -1,13 +1,13 @@
 {
   "ok": true,
   "engine": "v10_0_mubasher_alternative_sources_loop",
-  "generatedAt": "2026-12-08T23:36:34.812Z",
+  "generatedAt": "2026-12-09T23:32:02.807Z",
   "summary": {
     "sources": 6,
     "sourcesOk": 5,
-    "currentSourcesOk": 0,
-    "staleFallbackSources": 5,
-    "totalRows": 944,
+    "currentSourcesOk": 1,
+    "staleFallbackSources": 4,
+    "totalRows": 943,
     "uniqueSymbols": 222
   },
   "sources": [
@@ -71,9 +71,9 @@
       "ok": false,
       "currentRunOk": false,
       "staleFallback": false,
-      "httpStatus": 429,
+      "httpStatus": 404,
       "count": 0,
-      "error": "no rows parsed; status 429",
+      "error": "no rows parsed; status 404",
       "attempt": 1
     },
     {
@@ -82,11 +82,11 @@
       "title": "Mubasher EGX Price Board",
       "url": "https://www.mubasher.info/markets/EGX",
       "ok": true,
-      "currentRunOk": false,
-      "staleFallback": true,
+      "currentRunOk": true,
+      "staleFallback": false,
       "httpStatus": 200,
-      "count": 24,
-      "error": "current source unavailable; preserved last good rows",
+      "count": 23,
+      "error": "",
       "attempt": 1
     }
   ],
@@ -165,7 +165,7 @@
     {
       "symbol": "ABUK",
       "name": "أبو قير للأسمدة",
-      "sourceCount": 4,
+      "sourceCount": 3,
       "currentExternalSourceCount": 0,
       "sources": {
         "volume": {
@@ -228,25 +228,6 @@
             ],
             "numeric": [],
             "rowText": "ABUK/support-resistance','within",
-            "fallback": true
-          }
-        },
-        "priceBoard": {
-          "sourceId": "mubasherPrices",
-          "title": "Mubasher EGX Price Board",
-          "currentRunOk": false,
-          "staleFallback": true,
-          "row": {
-            "symbol": "ABUK",
-            "sourceId": "mubasherPrices",
-            "group": "priceBoard",
-            "rowIndex": 11,
-            "name": "ABUK",
-            "cells": [
-              "ABUK\",\""
-            ],
-            "numeric": [],
-            "rowText": "ABUK\",\"",
             "fallback": true
           }
         }
@@ -965,8 +946,8 @@
     {
       "symbol": "AJWA",
       "name": "أجواء للصناعات الغذائية",
-      "sourceCount": 3,
-      "currentExternalSourceCount": 0,
+      "sourceCount": 4,
+      "currentExternalSourceCount": 1,
       "sources": {
         "volume": {
           "sourceId": "mubasherVolume",
@@ -1028,6 +1009,25 @@
             ],
             "numeric": [],
             "rowText": "AJWA/support-resistance','within",
+            "fallback": true
+          }
+        },
+        "priceBoard": {
+          "sourceId": "mubasherPrices",
+          "title": "Mubasher EGX Price Board",
+          "currentRunOk": true,
+          "staleFallback": false,
+          "row": {
+            "symbol": "AJWA",
+            "sourceId": "mubasherPrices",
+            "group": "priceBoard",
+            "rowIndex": 23,
+            "name": "AJWA",
+            "cells": [
+              "AJWA\",\"sector"
+            ],
+            "numeric": [],
+            "rowText": "AJWA\",\"sector",
             "fallback": true
           }
         }
@@ -1605,7 +1605,7 @@
       "symbol": "ARCC",
       "name": "العربية للأسمنت",
       "sourceCount": 4,
-      "currentExternalSourceCount": 0,
+      "currentExternalSourceCount": 1,
       "sources": {
         "volume": {
           "sourceId": "mubasherVolume",
@@ -1673,13 +1673,13 @@
         "priceBoard": {
           "sourceId": "mubasherPrices",
           "title": "Mubasher EGX Price Board",
-          "currentRunOk": false,
-          "staleFallback": true,
+          "currentRunOk": true,
+          "staleFallback": false,
           "row": {
             "symbol": "ARCC",
             "sourceId": "mubasherPrices",
             "group": "priceBoard",
-            "rowIndex": 14,
+            "rowIndex": 13,
             "name": "ARCC",
             "cells": [
               "ARCC\"],\"source\":\"مباشر\",\"created"
@@ -3070,8 +3070,8 @@
     {
       "symbol": "CIRA",
       "name": "القاهرة للاستثمار والتنمية العقارية",
-      "sourceCount": 3,
-      "currentExternalSourceCount": 0,
+      "sourceCount": 4,
+      "currentExternalSourceCount": 1,
       "sources": {
         "volume": {
           "sourceId": "mubasherVolume",
@@ -3133,6 +3133,25 @@
             ],
             "numeric": [],
             "rowText": "CIRA/support-resistance','within",
+            "fallback": true
+          }
+        },
+        "priceBoard": {
+          "sourceId": "mubasherPrices",
+          "title": "Mubasher EGX Price Board",
+          "currentRunOk": true,
+          "staleFallback": false,
+          "row": {
+            "symbol": "CIRA",
+            "sourceId": "mubasherPrices",
+            "group": "priceBoard",
+            "rowIndex": 17,
+            "name": "CIRA",
+            "cells": [
+              "CIRA\",\"sector"
+            ],
+            "numeric": [],
+            "rowText": "CIRA\",\"sector",
             "fallback": true
           }
         }
@@ -3284,7 +3303,7 @@
       "symbol": "COMI",
       "name": "البنك التجاري الدولي",
       "sourceCount": 4,
-      "currentExternalSourceCount": 0,
+      "currentExternalSourceCount": 1,
       "sources": {
         "volume": {
           "sourceId": "mubasherVolume",
@@ -3352,13 +3371,13 @@
         "priceBoard": {
           "sourceId": "mubasherPrices",
           "title": "Mubasher EGX Price Board",
-          "currentRunOk": false,
-          "staleFallback": true,
+          "currentRunOk": true,
+          "staleFallback": false,
           "row": {
             "symbol": "COMI",
             "sourceId": "mubasherPrices",
             "group": "priceBoard",
-            "rowIndex": 13,
+            "rowIndex": 11,
             "name": "COMI",
             "cells": [
               "COMI\"],\"source\":\"مباشر\",\"created"
@@ -3897,7 +3916,7 @@
     {
       "symbol": "DEIN",
       "name": "دلتا للتأمين",
-      "sourceCount": 2,
+      "sourceCount": 1,
       "currentExternalSourceCount": 0,
       "sources": {
         "supportResistance": {
@@ -3916,25 +3935,6 @@
             ],
             "numeric": [],
             "rowText": "DEIN/support-resistance','within",
-            "fallback": true
-          }
-        },
-        "priceBoard": {
-          "sourceId": "mubasherPrices",
-          "title": "Mubasher EGX Price Board",
-          "currentRunOk": false,
-          "staleFallback": true,
-          "row": {
-            "symbol": "DEIN",
-            "sourceId": "mubasherPrices",
-            "group": "priceBoard",
-            "rowIndex": 20,
-            "name": "DEIN",
-            "cells": [
-              "DEIN\",\"sector"
-            ],
-            "numeric": [],
-            "rowText": "DEIN\",\"sector",
             "fallback": true
           }
         }
@@ -4148,6 +4148,77 @@
             ],
             "numeric": [],
             "rowText": "DSCW/support-resistance','within",
+            "fallback": true
+          }
+        }
+      }
+    },
+    {
+      "symbol": "DTPP",
+      "name": "دلتا للطباعة والتغليف",
+      "sourceCount": 3,
+      "currentExternalSourceCount": 0,
+      "sources": {
+        "volume": {
+          "sourceId": "mubasherVolume",
+          "title": "Mubasher Volume Monitor",
+          "currentRunOk": false,
+          "staleFallback": true,
+          "row": {
+            "symbol": "DTPP",
+            "sourceId": "mubasherVolume",
+            "group": "volume",
+            "rowIndex": 115,
+            "name": "DTPP",
+            "cells": [
+              "DTPP','volume':3028042,'week"
+            ],
+            "numeric": [
+              {
+                "raw": "3028042",
+                "value": 3028042,
+                "isPercent": false
+              }
+            ],
+            "rowText": "DTPP','volume':3028042,'week",
+            "fallback": true
+          }
+        },
+        "liquidity": {
+          "sourceId": "mubasherLiquidity",
+          "title": "Mubasher Liquidity Monitor",
+          "currentRunOk": false,
+          "staleFallback": true,
+          "row": {
+            "symbol": "DTPP",
+            "sourceId": "mubasherLiquidity",
+            "group": "liquidity",
+            "rowIndex": 10,
+            "name": "DTPP",
+            "cells": [
+              "DTPP'},{'change"
+            ],
+            "numeric": [],
+            "rowText": "DTPP'},{'change",
+            "fallback": true
+          }
+        },
+        "supportResistance": {
+          "sourceId": "mubasherSupportResistance",
+          "title": "Mubasher Support & Resistance",
+          "currentRunOk": false,
+          "staleFallback": true,
+          "row": {
+            "symbol": "DTPP",
+            "sourceId": "mubasherSupportResistance",
+            "group": "supportResistance",
+            "rowIndex": 126,
+            "name": "DTPP",
+            "cells": [
+              "DTPP/support-resistance','within"
+            ],
+            "numeric": [],
+            "rowText": "DTPP/support-resistance','within",
             "fallback": true
           }
         }
@@ -7166,7 +7237,7 @@
       "symbol": "GTWL",
       "name": "جولدن تكس",
       "sourceCount": 4,
-      "currentExternalSourceCount": 0,
+      "currentExternalSourceCount": 1,
       "sources": {
         "volume": {
           "sourceId": "mubasherVolume",
@@ -7234,8 +7305,8 @@
         "priceBoard": {
           "sourceId": "mubasherPrices",
           "title": "Mubasher EGX Price Board",
-          "currentRunOk": false,
-          "staleFallback": true,
+          "currentRunOk": true,
+          "staleFallback": false,
           "row": {
             "symbol": "GTWL",
             "sourceId": "mubasherPrices",
@@ -7681,7 +7752,7 @@
     {
       "symbol": "INFI",
       "name": "الإسماعيلية الوطنية للصناعات الغذائية",
-      "sourceCount": 4,
+      "sourceCount": 3,
       "currentExternalSourceCount": 0,
       "sources": {
         "volume": {
@@ -7744,25 +7815,6 @@
             ],
             "numeric": [],
             "rowText": "INFI/support-resistance','within",
-            "fallback": true
-          }
-        },
-        "priceBoard": {
-          "sourceId": "mubasherPrices",
-          "title": "Mubasher EGX Price Board",
-          "currentRunOk": false,
-          "staleFallback": true,
-          "row": {
-            "symbol": "INFI",
-            "sourceId": "mubasherPrices",
-            "group": "priceBoard",
-            "rowIndex": 22,
-            "name": "INFI",
-            "cells": [
-              "INFI\",\"sector"
-            ],
-            "numeric": [],
-            "rowText": "INFI\",\"sector",
             "fallback": true
           }
         }
@@ -8126,8 +8178,8 @@
     {
       "symbol": "KABO",
       "name": "كابو",
-      "sourceCount": 3,
-      "currentExternalSourceCount": 0,
+      "sourceCount": 4,
+      "currentExternalSourceCount": 1,
       "sources": {
         "volume": {
           "sourceId": "mubasherVolume",
@@ -8189,6 +8241,96 @@
             ],
             "numeric": [],
             "rowText": "KABO/support-resistance','within",
+            "fallback": true
+          }
+        },
+        "priceBoard": {
+          "sourceId": "mubasherPrices",
+          "title": "Mubasher EGX Price Board",
+          "currentRunOk": true,
+          "staleFallback": false,
+          "row": {
+            "symbol": "KABO",
+            "sourceId": "mubasherPrices",
+            "group": "priceBoard",
+            "rowIndex": 19,
+            "name": "KABO",
+            "cells": [
+              "KABO\",\"sector"
+            ],
+            "numeric": [],
+            "rowText": "KABO\",\"sector",
+            "fallback": true
+          }
+        }
+      }
+    },
+    {
+      "symbol": "KORA",
+      "name": "قرة للطاقة",
+      "sourceCount": 3,
+      "currentExternalSourceCount": 0,
+      "sources": {
+        "volume": {
+          "sourceId": "mubasherVolume",
+          "title": "Mubasher Volume Monitor",
+          "currentRunOk": false,
+          "staleFallback": true,
+          "row": {
+            "symbol": "KORA",
+            "sourceId": "mubasherVolume",
+            "group": "volume",
+            "rowIndex": 207,
+            "name": "KORA",
+            "cells": [
+              "KORA','volume':195518805,'week"
+            ],
+            "numeric": [
+              {
+                "raw": "195518805",
+                "value": 195518805,
+                "isPercent": false
+              }
+            ],
+            "rowText": "KORA','volume':195518805,'week",
+            "fallback": true
+          }
+        },
+        "liquidity": {
+          "sourceId": "mubasherLiquidity",
+          "title": "Mubasher Liquidity Monitor",
+          "currentRunOk": false,
+          "staleFallback": true,
+          "row": {
+            "symbol": "KORA",
+            "sourceId": "mubasherLiquidity",
+            "group": "liquidity",
+            "rowIndex": 4,
+            "name": "KORA",
+            "cells": [
+              "KORA'},{'change"
+            ],
+            "numeric": [],
+            "rowText": "KORA'},{'change",
+            "fallback": true
+          }
+        },
+        "supportResistance": {
+          "sourceId": "mubasherSupportResistance",
+          "title": "Mubasher Support & Resistance",
+          "currentRunOk": false,
+          "staleFallback": true,
+          "row": {
+            "symbol": "KORA",
+            "sourceId": "mubasherSupportResistance",
+            "group": "supportResistance",
+            "rowIndex": 40,
+            "name": "KORA",
+            "cells": [
+              "KORA/support-resistance','within"
+            ],
+            "numeric": [],
+            "rowText": "KORA/support-resistance','within",
             "fallback": true
           }
         }
@@ -8623,8 +8765,8 @@
     {
       "symbol": "MASR",
       "name": "مدينة مصر للإسكان والتعمير",
-      "sourceCount": 3,
-      "currentExternalSourceCount": 0,
+      "sourceCount": 4,
+      "currentExternalSourceCount": 1,
       "sources": {
         "volume": {
           "sourceId": "mubasherVolume",
@@ -8686,6 +8828,25 @@
             ],
             "numeric": [],
             "rowText": "MASR/support-resistance','within",
+            "fallback": true
+          }
+        },
+        "priceBoard": {
+          "sourceId": "mubasherPrices",
+          "title": "Mubasher EGX Price Board",
+          "currentRunOk": true,
+          "staleFallback": false,
+          "row": {
+            "symbol": "MASR",
+            "sourceId": "mubasherPrices",
+            "group": "priceBoard",
+            "rowIndex": 21,
+            "name": "MASR",
+            "cells": [
+              "MASR\",\"sector"
+            ],
+            "numeric": [],
+            "rowText": "MASR\",\"sector",
             "fallback": true
           }
         }
@@ -9076,7 +9237,7 @@
     {
       "symbol": "MFPC",
       "name": "موبكو",
-      "sourceCount": 4,
+      "sourceCount": 3,
       "currentExternalSourceCount": 0,
       "sources": {
         "volume": {
@@ -9139,25 +9300,6 @@
             ],
             "numeric": [],
             "rowText": "MFPC/support-resistance','within",
-            "fallback": true
-          }
-        },
-        "priceBoard": {
-          "sourceId": "mubasherPrices",
-          "title": "Mubasher EGX Price Board",
-          "currentRunOk": false,
-          "staleFallback": true,
-          "row": {
-            "symbol": "MFPC",
-            "sourceId": "mubasherPrices",
-            "group": "priceBoard",
-            "rowIndex": 12,
-            "name": "MFPC",
-            "cells": [
-              "MFPC\"],\"source\":\"مباشر\",\"created"
-            ],
-            "numeric": [],
-            "rowText": "MFPC\"],\"source\":\"مباشر\",\"created",
             "fallback": true
           }
         }
@@ -9229,6 +9371,77 @@
             ],
             "numeric": [],
             "rowText": "MFSC/support-resistance','within",
+            "fallback": true
+          }
+        }
+      }
+    },
+    {
+      "symbol": "MHOT",
+      "name": "مصر للفنادق",
+      "sourceCount": 3,
+      "currentExternalSourceCount": 0,
+      "sources": {
+        "volume": {
+          "sourceId": "mubasherVolume",
+          "title": "Mubasher Volume Monitor",
+          "currentRunOk": false,
+          "staleFallback": true,
+          "row": {
+            "symbol": "MHOT",
+            "sourceId": "mubasherVolume",
+            "group": "volume",
+            "rowIndex": 29,
+            "name": "MHOT",
+            "cells": [
+              "MHOT','volume':739418,'week"
+            ],
+            "numeric": [
+              {
+                "raw": "739418",
+                "value": 739418,
+                "isPercent": false
+              }
+            ],
+            "rowText": "MHOT','volume':739418,'week",
+            "fallback": true
+          }
+        },
+        "liquidity": {
+          "sourceId": "mubasherLiquidity",
+          "title": "Mubasher Liquidity Monitor",
+          "currentRunOk": false,
+          "staleFallback": true,
+          "row": {
+            "symbol": "MHOT",
+            "sourceId": "mubasherLiquidity",
+            "group": "liquidity",
+            "rowIndex": 125,
+            "name": "MHOT",
+            "cells": [
+              "MHOT'},{'change"
+            ],
+            "numeric": [],
+            "rowText": "MHOT'},{'change",
+            "fallback": true
+          }
+        },
+        "supportResistance": {
+          "sourceId": "mubasherSupportResistance",
+          "title": "Mubasher Support & Resistance",
+          "currentRunOk": false,
+          "staleFallback": true,
+          "row": {
+            "symbol": "MHOT",
+            "sourceId": "mubasherSupportResistance",
+            "group": "supportResistance",
+            "rowIndex": 26,
+            "name": "MHOT",
+            "cells": [
+              "MHOT/support-resistance','within"
+            ],
+            "numeric": [],
+            "rowText": "MHOT/support-resistance','within",
             "fallback": true
           }
         }
@@ -10797,6 +11010,77 @@
       }
     },
     {
+      "symbol": "OCPH",
+      "name": "أكتوبر فارما",
+      "sourceCount": 3,
+      "currentExternalSourceCount": 0,
+      "sources": {
+        "volume": {
+          "sourceId": "mubasherVolume",
+          "title": "Mubasher Volume Monitor",
+          "currentRunOk": false,
+          "staleFallback": true,
+          "row": {
+            "symbol": "OCPH",
+            "sourceId": "mubasherVolume",
+            "group": "volume",
+            "rowIndex": 53,
+            "name": "OCPH",
+            "cells": [
+              "OCPH','volume':27476,'week"
+            ],
+            "numeric": [
+              {
+                "raw": "27476",
+                "value": 27476,
+                "isPercent": false
+              }
+            ],
+            "rowText": "OCPH','volume':27476,'week",
+            "fallback": true
+          }
+        },
+        "liquidity": {
+          "sourceId": "mubasherLiquidity",
+          "title": "Mubasher Liquidity Monitor",
+          "currentRunOk": false,
+          "staleFallback": true,
+          "row": {
+            "symbol": "OCPH",
+            "sourceId": "mubasherLiquidity",
+            "group": "liquidity",
+            "rowIndex": 150,
+            "name": "OCPH",
+            "cells": [
+              "OCPH'},{'change"
+            ],
+            "numeric": [],
+            "rowText": "OCPH'},{'change",
+            "fallback": true
+          }
+        },
+        "supportResistance": {
+          "sourceId": "mubasherSupportResistance",
+          "title": "Mubasher Support & Resistance",
+          "currentRunOk": false,
+          "staleFallback": true,
+          "row": {
+            "symbol": "OCPH",
+            "sourceId": "mubasherSupportResistance",
+            "group": "supportResistance",
+            "rowIndex": 70,
+            "name": "OCPH",
+            "cells": [
+              "OCPH/support-resistance','within"
+            ],
+            "numeric": [],
+            "rowText": "OCPH/support-resistance','within",
+            "fallback": true
+          }
+        }
+      }
+    },
+    {
       "symbol": "ODIN",
       "name": "أودن للاستثمارات",
       "sourceCount": 3,
@@ -12290,7 +12574,7 @@
     {
       "symbol": "RREI",
       "name": "العربية للاستثمارات العقارية",
-      "sourceCount": 4,
+      "sourceCount": 3,
       "currentExternalSourceCount": 0,
       "sources": {
         "volume": {
@@ -12353,25 +12637,6 @@
             ],
             "numeric": [],
             "rowText": "RREI/support-resistance','within",
-            "fallback": true
-          }
-        },
-        "priceBoard": {
-          "sourceId": "mubasherPrices",
-          "title": "Mubasher EGX Price Board",
-          "currentRunOk": false,
-          "staleFallback": true,
-          "row": {
-            "symbol": "RREI",
-            "sourceId": "mubasherPrices",
-            "group": "priceBoard",
-            "rowIndex": 18,
-            "name": "RREI",
-            "cells": [
-              "RREI\",\"sector"
-            ],
-            "numeric": [],
-            "rowText": "RREI\",\"sector",
             "fallback": true
           }
         }
@@ -13188,7 +13453,7 @@
     {
       "symbol": "SPIN",
       "name": "سبينالكس",
-      "sourceCount": 4,
+      "sourceCount": 3,
       "currentExternalSourceCount": 0,
       "sources": {
         "volume": {
@@ -13251,25 +13516,6 @@
             ],
             "numeric": [],
             "rowText": "SPIN/support-resistance','within",
-            "fallback": true
-          }
-        },
-        "priceBoard": {
-          "sourceId": "mubasherPrices",
-          "title": "Mubasher EGX Price Board",
-          "currentRunOk": false,
-          "staleFallback": true,
-          "row": {
-            "symbol": "SPIN",
-            "sourceId": "mubasherPrices",
-            "group": "priceBoard",
-            "rowIndex": 24,
-            "name": "SPIN",
-            "cells": [
-              "SPIN\",\"sector"
-            ],
-            "numeric": [],
-            "rowText": "SPIN\",\"sector",
             "fallback": true
           }
         }
@@ -13909,6 +14155,77 @@
             ],
             "numeric": [],
             "rowText": "TRTO/support-resistance','within",
+            "fallback": true
+          }
+        }
+      }
+    },
+    {
+      "symbol": "TYCN",
+      "name": "تايكون القابضة",
+      "sourceCount": 3,
+      "currentExternalSourceCount": 0,
+      "sources": {
+        "volume": {
+          "sourceId": "mubasherVolume",
+          "title": "Mubasher Volume Monitor",
+          "currentRunOk": false,
+          "staleFallback": true,
+          "row": {
+            "symbol": "TYCN",
+            "sourceId": "mubasherVolume",
+            "group": "volume",
+            "rowIndex": 119,
+            "name": "TYCN",
+            "cells": [
+              "TYCN','volume':2155707,'week"
+            ],
+            "numeric": [
+              {
+                "raw": "2155707",
+                "value": 2155707,
+                "isPercent": false
+              }
+            ],
+            "rowText": "TYCN','volume':2155707,'week",
+            "fallback": true
+          }
+        },
+        "liquidity": {
+          "sourceId": "mubasherLiquidity",
+          "title": "Mubasher Liquidity Monitor",
+          "currentRunOk": false,
+          "staleFallback": true,
+          "row": {
+            "symbol": "TYCN",
+            "sourceId": "mubasherLiquidity",
+            "group": "liquidity",
+            "rowIndex": 65,
+            "name": "TYCN",
+            "cells": [
+              "TYCN'},{'change"
+            ],
+            "numeric": [],
+            "rowText": "TYCN'},{'change",
+            "fallback": true
+          }
+        },
+        "supportResistance": {
+          "sourceId": "mubasherSupportResistance",
+          "title": "Mubasher Support & Resistance",
+          "currentRunOk": false,
+          "staleFallback": true,
+          "row": {
+            "symbol": "TYCN",
+            "sourceId": "mubasherSupportResistance",
+            "group": "supportResistance",
+            "rowIndex": 90,
+            "name": "TYCN",
+            "cells": [
+              "TYCN/support-resistance','within"
+            ],
+            "numeric": [],
+            "rowText": "TYCN/support-resistance','within",
             "fallback": true
           }
         }
@@ -14627,7 +14944,7 @@
     {
       "symbol": "ZEOT",
       "name": "الزيوت المستخلصة",
-      "sourceCount": 4,
+      "sourceCount": 3,
       "currentExternalSourceCount": 0,
       "sources": {
         "volume": {
@@ -14690,25 +15007,6 @@
             ],
             "numeric": [],
             "rowText": "ZEOT/support-resistance','within",
-            "fallback": true
-          }
-        },
-        "priceBoard": {
-          "sourceId": "mubasherPrices",
-          "title": "Mubasher EGX Price Board",
-          "currentRunOk": false,
-          "staleFallback": true,
-          "row": {
-            "symbol": "ZEOT",
-            "sourceId": "mubasherPrices",
-            "group": "priceBoard",
-            "rowIndex": 16,
-            "name": "ZEOT",
-            "cells": [
-              "ZEOT\",\"sector"
-            ],
-            "numeric": [],
-            "rowText": "ZEOT\",\"sector",
             "fallback": true
           }
         }
@@ -14780,361 +15078,6 @@
             ],
             "numeric": [],
             "rowText": "ZMID/support-resistance','within",
-            "fallback": true
-          }
-        }
-      }
-    },
-    {
-      "symbol": "DTPP",
-      "name": "دلتا للطباعة والتغليف",
-      "sourceCount": 3,
-      "currentExternalSourceCount": 0,
-      "sources": {
-        "volume": {
-          "sourceId": "mubasherVolume",
-          "title": "Mubasher Volume Monitor",
-          "currentRunOk": false,
-          "staleFallback": true,
-          "row": {
-            "symbol": "DTPP",
-            "sourceId": "mubasherVolume",
-            "group": "volume",
-            "rowIndex": 115,
-            "name": "DTPP",
-            "cells": [
-              "DTPP','volume':3028042,'week"
-            ],
-            "numeric": [
-              {
-                "raw": "3028042",
-                "value": 3028042,
-                "isPercent": false
-              }
-            ],
-            "rowText": "DTPP','volume':3028042,'week",
-            "fallback": true
-          }
-        },
-        "liquidity": {
-          "sourceId": "mubasherLiquidity",
-          "title": "Mubasher Liquidity Monitor",
-          "currentRunOk": false,
-          "staleFallback": true,
-          "row": {
-            "symbol": "DTPP",
-            "sourceId": "mubasherLiquidity",
-            "group": "liquidity",
-            "rowIndex": 10,
-            "name": "DTPP",
-            "cells": [
-              "DTPP'},{'change"
-            ],
-            "numeric": [],
-            "rowText": "DTPP'},{'change",
-            "fallback": true
-          }
-        },
-        "supportResistance": {
-          "sourceId": "mubasherSupportResistance",
-          "title": "Mubasher Support & Resistance",
-          "currentRunOk": false,
-          "staleFallback": true,
-          "row": {
-            "symbol": "DTPP",
-            "sourceId": "mubasherSupportResistance",
-            "group": "supportResistance",
-            "rowIndex": 126,
-            "name": "DTPP",
-            "cells": [
-              "DTPP/support-resistance','within"
-            ],
-            "numeric": [],
-            "rowText": "DTPP/support-resistance','within",
-            "fallback": true
-          }
-        }
-      }
-    },
-    {
-      "symbol": "KORA",
-      "name": "قرة للطاقة",
-      "sourceCount": 3,
-      "currentExternalSourceCount": 0,
-      "sources": {
-        "volume": {
-          "sourceId": "mubasherVolume",
-          "title": "Mubasher Volume Monitor",
-          "currentRunOk": false,
-          "staleFallback": true,
-          "row": {
-            "symbol": "KORA",
-            "sourceId": "mubasherVolume",
-            "group": "volume",
-            "rowIndex": 207,
-            "name": "KORA",
-            "cells": [
-              "KORA','volume':195518805,'week"
-            ],
-            "numeric": [
-              {
-                "raw": "195518805",
-                "value": 195518805,
-                "isPercent": false
-              }
-            ],
-            "rowText": "KORA','volume':195518805,'week",
-            "fallback": true
-          }
-        },
-        "liquidity": {
-          "sourceId": "mubasherLiquidity",
-          "title": "Mubasher Liquidity Monitor",
-          "currentRunOk": false,
-          "staleFallback": true,
-          "row": {
-            "symbol": "KORA",
-            "sourceId": "mubasherLiquidity",
-            "group": "liquidity",
-            "rowIndex": 4,
-            "name": "KORA",
-            "cells": [
-              "KORA'},{'change"
-            ],
-            "numeric": [],
-            "rowText": "KORA'},{'change",
-            "fallback": true
-          }
-        },
-        "supportResistance": {
-          "sourceId": "mubasherSupportResistance",
-          "title": "Mubasher Support & Resistance",
-          "currentRunOk": false,
-          "staleFallback": true,
-          "row": {
-            "symbol": "KORA",
-            "sourceId": "mubasherSupportResistance",
-            "group": "supportResistance",
-            "rowIndex": 40,
-            "name": "KORA",
-            "cells": [
-              "KORA/support-resistance','within"
-            ],
-            "numeric": [],
-            "rowText": "KORA/support-resistance','within",
-            "fallback": true
-          }
-        }
-      }
-    },
-    {
-      "symbol": "MHOT",
-      "name": "مصر للفنادق",
-      "sourceCount": 3,
-      "currentExternalSourceCount": 0,
-      "sources": {
-        "volume": {
-          "sourceId": "mubasherVolume",
-          "title": "Mubasher Volume Monitor",
-          "currentRunOk": false,
-          "staleFallback": true,
-          "row": {
-            "symbol": "MHOT",
-            "sourceId": "mubasherVolume",
-            "group": "volume",
-            "rowIndex": 29,
-            "name": "MHOT",
-            "cells": [
-              "MHOT','volume':739418,'week"
-            ],
-            "numeric": [
-              {
-                "raw": "739418",
-                "value": 739418,
-                "isPercent": false
-              }
-            ],
-            "rowText": "MHOT','volume':739418,'week",
-            "fallback": true
-          }
-        },
-        "liquidity": {
-          "sourceId": "mubasherLiquidity",
-          "title": "Mubasher Liquidity Monitor",
-          "currentRunOk": false,
-          "staleFallback": true,
-          "row": {
-            "symbol": "MHOT",
-            "sourceId": "mubasherLiquidity",
-            "group": "liquidity",
-            "rowIndex": 125,
-            "name": "MHOT",
-            "cells": [
-              "MHOT'},{'change"
-            ],
-            "numeric": [],
-            "rowText": "MHOT'},{'change",
-            "fallback": true
-          }
-        },
-        "supportResistance": {
-          "sourceId": "mubasherSupportResistance",
-          "title": "Mubasher Support & Resistance",
-          "currentRunOk": false,
-          "staleFallback": true,
-          "row": {
-            "symbol": "MHOT",
-            "sourceId": "mubasherSupportResistance",
-            "group": "supportResistance",
-            "rowIndex": 26,
-            "name": "MHOT",
-            "cells": [
-              "MHOT/support-resistance','within"
-            ],
-            "numeric": [],
-            "rowText": "MHOT/support-resistance','within",
-            "fallback": true
-          }
-        }
-      }
-    },
-    {
-      "symbol": "OCPH",
-      "name": "أكتوبر فارما",
-      "sourceCount": 3,
-      "currentExternalSourceCount": 0,
-      "sources": {
-        "volume": {
-          "sourceId": "mubasherVolume",
-          "title": "Mubasher Volume Monitor",
-          "currentRunOk": false,
-          "staleFallback": true,
-          "row": {
-            "symbol": "OCPH",
-            "sourceId": "mubasherVolume",
-            "group": "volume",
-            "rowIndex": 53,
-            "name": "OCPH",
-            "cells": [
-              "OCPH','volume':27476,'week"
-            ],
-            "numeric": [
-              {
-                "raw": "27476",
-                "value": 27476,
-                "isPercent": false
-              }
-            ],
-            "rowText": "OCPH','volume':27476,'week",
-            "fallback": true
-          }
-        },
-        "liquidity": {
-          "sourceId": "mubasherLiquidity",
-          "title": "Mubasher Liquidity Monitor",
-          "currentRunOk": false,
-          "staleFallback": true,
-          "row": {
-            "symbol": "OCPH",
-            "sourceId": "mubasherLiquidity",
-            "group": "liquidity",
-            "rowIndex": 150,
-            "name": "OCPH",
-            "cells": [
-              "OCPH'},{'change"
-            ],
-            "numeric": [],
-            "rowText": "OCPH'},{'change",
-            "fallback": true
-          }
-        },
-        "supportResistance": {
-          "sourceId": "mubasherSupportResistance",
-          "title": "Mubasher Support & Resistance",
-          "currentRunOk": false,
-          "staleFallback": true,
-          "row": {
-            "symbol": "OCPH",
-            "sourceId": "mubasherSupportResistance",
-            "group": "supportResistance",
-            "rowIndex": 70,
-            "name": "OCPH",
-            "cells": [
-              "OCPH/support-resistance','within"
-            ],
-            "numeric": [],
-            "rowText": "OCPH/support-resistance','within",
-            "fallback": true
-          }
-        }
-      }
-    },
-    {
-      "symbol": "TYCN",
-      "name": "تايكون القابضة",
-      "sourceCount": 3,
-      "currentExternalSourceCount": 0,
-      "sources": {
-        "volume": {
-          "sourceId": "mubasherVolume",
-          "title": "Mubasher Volume Monitor",
-          "currentRunOk": false,
-          "staleFallback": true,
-          "row": {
-            "symbol": "TYCN",
-            "sourceId": "mubasherVolume",
-            "group": "volume",
-            "rowIndex": 119,
-            "name": "TYCN",
-            "cells": [
-              "TYCN','volume':2155707,'week"
-            ],
-            "numeric": [
-              {
-                "raw": "2155707",
-                "value": 2155707,
-                "isPercent": false
-              }
-            ],
-            "rowText": "TYCN','volume':2155707,'week",
-            "fallback": true
-          }
-        },
-        "liquidity": {
-          "sourceId": "mubasherLiquidity",
-          "title": "Mubasher Liquidity Monitor",
-          "currentRunOk": false,
-          "staleFallback": true,
-          "row": {
-            "symbol": "TYCN",
-            "sourceId": "mubasherLiquidity",
-            "group": "liquidity",
-            "rowIndex": 65,
-            "name": "TYCN",
-            "cells": [
-              "TYCN'},{'change"
-            ],
-            "numeric": [],
-            "rowText": "TYCN'},{'change",
-            "fallback": true
-          }
-        },
-        "supportResistance": {
-          "sourceId": "mubasherSupportResistance",
-          "title": "Mubasher Support & Resistance",
-          "currentRunOk": false,
-          "staleFallback": true,
-          "row": {
-            "symbol": "TYCN",
-            "sourceId": "mubasherSupportResistance",
-            "group": "supportResistance",
-            "rowIndex": 90,
-            "name": "TYCN",
-            "cells": [
-              "TYCN/support-resistance','within"
-            ],
-            "numeric": [],
-            "rowText": "TYCN/support-resistance','within",
             "fallback": true
           }
         }
