@@ -1,16 +1,16 @@
 {
   "ok": true,
   "engine": "v8_9_1_alert_decision_center_calibrated",
-  "generatedAt": "2026-12-10T03:11:14.847Z",
+  "generatedAt": "2026-12-11T01:42:21.438Z",
   "total": 34,
   "summary": {
     "critical": 20,
-    "warning": 1,
+    "warning": 2,
     "opportunity": 8,
     "watch": 0,
-    "info": 5,
+    "info": 4,
     "urgent": 20,
-    "important": 1
+    "important": 2
   },
   "suppressed": {
     "critical": 15,
@@ -261,6 +261,18 @@
       "why": "max/min internal price spread 496.33%"
     },
     {
+      "id": "price:stale_price_summary:market:224 أسعار قديمة/غير مؤكدة",
+      "level": "warning",
+      "priority": "مهم",
+      "source": "price",
+      "type": "stale_price_summary",
+      "symbol": null,
+      "title": "224 أسعار قديمة/غير مؤكدة",
+      "text": "أمثلة: AALR, ABUK, ACAMD, ACAP, ACGC, ADCI, ADIB, ADPC, ADRI, AFDI, AFMC, AIDC, AIFI, AIHC",
+      "action": "شغّل Workflow مرة واحدة فقط أو انتظر تحديث المصدر",
+      "why": "تم دمج الأسعار القديمة في تنبيه واحد بدل عشرات التنبيهات"
+    },
+    {
       "id": "history:history_incomplete:market:تاريخ 50 جلسة غير مكتمل",
       "level": "warning",
       "priority": "مهم",
@@ -367,18 +379,6 @@
       "text": "الثقة 74% | R/R 3.90 | عائد متوقع 5.6%",
       "action": "راجع سعر الدخول والوقف قبل أي قرار، والبيانات عامة ومتأخرة",
       "why": "احتمال الهدف 74% | ربح هدف1 8.3% | عائد متوقع 5.6% | R/R 3.90 | السعر متعارض | تاريخ 7/50 | قيود: تعارض سعر"
-    },
-    {
-      "id": "price:stale_price_summary:market:18 أسعار قديمة/غير مؤكدة",
-      "level": "info",
-      "priority": "معلومة",
-      "source": "price",
-      "type": "stale_price_summary",
-      "symbol": null,
-      "title": "18 أسعار قديمة/غير مؤكدة",
-      "text": "أمثلة: ADRI, AIFI, CFGH, EDFM, EGSA, ELNA, EOSB, ESRS, GPPL, ICLE, MMAT, NAHO, NDRL, POCO",
-      "action": "شغّل Workflow مرة واحدة فقط أو انتظر تحديث المصدر",
-      "why": "تم دمج الأسعار القديمة في تنبيه واحد بدل عشرات التنبيهات"
     },
     {
       "id": "price:stale_price_summary:market:6 أسعار تحتاج تحديث/تحقق",
