@@ -1,7 +1,7 @@
 {
   "ok": true,
   "engine": "v10_0_real_coverage_source_evidence_matrix",
-  "generatedAt": "2026-12-15T05:18:44.204Z",
+  "generatedAt": "2026-12-15T10:09:45.535Z",
   "summary": {
     "targetCoveragePct": 80,
     "totalUniverse": 224,
@@ -22,7 +22,7 @@
     "sourcesOk": 5,
     "currentSourcesOk": 1,
     "staleFallbackSources": 4,
-    "totalExternalRows": 926,
+    "totalExternalRows": 936,
     "exclusionReasons": [
       {
         "reason": "سعر غير موجود",
@@ -2150,10 +2150,10 @@
       "exclusionReason": "",
       "basePrice": 8.72,
       "baseVolume": 351463,
-      "baseValue": 10859790,
+      "baseValue": 14109047,
       "price": 8.72,
       "volume": 351463,
-      "valueTraded": 10859790,
+      "valueTraded": 14109047,
       "sector": "غير مصنف",
       "finalDataDecision": "ANALYSIS_READY",
       "decision": "ANALYSIS_READY",
@@ -4233,7 +4233,7 @@
             "symbol": "CCAP",
             "sourceId": "mubasherPrices",
             "group": "priceBoard",
-            "rowIndex": 4,
+            "rowIndex": 7,
             "name": "CCAP",
             "cells": [
               "CCAP\"],\"source\":\"مباشر\",\"created"
@@ -4717,7 +4717,7 @@
         }
       },
       "exclusionReason": "",
-      "basePrice": 52,
+      "basePrice": 0.107,
       "baseVolume": 34730,
       "baseValue": 101261,
       "price": 0.107,
@@ -4971,8 +4971,8 @@
       "coverageStatus": "ANALYSIS_READY_INTERNAL_CACHE",
       "sourceStrengthScore": 100,
       "evidenceScore": 100,
-      "confirmationCount": 8,
-      "confirmations": 8,
+      "confirmationCount": 9,
+      "confirmations": 9,
       "confirmationSources": [
         "internal:price",
         "internal:volume/value",
@@ -4981,7 +4981,8 @@
         "internal:data quality",
         "external:volume",
         "external:liquidity",
-        "external:supportResistance"
+        "external:supportResistance",
+        "external:priceBoard"
       ],
       "evidenceSources": [
         "internal:price",
@@ -4991,7 +4992,8 @@
         "internal:data quality",
         "external:volume",
         "external:liquidity",
-        "external:supportResistance"
+        "external:supportResistance",
+        "external:priceBoard"
       ],
       "coreSignalCount": 5,
       "internalCacheUsed": true,
@@ -5003,8 +5005,8 @@
       "volumeStatus": "حجم/قيمة من الكاش",
       "supportStatus": "دعم/مقاومة من الكاش",
       "planStatus": "خطة سعرية منطقية",
-      "sourceCount": 3,
-      "currentExternalSourceCount": 0,
+      "sourceCount": 4,
+      "currentExternalSourceCount": 1,
       "sources": {
         "volume": {
           "sourceId": "mubasherVolume",
@@ -5066,6 +5068,25 @@
             ],
             "numeric": [],
             "rowText": "CIRA/support-resistance','within",
+            "fallback": true
+          }
+        },
+        "priceBoard": {
+          "sourceId": "mubasherPrices",
+          "title": "Mubasher EGX Price Board",
+          "currentRunOk": true,
+          "staleFallback": false,
+          "row": {
+            "symbol": "CIRA",
+            "sourceId": "mubasherPrices",
+            "group": "priceBoard",
+            "rowIndex": 9,
+            "name": "CIRA",
+            "cells": [
+              "CIRA\"],\"source\":\"مباشر\",\"created"
+            ],
+            "numeric": [],
+            "rowText": "CIRA\"],\"source\":\"مباشر\",\"created",
             "fallback": true
           }
         }
@@ -5915,8 +5936,8 @@
       "coverageStatus": "ANALYSIS_READY_INTERNAL_CACHE",
       "sourceStrengthScore": 100,
       "evidenceScore": 100,
-      "confirmationCount": 8,
-      "confirmations": 8,
+      "confirmationCount": 9,
+      "confirmations": 9,
       "confirmationSources": [
         "internal:price",
         "internal:volume/value",
@@ -5925,7 +5946,8 @@
         "internal:data quality",
         "external:volume",
         "external:liquidity",
-        "external:supportResistance"
+        "external:supportResistance",
+        "external:priceBoard"
       ],
       "evidenceSources": [
         "internal:price",
@@ -5935,7 +5957,8 @@
         "internal:data quality",
         "external:volume",
         "external:liquidity",
-        "external:supportResistance"
+        "external:supportResistance",
+        "external:priceBoard"
       ],
       "coreSignalCount": 5,
       "internalCacheUsed": true,
@@ -5947,8 +5970,8 @@
       "volumeStatus": "حجم/قيمة من الكاش",
       "supportStatus": "دعم/مقاومة من الكاش",
       "planStatus": "خطة سعرية منطقية",
-      "sourceCount": 3,
-      "currentExternalSourceCount": 0,
+      "sourceCount": 4,
+      "currentExternalSourceCount": 1,
       "sources": {
         "volume": {
           "sourceId": "mubasherVolume",
@@ -6010,6 +6033,25 @@
             ],
             "numeric": [],
             "rowText": "CRST/support-resistance','within",
+            "fallback": true
+          }
+        },
+        "priceBoard": {
+          "sourceId": "mubasherPrices",
+          "title": "Mubasher EGX Price Board",
+          "currentRunOk": true,
+          "staleFallback": false,
+          "row": {
+            "symbol": "CRST",
+            "sourceId": "mubasherPrices",
+            "group": "priceBoard",
+            "rowIndex": 12,
+            "name": "CRST",
+            "cells": [
+              "CRST\",\"sector"
+            ],
+            "numeric": [],
+            "rowText": "CRST\",\"sector",
             "fallback": true
           }
         }
@@ -7571,7 +7613,7 @@
         }
       },
       "exclusionReason": "",
-      "basePrice": 52,
+      "basePrice": 349.48,
       "baseVolume": 870,
       "baseValue": 142985,
       "price": 349.48,
@@ -7809,10 +7851,10 @@
       "exclusionReason": "",
       "basePrice": 186.24,
       "baseVolume": 31011,
-      "baseValue": 5326775,
+      "baseValue": 5544799,
       "price": 186.24,
       "volume": 31011,
-      "valueTraded": 5326775,
+      "valueTraded": 5544799,
       "sector": "غير مصنف",
       "finalDataDecision": "ANALYSIS_READY",
       "decision": "ANALYSIS_READY",
@@ -8052,7 +8094,7 @@
             "symbol": "EFIH",
             "sourceId": "mubasherPrices",
             "group": "priceBoard",
-            "rowIndex": 5,
+            "rowIndex": 8,
             "name": "EFIH",
             "cells": [
               "EFIH\"],\"source\":\"مباشر\",\"created"
@@ -8420,10 +8462,10 @@
       "exclusionReason": "",
       "basePrice": 0.45,
       "baseVolume": 17684,
-      "baseValue": 3849,
+      "baseValue": 7687601,
       "price": 0.45,
       "volume": 17684,
-      "valueTraded": 3849,
+      "valueTraded": 7687601,
       "sector": "غير مصنف",
       "finalDataDecision": "ANALYSIS_READY",
       "decision": "ANALYSIS_READY",
@@ -8656,10 +8698,10 @@
       "exclusionReason": "",
       "basePrice": 17.7,
       "baseVolume": 3524544,
-      "baseValue": 21050034,
+      "baseValue": 14063100,
       "price": 17.7,
       "volume": 3524544,
-      "valueTraded": 21050034,
+      "valueTraded": 14063100,
       "sector": "غير مصنف",
       "finalDataDecision": "ANALYSIS_READY",
       "decision": "ANALYSIS_READY",
@@ -11926,8 +11968,8 @@
       "coverageStatus": "ANALYSIS_READY_INTERNAL_CACHE",
       "sourceStrengthScore": 100,
       "evidenceScore": 100,
-      "confirmationCount": 9,
-      "confirmations": 9,
+      "confirmationCount": 8,
+      "confirmations": 8,
       "confirmationSources": [
         "internal:price",
         "internal:volume/value",
@@ -11936,8 +11978,7 @@
         "internal:data quality",
         "external:volume",
         "external:liquidity",
-        "external:supportResistance",
-        "external:priceBoard"
+        "external:supportResistance"
       ],
       "evidenceSources": [
         "internal:price",
@@ -11947,8 +11988,7 @@
         "internal:data quality",
         "external:volume",
         "external:liquidity",
-        "external:supportResistance",
-        "external:priceBoard"
+        "external:supportResistance"
       ],
       "coreSignalCount": 5,
       "internalCacheUsed": true,
@@ -11960,8 +12000,8 @@
       "volumeStatus": "حجم/قيمة من الكاش",
       "supportStatus": "دعم/مقاومة من الكاش",
       "planStatus": "خطة سعرية منطقية",
-      "sourceCount": 4,
-      "currentExternalSourceCount": 1,
+      "sourceCount": 3,
+      "currentExternalSourceCount": 0,
       "sources": {
         "volume": {
           "sourceId": "mubasherVolume",
@@ -12025,34 +12065,15 @@
             "rowText": "GTWL/support-resistance','within",
             "fallback": true
           }
-        },
-        "priceBoard": {
-          "sourceId": "mubasherPrices",
-          "title": "Mubasher EGX Price Board",
-          "currentRunOk": true,
-          "staleFallback": false,
-          "row": {
-            "symbol": "GTWL",
-            "sourceId": "mubasherPrices",
-            "group": "priceBoard",
-            "rowIndex": 6,
-            "name": "GTWL",
-            "cells": [
-              "GTWL\"],\"source\":\"مباشر\",\"created"
-            ],
-            "numeric": [],
-            "rowText": "GTWL\"],\"source\":\"مباشر\",\"created",
-            "fallback": true
-          }
         }
       },
       "exclusionReason": "",
       "basePrice": 89.74,
       "baseVolume": 2088206,
-      "baseValue": 42285720,
+      "baseValue": 101354384,
       "price": 89.74,
       "volume": 2088206,
-      "valueTraded": 42285720,
+      "valueTraded": 101354384,
       "sector": "غير مصنف",
       "finalDataDecision": "ANALYSIS_READY",
       "decision": "ANALYSIS_READY",
@@ -14055,10 +14076,10 @@
       "exclusionReason": "",
       "basePrice": 8.47,
       "baseVolume": 327839,
-      "baseValue": 4253393,
+      "baseValue": 7410272,
       "price": 8.47,
       "volume": 327839,
-      "valueTraded": 4253393,
+      "valueTraded": 7410272,
       "sector": "غير مصنف",
       "finalDataDecision": "ANALYSIS_READY",
       "decision": "ANALYSIS_READY",
@@ -15305,10 +15326,10 @@
       "exclusionReason": "",
       "basePrice": 35.72,
       "baseVolume": 1384756,
-      "baseValue": 43463444,
+      "baseValue": 49250992,
       "price": 35.72,
       "volume": 1384756,
-      "valueTraded": 43463444,
+      "valueTraded": 49250992,
       "sector": "غير مصنف",
       "finalDataDecision": "ANALYSIS_READY",
       "decision": "ANALYSIS_READY",
@@ -15895,10 +15916,10 @@
       "exclusionReason": "",
       "basePrice": 658.44,
       "baseVolume": 586,
-      "baseValue": 194090,
+      "baseValue": 143283,
       "price": 658.44,
       "volume": 586,
-      "valueTraded": 194090,
+      "valueTraded": 143283,
       "sector": "غير مصنف",
       "finalDataDecision": "ANALYSIS_READY",
       "decision": "ANALYSIS_READY",
@@ -16028,8 +16049,8 @@
       "coverageStatus": "ANALYSIS_READY_INTERNAL_CACHE",
       "sourceStrengthScore": 100,
       "evidenceScore": 100,
-      "confirmationCount": 8,
-      "confirmations": 8,
+      "confirmationCount": 9,
+      "confirmations": 9,
       "confirmationSources": [
         "internal:price",
         "internal:volume/value",
@@ -16038,7 +16059,8 @@
         "internal:data quality",
         "external:volume",
         "external:liquidity",
-        "external:supportResistance"
+        "external:supportResistance",
+        "external:priceBoard"
       ],
       "evidenceSources": [
         "internal:price",
@@ -16048,7 +16070,8 @@
         "internal:data quality",
         "external:volume",
         "external:liquidity",
-        "external:supportResistance"
+        "external:supportResistance",
+        "external:priceBoard"
       ],
       "coreSignalCount": 5,
       "internalCacheUsed": true,
@@ -16060,8 +16083,8 @@
       "volumeStatus": "حجم/قيمة من الكاش",
       "supportStatus": "دعم/مقاومة من الكاش",
       "planStatus": "خطة جزئية",
-      "sourceCount": 3,
-      "currentExternalSourceCount": 0,
+      "sourceCount": 4,
+      "currentExternalSourceCount": 1,
       "sources": {
         "volume": {
           "sourceId": "mubasherVolume",
@@ -16125,15 +16148,34 @@
             "rowText": "MOED/support-resistance','within",
             "fallback": true
           }
+        },
+        "priceBoard": {
+          "sourceId": "mubasherPrices",
+          "title": "Mubasher EGX Price Board",
+          "currentRunOk": true,
+          "staleFallback": false,
+          "row": {
+            "symbol": "MOED",
+            "sourceId": "mubasherPrices",
+            "group": "priceBoard",
+            "rowIndex": 10,
+            "name": "MOED",
+            "cells": [
+              "MOED\"],\"source\":\"مباشر\",\"created"
+            ],
+            "numeric": [],
+            "rowText": "MOED\"],\"source\":\"مباشر\",\"created",
+            "fallback": true
+          }
         }
       },
       "exclusionReason": "",
       "basePrice": 0.68,
       "baseVolume": 6540887,
-      "baseValue": 5791093,
+      "baseValue": 7216372,
       "price": 0.68,
       "volume": 6540887,
-      "valueTraded": 5791093,
+      "valueTraded": 7216372,
       "sector": "غير مصنف",
       "finalDataDecision": "ANALYSIS_READY",
       "decision": "ANALYSIS_READY",
@@ -16146,8 +16188,8 @@
       "coverageStatus": "ANALYSIS_READY_INTERNAL_CACHE",
       "sourceStrengthScore": 100,
       "evidenceScore": 100,
-      "confirmationCount": 8,
-      "confirmations": 8,
+      "confirmationCount": 9,
+      "confirmations": 9,
       "confirmationSources": [
         "internal:price",
         "internal:volume/value",
@@ -16156,7 +16198,8 @@
         "internal:data quality",
         "external:volume",
         "external:liquidity",
-        "external:supportResistance"
+        "external:supportResistance",
+        "external:priceBoard"
       ],
       "evidenceSources": [
         "internal:price",
@@ -16166,7 +16209,8 @@
         "internal:data quality",
         "external:volume",
         "external:liquidity",
-        "external:supportResistance"
+        "external:supportResistance",
+        "external:priceBoard"
       ],
       "coreSignalCount": 5,
       "internalCacheUsed": true,
@@ -16178,8 +16222,8 @@
       "volumeStatus": "حجم/قيمة من الكاش",
       "supportStatus": "دعم/مقاومة من الكاش",
       "planStatus": "خطة سعرية منطقية",
-      "sourceCount": 3,
-      "currentExternalSourceCount": 0,
+      "sourceCount": 4,
+      "currentExternalSourceCount": 1,
       "sources": {
         "volume": {
           "sourceId": "mubasherVolume",
@@ -16241,6 +16285,25 @@
             ],
             "numeric": [],
             "rowText": "MOIL/support-resistance','within",
+            "fallback": true
+          }
+        },
+        "priceBoard": {
+          "sourceId": "mubasherPrices",
+          "title": "Mubasher EGX Price Board",
+          "currentRunOk": true,
+          "staleFallback": false,
+          "row": {
+            "symbol": "MOIL",
+            "sourceId": "mubasherPrices",
+            "group": "priceBoard",
+            "rowIndex": 14,
+            "name": "MOIL",
+            "cells": [
+              "MOIL\",\"sector"
+            ],
+            "numeric": [],
+            "rowText": "MOIL\",\"sector",
             "fallback": true
           }
         }
@@ -16838,10 +16901,10 @@
       "exclusionReason": "",
       "basePrice": 38.62,
       "baseVolume": 853873,
-      "baseValue": 13233497,
+      "baseValue": 18127290,
       "price": 38.62,
       "volume": 853873,
-      "valueTraded": 13233497,
+      "valueTraded": 18127290,
       "sector": "غير مصنف",
       "finalDataDecision": "ANALYSIS_READY",
       "decision": "ANALYSIS_READY",
@@ -17072,10 +17135,10 @@
         }
       },
       "exclusionReason": "",
-      "basePrice": 52,
+      "basePrice": 0.122,
       "baseVolume": 802,
       "baseValue": 466809,
-      "price": 0.122,
+      "price": 0.121,
       "volume": 802,
       "valueTraded": 466809,
       "sector": "غير مصنف",
@@ -17310,10 +17373,10 @@
       "exclusionReason": "",
       "basePrice": 13.9,
       "baseVolume": 361946,
-      "baseValue": 4585511,
+      "baseValue": 2047413,
       "price": 13.9,
       "volume": 361946,
-      "valueTraded": 4585511,
+      "valueTraded": 2047413,
       "sector": "غير مصنف",
       "finalDataDecision": "ANALYSIS_READY",
       "decision": "ANALYSIS_READY",
@@ -17899,10 +17962,10 @@
       "exclusionReason": "",
       "basePrice": 180.06,
       "baseVolume": 1744666,
-      "baseValue": 74079792,
+      "baseValue": 105435000,
       "price": 180.06,
       "volume": 1744666,
-      "valueTraded": 74079792,
+      "valueTraded": 105435000,
       "sector": "غير مصنف",
       "finalDataDecision": "ANALYSIS_READY",
       "decision": "ANALYSIS_READY",
@@ -18725,10 +18788,10 @@
       "exclusionReason": "",
       "basePrice": 22.29,
       "baseVolume": 1040171,
-      "baseValue": 2891170,
+      "baseValue": 3071387,
       "price": 22.29,
       "volume": 1040171,
-      "valueTraded": 2891170,
+      "valueTraded": 3071387,
       "sector": "غير مصنف",
       "finalDataDecision": "ANALYSIS_READY",
       "decision": "ANALYSIS_READY",
@@ -20746,8 +20809,8 @@
       "coverageStatus": "ANALYSIS_READY_INTERNAL_CACHE",
       "sourceStrengthScore": 100,
       "evidenceScore": 100,
-      "confirmationCount": 8,
-      "confirmations": 8,
+      "confirmationCount": 9,
+      "confirmations": 9,
       "confirmationSources": [
         "internal:price",
         "internal:volume/value",
@@ -20756,7 +20819,8 @@
         "internal:data quality",
         "external:volume",
         "external:liquidity",
-        "external:supportResistance"
+        "external:supportResistance",
+        "external:priceBoard"
       ],
       "evidenceSources": [
         "internal:price",
@@ -20766,7 +20830,8 @@
         "internal:data quality",
         "external:volume",
         "external:liquidity",
-        "external:supportResistance"
+        "external:supportResistance",
+        "external:priceBoard"
       ],
       "coreSignalCount": 5,
       "internalCacheUsed": true,
@@ -20778,8 +20843,8 @@
       "volumeStatus": "حجم/قيمة من الكاش",
       "supportStatus": "دعم/مقاومة من الكاش",
       "planStatus": "خطة سعرية منطقية",
-      "sourceCount": 3,
-      "currentExternalSourceCount": 0,
+      "sourceCount": 4,
+      "currentExternalSourceCount": 1,
       "sources": {
         "volume": {
           "sourceId": "mubasherVolume",
@@ -20841,6 +20906,25 @@
             ],
             "numeric": [],
             "rowText": "RREI/support-resistance','within",
+            "fallback": true
+          }
+        },
+        "priceBoard": {
+          "sourceId": "mubasherPrices",
+          "title": "Mubasher EGX Price Board",
+          "currentRunOk": true,
+          "staleFallback": false,
+          "row": {
+            "symbol": "RREI",
+            "sourceId": "mubasherPrices",
+            "group": "priceBoard",
+            "rowIndex": 11,
+            "name": "RREI",
+            "cells": [
+              "RREI\",\"sector"
+            ],
+            "numeric": [],
+            "rowText": "RREI\",\"sector",
             "fallback": true
           }
         }
@@ -21508,10 +21592,10 @@
       "exclusionReason": "",
       "basePrice": 626.62,
       "baseVolume": 24420,
-      "baseValue": 3457353,
+      "baseValue": 2491401,
       "price": 626.62,
       "volume": 24420,
-      "valueTraded": 3457353,
+      "valueTraded": 2491401,
       "sector": "غير مصنف",
       "finalDataDecision": "ANALYSIS_READY",
       "decision": "ANALYSIS_READY",
@@ -21744,10 +21828,10 @@
       "exclusionReason": "",
       "basePrice": 190.54,
       "baseVolume": 15975,
-      "baseValue": 998105,
+      "baseValue": 1887577,
       "price": 190.54,
       "volume": 15975,
-      "valueTraded": 998105,
+      "valueTraded": 1887577,
       "sector": "غير مصنف",
       "finalDataDecision": "ANALYSIS_READY",
       "decision": "ANALYSIS_READY",
@@ -21862,10 +21946,10 @@
       "exclusionReason": "",
       "basePrice": 3.38,
       "baseVolume": 1277109,
-      "baseValue": 13171968,
+      "baseValue": 12744899,
       "price": 3.38,
       "volume": 1277109,
-      "valueTraded": 13171968,
+      "valueTraded": 12744899,
       "sector": "غير مصنف",
       "finalDataDecision": "ANALYSIS_READY",
       "decision": "ANALYSIS_READY",
@@ -22098,10 +22182,10 @@
       "exclusionReason": "",
       "basePrice": 194.67,
       "baseVolume": 2091,
-      "baseValue": 4047240,
+      "baseValue": 5613139,
       "price": 194.67,
       "volume": 2091,
-      "valueTraded": 4047240,
+      "valueTraded": 5613139,
       "sector": "غير مصنف",
       "finalDataDecision": "ANALYSIS_READY",
       "decision": "ANALYSIS_READY",
@@ -24590,8 +24674,8 @@
       "coverageStatus": "ANALYSIS_READY_INTERNAL_CACHE",
       "sourceStrengthScore": 100,
       "evidenceScore": 100,
-      "confirmationCount": 8,
-      "confirmations": 8,
+      "confirmationCount": 9,
+      "confirmations": 9,
       "confirmationSources": [
         "internal:price",
         "internal:volume/value",
@@ -24600,7 +24684,8 @@
         "internal:data quality",
         "external:volume",
         "external:liquidity",
-        "external:supportResistance"
+        "external:supportResistance",
+        "external:priceBoard"
       ],
       "evidenceSources": [
         "internal:price",
@@ -24610,7 +24695,8 @@
         "internal:data quality",
         "external:volume",
         "external:liquidity",
-        "external:supportResistance"
+        "external:supportResistance",
+        "external:priceBoard"
       ],
       "coreSignalCount": 5,
       "internalCacheUsed": true,
@@ -24622,8 +24708,8 @@
       "volumeStatus": "حجم/قيمة من الكاش",
       "supportStatus": "دعم/مقاومة من الكاش",
       "planStatus": "خطة سعرية منطقية",
-      "sourceCount": 3,
-      "currentExternalSourceCount": 0,
+      "sourceCount": 4,
+      "currentExternalSourceCount": 1,
       "sources": {
         "volume": {
           "sourceId": "mubasherVolume",
@@ -24685,6 +24771,25 @@
             ],
             "numeric": [],
             "rowText": "WKOL/support-resistance','within",
+            "fallback": true
+          }
+        },
+        "priceBoard": {
+          "sourceId": "mubasherPrices",
+          "title": "Mubasher EGX Price Board",
+          "currentRunOk": true,
+          "staleFallback": false,
+          "row": {
+            "symbol": "WKOL",
+            "sourceId": "mubasherPrices",
+            "group": "priceBoard",
+            "rowIndex": 16,
+            "name": "WKOL",
+            "cells": [
+              "WKOL\",\"sector"
+            ],
+            "numeric": [],
+            "rowText": "WKOL\",\"sector",
             "fallback": true
           }
         }
