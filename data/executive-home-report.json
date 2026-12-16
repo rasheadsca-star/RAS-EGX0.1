@@ -1,7 +1,7 @@
 {
   "ok": true,
   "engine": "v8_9_3_executive_home",
-  "generatedAt": "2026-12-16T03:52:03.221Z",
+  "generatedAt": "2026-12-16T06:01:23.389Z",
   "summary": {
     "dataStatus": "ok",
     "coveragePct": 94.6,
@@ -415,6 +415,30 @@
   ],
   "criticalAlerts": [
     {
+      "id": "price:price_conflict:AALR:تعارض سعر",
+      "level": "critical",
+      "priority": "عاجل",
+      "source": "price",
+      "type": "price_conflict",
+      "symbol": "AALR",
+      "title": "تعارض سعر",
+      "text": "final=206.24, recommendation=206.24, market=208.42, cache=206.24",
+      "action": "مراجعة السعر قبل أي قرار قوي",
+      "why": "max/min internal price spread 1.06%"
+    },
+    {
+      "id": "price:price_conflict:ABUK:تعارض سعر",
+      "level": "critical",
+      "priority": "عاجل",
+      "source": "price",
+      "type": "price_conflict",
+      "symbol": "ABUK",
+      "title": "تعارض سعر",
+      "text": "final=67.94, recommendation=67.94, market=67.2, cache=67.94",
+      "action": "مراجعة السعر قبل أي قرار قوي",
+      "why": "max/min internal price spread 1.10%"
+    },
+    {
       "id": "price:price_conflict:ACAMD:تعارض سعر",
       "level": "critical",
       "priority": "عاجل",
@@ -422,9 +446,9 @@
       "type": "price_conflict",
       "symbol": "ACAMD",
       "title": "تعارض سعر",
-      "text": "final=2.25, recommendation=2.25, market=1.79, cache=2.25",
+      "text": "final=2.25, recommendation=2.25, market=1.7, cache=2.25",
       "action": "مراجعة السعر قبل أي قرار قوي",
-      "why": "max/min internal price spread 25.70%"
+      "why": "max/min internal price spread 32.35%"
     },
     {
       "id": "price:price_conflict:ACAP:تعارض سعر",
@@ -446,9 +470,9 @@
       "type": "price_conflict",
       "symbol": "ACGC",
       "title": "تعارض سعر",
-      "text": "final=9.23, recommendation=9.23, market=13.5, cache=9.23",
+      "text": "final=9.23, recommendation=9.23, market=13.32, cache=9.23",
       "action": "مراجعة السعر قبل أي قرار قوي",
-      "why": "max/min internal price spread 46.26%"
+      "why": "max/min internal price spread 44.31%"
     },
     {
       "id": "price:price_conflict:ADCI:تعارض سعر",
@@ -458,9 +482,9 @@
       "type": "price_conflict",
       "symbol": "ADCI",
       "title": "تعارض سعر",
-      "text": "final=240.97, recommendation=240.97, market=214.33, cache=240.97",
+      "text": "final=240.97, recommendation=240.97, market=214.09, cache=240.97",
       "action": "مراجعة السعر قبل أي قرار قوي",
-      "why": "max/min internal price spread 12.43%"
+      "why": "max/min internal price spread 12.56%"
     },
     {
       "id": "price:price_conflict:ADIB:تعارض سعر",
@@ -470,9 +494,9 @@
       "type": "price_conflict",
       "symbol": "ADIB",
       "title": "تعارض سعر",
-      "text": "final=46.64, recommendation=46.64, market=45.2, cache=46.64",
+      "text": "final=46.64, recommendation=46.64, market=45.5, cache=46.64",
       "action": "مراجعة السعر قبل أي قرار قوي",
-      "why": "max/min internal price spread 3.19%"
+      "why": "max/min internal price spread 2.51%"
     },
     {
       "id": "price:price_conflict:ADPC:تعارض سعر",
@@ -482,33 +506,9 @@
       "type": "price_conflict",
       "symbol": "ADPC",
       "title": "تعارض سعر",
-      "text": "final=3.45, recommendation=3.45, market=2.78, cache=3.45",
+      "text": "final=3.45, recommendation=3.45, market=52, cache=3.45",
       "action": "مراجعة السعر قبل أي قرار قوي",
-      "why": "max/min internal price spread 24.10%"
-    },
-    {
-      "id": "price:price_conflict:ADRI:تعارض سعر",
-      "level": "critical",
-      "priority": "عاجل",
-      "source": "price",
-      "type": "price_conflict",
-      "symbol": "ADRI",
-      "title": "تعارض سعر",
-      "text": "final=10.28, recommendation=null, market=10.28, cache=null",
-      "action": "مراجعة السعر قبل أي قرار قوي",
-      "why": "max/min internal price spread 41.60%"
-    },
-    {
-      "id": "price:price_conflict:AFDI:تعارض سعر",
-      "level": "critical",
-      "priority": "عاجل",
-      "source": "price",
-      "type": "price_conflict",
-      "symbol": "AFDI",
-      "title": "تعارض سعر",
-      "text": "final=44.34, recommendation=44.34, market=46.06, cache=44.34",
-      "action": "مراجعة السعر قبل أي قرار قوي",
-      "why": "max/min internal price spread 3.88%"
+      "why": "max/min internal price spread 1407.25%"
     }
   ],
   "nextActions": [
