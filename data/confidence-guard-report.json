@@ -1,7 +1,7 @@
 {
   "ok": true,
   "engine": "v8_9_1_confidence_guard",
-  "generatedAt": "2026-12-16T06:01:24.361Z",
+  "generatedAt": "2026-12-16T19:02:49.460Z",
   "score": 55,
   "state": "bad",
   "summary": {
@@ -10,7 +10,7 @@
     "totalSymbols": 224,
     "sourceCoveragePct": 0,
     "stalePrices": 224,
-    "priceConflicts": 208,
+    "priceConflicts": 205,
     "guards": 3
   },
   "guards": [
@@ -32,11 +32,41 @@
       "id": "price_conflict",
       "level": "critical",
       "title": "تعارض أسعار",
-      "message": "عدد التعارضات 208",
+      "message": "عدد التعارضات 205",
       "action": "امنع ترقية أي سهم متعارض إلى تنفيذ"
     }
   ],
   "rows": [
+    {
+      "symbol": "SPIN",
+      "name": "سبينالكس",
+      "grade": "Watch",
+      "rawProbability": 57,
+      "guardedProbability": 38,
+      "finalScore": 53,
+      "historySessions": 8,
+      "priceState": "stale",
+      "notes": [
+        "تاريخ محدود 8/50",
+        "سعر قديم",
+        "قيود: سعر قديم، R/R ضعيف"
+      ]
+    },
+    {
+      "symbol": "ABUK",
+      "name": "أبو قير للأسمدة",
+      "grade": "Watch",
+      "rawProbability": 54,
+      "guardedProbability": 35,
+      "finalScore": 53,
+      "historySessions": 8,
+      "priceState": "stale",
+      "notes": [
+        "تاريخ محدود 8/50",
+        "سعر قديم",
+        "قيود: سعر قديم"
+      ]
+    },
     {
       "symbol": "WCDF",
       "name": "مطاحن وسط وغرب الدلتا",
@@ -115,6 +145,21 @@
     {
       "symbol": "UBEE",
       "name": "البنك المتحد",
+      "grade": "Watch",
+      "rawProbability": 46,
+      "guardedProbability": 27,
+      "finalScore": 45,
+      "historySessions": 7,
+      "priceState": "stale",
+      "notes": [
+        "تاريخ محدود 7/50",
+        "سعر قديم",
+        "قيود: سعر قديم"
+      ]
+    },
+    {
+      "symbol": "AALR",
+      "name": "العامة لاستصلاح الأراضي والتنمية والتعمير",
       "grade": "Watch",
       "rawProbability": 46,
       "guardedProbability": 27,
@@ -773,21 +818,6 @@
       ]
     },
     {
-      "symbol": "SPIN",
-      "name": "سبينالكس",
-      "grade": "Blocked",
-      "rawProbability": 39,
-      "guardedProbability": 5,
-      "finalScore": 35,
-      "historySessions": 8,
-      "priceState": "conflict",
-      "notes": [
-        "تاريخ محدود 8/50",
-        "تعارض سعر",
-        "قيود: تعارض سعر، سعر قديم، R/R ضعيف"
-      ]
-    },
-    {
       "symbol": "ETEL",
       "name": "المصرية للاتصالات",
       "grade": "Blocked",
@@ -1199,36 +1229,6 @@
       "rawProbability": 36,
       "guardedProbability": 5,
       "finalScore": 35,
-      "historySessions": 7,
-      "priceState": "conflict",
-      "notes": [
-        "تاريخ محدود 7/50",
-        "تعارض سعر",
-        "قيود: تعارض سعر، سعر قديم"
-      ]
-    },
-    {
-      "symbol": "ABUK",
-      "name": "أبو قير للأسمدة",
-      "grade": "Blocked",
-      "rawProbability": 36,
-      "guardedProbability": 5,
-      "finalScore": 34,
-      "historySessions": 8,
-      "priceState": "conflict",
-      "notes": [
-        "تاريخ محدود 8/50",
-        "تعارض سعر",
-        "قيود: تعارض سعر، سعر قديم"
-      ]
-    },
-    {
-      "symbol": "NAPR",
-      "name": "الوطنية للطباعة",
-      "grade": "Blocked",
-      "rawProbability": 35,
-      "guardedProbability": 5,
-      "finalScore": 36,
       "historySessions": 7,
       "priceState": "conflict",
       "notes": [
