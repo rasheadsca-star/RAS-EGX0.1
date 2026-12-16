@@ -1,13 +1,13 @@
 {
   "ok": true,
   "engine": "v10_0_mubasher_alternative_sources_loop",
-  "generatedAt": "2026-12-15T10:09:32.161Z",
+  "generatedAt": "2026-12-16T03:51:48.688Z",
   "summary": {
     "sources": 6,
     "sourcesOk": 5,
     "currentSourcesOk": 1,
     "staleFallbackSources": 4,
-    "totalRows": 936,
+    "totalRows": 931,
     "uniqueSymbols": 222
   },
   "sources": [
@@ -85,7 +85,7 @@
       "currentRunOk": true,
       "staleFallback": false,
       "httpStatus": 200,
-      "count": 16,
+      "count": 11,
       "error": "",
       "attempt": 1
     }
@@ -520,8 +520,8 @@
     {
       "symbol": "ADIB",
       "name": "مصرف أبو ظبي الإسلامي مصر",
-      "sourceCount": 3,
-      "currentExternalSourceCount": 0,
+      "sourceCount": 4,
+      "currentExternalSourceCount": 1,
       "sources": {
         "volume": {
           "sourceId": "mubasherVolume",
@@ -583,6 +583,25 @@
             ],
             "numeric": [],
             "rowText": "ADIB/support-resistance','within",
+            "fallback": true
+          }
+        },
+        "priceBoard": {
+          "sourceId": "mubasherPrices",
+          "title": "Mubasher EGX Price Board",
+          "currentRunOk": true,
+          "staleFallback": false,
+          "row": {
+            "symbol": "ADIB",
+            "sourceId": "mubasherPrices",
+            "group": "priceBoard",
+            "rowIndex": 9,
+            "name": "ADIB",
+            "cells": [
+              "ADIB\"],\"source\":\"مباشر\",\"created"
+            ],
+            "numeric": [],
+            "rowText": "ADIB\"],\"source\":\"مباشر\",\"created",
             "fallback": true
           }
         }
@@ -2535,8 +2554,8 @@
     {
       "symbol": "CCAP",
       "name": "القلعة للاستثمارات المالية",
-      "sourceCount": 4,
-      "currentExternalSourceCount": 1,
+      "sourceCount": 3,
+      "currentExternalSourceCount": 0,
       "sources": {
         "volume": {
           "sourceId": "mubasherVolume",
@@ -2598,25 +2617,6 @@
             ],
             "numeric": [],
             "rowText": "CCAP/support-resistance','within",
-            "fallback": true
-          }
-        },
-        "priceBoard": {
-          "sourceId": "mubasherPrices",
-          "title": "Mubasher EGX Price Board",
-          "currentRunOk": true,
-          "staleFallback": false,
-          "row": {
-            "symbol": "CCAP",
-            "sourceId": "mubasherPrices",
-            "group": "priceBoard",
-            "rowIndex": 7,
-            "name": "CCAP",
-            "cells": [
-              "CCAP\"],\"source\":\"مباشر\",\"created"
-            ],
-            "numeric": [],
-            "rowText": "CCAP\"],\"source\":\"مباشر\",\"created",
             "fallback": true
           }
         }
@@ -3126,7 +3126,7 @@
             "symbol": "CIRA",
             "sourceId": "mubasherPrices",
             "group": "priceBoard",
-            "rowIndex": 9,
+            "rowIndex": 7,
             "name": "CIRA",
             "cells": [
               "CIRA\"],\"source\":\"مباشر\",\"created"
@@ -3638,8 +3638,8 @@
     {
       "symbol": "CRST",
       "name": "كريست مارك",
-      "sourceCount": 4,
-      "currentExternalSourceCount": 1,
+      "sourceCount": 3,
+      "currentExternalSourceCount": 0,
       "sources": {
         "volume": {
           "sourceId": "mubasherVolume",
@@ -3701,25 +3701,6 @@
             ],
             "numeric": [],
             "rowText": "CRST/support-resistance','within",
-            "fallback": true
-          }
-        },
-        "priceBoard": {
-          "sourceId": "mubasherPrices",
-          "title": "Mubasher EGX Price Board",
-          "currentRunOk": true,
-          "staleFallback": false,
-          "row": {
-            "symbol": "CRST",
-            "sourceId": "mubasherPrices",
-            "group": "priceBoard",
-            "rowIndex": 12,
-            "name": "CRST",
-            "cells": [
-              "CRST\",\"sector"
-            ],
-            "numeric": [],
-            "rowText": "CRST\",\"sector",
             "fallback": true
           }
         }
@@ -4922,7 +4903,7 @@
             "symbol": "EFIH",
             "sourceId": "mubasherPrices",
             "group": "priceBoard",
-            "rowIndex": 8,
+            "rowIndex": 6,
             "name": "EFIH",
             "cells": [
               "EFIH\"],\"source\":\"مباشر\",\"created"
@@ -9752,7 +9733,7 @@
             "symbol": "MOED",
             "sourceId": "mubasherPrices",
             "group": "priceBoard",
-            "rowIndex": 10,
+            "rowIndex": 8,
             "name": "MOED",
             "cells": [
               "MOED\"],\"source\":\"مباشر\",\"created"
@@ -9767,8 +9748,8 @@
     {
       "symbol": "MOIL",
       "name": "ماريدايف",
-      "sourceCount": 4,
-      "currentExternalSourceCount": 1,
+      "sourceCount": 3,
+      "currentExternalSourceCount": 0,
       "sources": {
         "volume": {
           "sourceId": "mubasherVolume",
@@ -9830,25 +9811,6 @@
             ],
             "numeric": [],
             "rowText": "MOIL/support-resistance','within",
-            "fallback": true
-          }
-        },
-        "priceBoard": {
-          "sourceId": "mubasherPrices",
-          "title": "Mubasher EGX Price Board",
-          "currentRunOk": true,
-          "staleFallback": false,
-          "row": {
-            "symbol": "MOIL",
-            "sourceId": "mubasherPrices",
-            "group": "priceBoard",
-            "rowIndex": 14,
-            "name": "MOIL",
-            "cells": [
-              "MOIL\",\"sector"
-            ],
-            "numeric": [],
-            "rowText": "MOIL\",\"sector",
             "fallback": true
           }
         }
@@ -12555,8 +12517,8 @@
     {
       "symbol": "RREI",
       "name": "العربية للاستثمارات العقارية",
-      "sourceCount": 4,
-      "currentExternalSourceCount": 1,
+      "sourceCount": 3,
+      "currentExternalSourceCount": 0,
       "sources": {
         "volume": {
           "sourceId": "mubasherVolume",
@@ -12618,25 +12580,6 @@
             ],
             "numeric": [],
             "rowText": "RREI/support-resistance','within",
-            "fallback": true
-          }
-        },
-        "priceBoard": {
-          "sourceId": "mubasherPrices",
-          "title": "Mubasher EGX Price Board",
-          "currentRunOk": true,
-          "staleFallback": false,
-          "row": {
-            "symbol": "RREI",
-            "sourceId": "mubasherPrices",
-            "group": "priceBoard",
-            "rowIndex": 11,
-            "name": "RREI",
-            "cells": [
-              "RREI\",\"sector"
-            ],
-            "numeric": [],
-            "rowText": "RREI\",\"sector",
             "fallback": true
           }
         }
@@ -14873,8 +14816,8 @@
     {
       "symbol": "WKOL",
       "name": "وادي كوم أمبو",
-      "sourceCount": 4,
-      "currentExternalSourceCount": 1,
+      "sourceCount": 3,
+      "currentExternalSourceCount": 0,
       "sources": {
         "volume": {
           "sourceId": "mubasherVolume",
@@ -14936,25 +14879,6 @@
             ],
             "numeric": [],
             "rowText": "WKOL/support-resistance','within",
-            "fallback": true
-          }
-        },
-        "priceBoard": {
-          "sourceId": "mubasherPrices",
-          "title": "Mubasher EGX Price Board",
-          "currentRunOk": true,
-          "staleFallback": false,
-          "row": {
-            "symbol": "WKOL",
-            "sourceId": "mubasherPrices",
-            "group": "priceBoard",
-            "rowIndex": 16,
-            "name": "WKOL",
-            "cells": [
-              "WKOL\",\"sector"
-            ],
-            "numeric": [],
-            "rowText": "WKOL\",\"sector",
             "fallback": true
           }
         }
@@ -15406,8 +15330,8 @@
     {
       "symbol": "ICLE",
       "name": "الدولية للتأجير التمويلي",
-      "sourceCount": 1,
-      "currentExternalSourceCount": 0,
+      "sourceCount": 2,
+      "currentExternalSourceCount": 1,
       "sources": {
         "supportResistance": {
           "sourceId": "mubasherSupportResistance",
@@ -15425,6 +15349,25 @@
             ],
             "numeric": [],
             "rowText": "ICLE/support-resistance','within",
+            "fallback": true
+          }
+        },
+        "priceBoard": {
+          "sourceId": "mubasherPrices",
+          "title": "Mubasher EGX Price Board",
+          "currentRunOk": true,
+          "staleFallback": false,
+          "row": {
+            "symbol": "ICLE",
+            "sourceId": "mubasherPrices",
+            "group": "priceBoard",
+            "rowIndex": 11,
+            "name": "ICLE",
+            "cells": [
+              "ICLE\",\"sector"
+            ],
+            "numeric": [],
+            "rowText": "ICLE\",\"sector",
             "fallback": true
           }
         }
