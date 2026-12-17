@@ -1,7 +1,7 @@
 {
   "ok": true,
   "engine": "v10_0_real_coverage_recovery_engine",
-  "generatedAt": "2026-12-17T15:11:05.628Z",
+  "generatedAt": "2026-12-17T17:57:31.471Z",
   "delayed": true,
   "note": "V10 uses internal cache as valid analysis evidence and separates analysis/watch coverage from executable trading permission.",
   "summary": {
@@ -22,8 +22,8 @@
       "totalAttempts": 6
     },
     "sourcesOk": 5,
-    "currentSourcesOk": 1,
-    "staleFallbackSources": 4,
+    "currentSourcesOk": 0,
+    "staleFallbackSources": 5,
     "totalExternalRows": 924,
     "exclusionReasons": [
       {
@@ -97,9 +97,9 @@
       "ok": false,
       "currentRunOk": false,
       "staleFallback": false,
-      "httpStatus": 404,
+      "httpStatus": 429,
       "count": 0,
-      "error": "no rows parsed; status 404",
+      "error": "no rows parsed; status 429",
       "attempt": 1
     },
     {
@@ -108,11 +108,11 @@
       "title": "Mubasher EGX Price Board",
       "url": "https://www.mubasher.info/markets/EGX",
       "ok": true,
-      "currentRunOk": true,
-      "staleFallback": false,
+      "currentRunOk": false,
+      "staleFallback": true,
       "httpStatus": 200,
       "count": 4,
-      "error": "",
+      "error": "current source unavailable; preserved last good rows",
       "attempt": 1
     }
   ],
@@ -818,7 +818,7 @@
       "supportStatus": "دعم/مقاومة من الكاش",
       "planStatus": "خطة سعرية منطقية",
       "sourceCount": 4,
-      "currentExternalSourceCount": 1,
+      "currentExternalSourceCount": 0,
       "sources": {
         "volume": {
           "sourceId": "mubasherVolume",
@@ -886,8 +886,8 @@
         "priceBoard": {
           "sourceId": "mubasherPrices",
           "title": "Mubasher EGX Price Board",
-          "currentRunOk": true,
-          "staleFallback": false,
+          "currentRunOk": false,
+          "staleFallback": true,
           "row": {
             "symbol": "ADIB",
             "sourceId": "mubasherPrices",
@@ -5631,7 +5631,7 @@
       "supportStatus": "دعم/مقاومة من الكاش",
       "planStatus": "خطة سعرية منطقية",
       "sourceCount": 4,
-      "currentExternalSourceCount": 1,
+      "currentExternalSourceCount": 0,
       "sources": {
         "volume": {
           "sourceId": "mubasherVolume",
@@ -5699,8 +5699,8 @@
         "priceBoard": {
           "sourceId": "mubasherPrices",
           "title": "Mubasher EGX Price Board",
-          "currentRunOk": true,
-          "staleFallback": false,
+          "currentRunOk": false,
+          "staleFallback": true,
           "row": {
             "symbol": "CRST",
             "sourceId": "mubasherPrices",
