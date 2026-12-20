@@ -1,7 +1,7 @@
 {
   "ok": true,
   "engine": "v8_9_1_confidence_guard",
-  "generatedAt": "2026-12-17T17:57:42.667Z",
+  "generatedAt": "2026-12-20T14:39:41.253Z",
   "score": 55,
   "state": "bad",
   "summary": {
@@ -10,7 +10,7 @@
     "totalSymbols": 224,
     "sourceCoveragePct": 0,
     "stalePrices": 224,
-    "priceConflicts": 207,
+    "priceConflicts": 205,
     "guards": 3
   },
   "guards": [
@@ -32,18 +32,48 @@
       "id": "price_conflict",
       "level": "critical",
       "title": "تعارض أسعار",
-      "message": "عدد التعارضات 207",
+      "message": "عدد التعارضات 205",
       "action": "امنع ترقية أي سهم متعارض إلى تنفيذ"
     }
   ],
   "rows": [
     {
-      "symbol": "COMI",
-      "name": "البنك التجاري الدولي",
-      "grade": "P3",
-      "rawProbability": 60,
-      "guardedProbability": 41,
-      "finalScore": 57,
+      "symbol": "ELKA",
+      "name": "القاهرة للإسكان والتعمير",
+      "grade": "Watch",
+      "rawProbability": 59,
+      "guardedProbability": 40,
+      "finalScore": 54,
+      "historySessions": 7,
+      "priceState": "stale",
+      "notes": [
+        "تاريخ محدود 7/50",
+        "سعر قديم",
+        "قيود: سعر قديم، R/R ضعيف"
+      ]
+    },
+    {
+      "symbol": "SPIN",
+      "name": "سبينالكس",
+      "grade": "Watch",
+      "rawProbability": 57,
+      "guardedProbability": 38,
+      "finalScore": 53,
+      "historySessions": 8,
+      "priceState": "stale",
+      "notes": [
+        "تاريخ محدود 8/50",
+        "سعر قديم",
+        "قيود: سعر قديم، R/R ضعيف"
+      ]
+    },
+    {
+      "symbol": "AXPH",
+      "name": "الإسكندرية للأدوية",
+      "grade": "Watch",
+      "rawProbability": 56,
+      "guardedProbability": 37,
+      "finalScore": 53,
       "historySessions": 8,
       "priceState": "stale",
       "notes": [
@@ -95,6 +125,21 @@
         "تاريخ محدود 3/50",
         "سعر قديم",
         "قيود: سعر قديم، R/R ضعيف"
+      ]
+    },
+    {
+      "symbol": "MFPC",
+      "name": "موبكو",
+      "grade": "Watch",
+      "rawProbability": 48,
+      "guardedProbability": 29,
+      "finalScore": 47,
+      "historySessions": 8,
+      "priceState": "stale",
+      "notes": [
+        "تاريخ محدود 8/50",
+        "سعر قديم",
+        "قيود: سعر قديم"
       ]
     },
     {
@@ -383,6 +428,21 @@
       ]
     },
     {
+      "symbol": "COMI",
+      "name": "البنك التجاري الدولي",
+      "grade": "Blocked",
+      "rawProbability": 42,
+      "guardedProbability": 6,
+      "finalScore": 39,
+      "historySessions": 8,
+      "priceState": "conflict",
+      "notes": [
+        "تاريخ محدود 8/50",
+        "تعارض سعر",
+        "قيود: تعارض سعر، سعر قديم، R/R ضعيف"
+      ]
+    },
+    {
       "symbol": "KORA",
       "name": "قرة للطاقة",
       "grade": "Blocked",
@@ -513,21 +573,6 @@
       "priceState": "conflict",
       "notes": [
         "تاريخ محدود 8/50",
-        "تعارض سعر",
-        "قيود: تعارض سعر، سعر قديم، R/R ضعيف"
-      ]
-    },
-    {
-      "symbol": "ELKA",
-      "name": "القاهرة للإسكان والتعمير",
-      "grade": "Blocked",
-      "rawProbability": 41,
-      "guardedProbability": 5,
-      "finalScore": 36,
-      "historySessions": 7,
-      "priceState": "conflict",
-      "notes": [
-        "تاريخ محدود 7/50",
         "تعارض سعر",
         "قيود: تعارض سعر، سعر قديم، R/R ضعيف"
       ]
@@ -755,21 +800,6 @@
         "تاريخ محدود 7/50",
         "تعارض سعر",
         "قيود: تعارض سعر، سعر قديم"
-      ]
-    },
-    {
-      "symbol": "SPIN",
-      "name": "سبينالكس",
-      "grade": "Blocked",
-      "rawProbability": 39,
-      "guardedProbability": 5,
-      "finalScore": 35,
-      "historySessions": 8,
-      "priceState": "conflict",
-      "notes": [
-        "تاريخ محدود 8/50",
-        "تعارض سعر",
-        "قيود: تعارض سعر، سعر قديم، R/R ضعيف"
       ]
     },
     {
@@ -1073,21 +1103,6 @@
       ]
     },
     {
-      "symbol": "AXPH",
-      "name": "الإسكندرية للأدوية",
-      "grade": "Blocked",
-      "rawProbability": 38,
-      "guardedProbability": 5,
-      "finalScore": 34,
-      "historySessions": 8,
-      "priceState": "conflict",
-      "notes": [
-        "تاريخ محدود 8/50",
-        "تعارض سعر",
-        "قيود: تعارض سعر، سعر قديم، R/R ضعيف"
-      ]
-    },
-    {
       "symbol": "AMES",
       "name": "مركز الإسكندرية الطبي",
       "grade": "Blocked",
@@ -1218,21 +1233,6 @@
       "priceState": "conflict",
       "notes": [
         "تاريخ محدود 7/50",
-        "تعارض سعر",
-        "قيود: تعارض سعر، سعر قديم"
-      ]
-    },
-    {
-      "symbol": "EXPA",
-      "name": "البنك المصري لتنمية الصادرات",
-      "grade": "Blocked",
-      "rawProbability": 35,
-      "guardedProbability": 5,
-      "finalScore": 34,
-      "historySessions": 8,
-      "priceState": "conflict",
-      "notes": [
-        "تاريخ محدود 8/50",
         "تعارض سعر",
         "قيود: تعارض سعر، سعر قديم"
       ]
