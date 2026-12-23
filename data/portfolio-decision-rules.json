@@ -1,19 +1,9 @@
 {
   "ok": true,
   "engine": "v9_6_portfolio_decision_rules",
-  "generatedAt": "2026-12-23T15:53:57.673Z",
+  "generatedAt": "2026-12-23T19:03:54.378Z",
   "total": 221,
   "rules": [
-    {
-      "symbol": "COMI",
-      "grade": "P3",
-      "action": "watch_only",
-      "targetProbability": 60,
-      "expectedReturnPct": -0.43,
-      "rr": 0.45,
-      "priceState": "stale",
-      "why": "احتمال الهدف 60% | ربح هدف1 1.5% | عائد متوقع -0.4% | R/R 0.45 | السعر قديم | تاريخ 8/50 | قيود: سعر قديم، R/R ضعيف"
-    },
     {
       "symbol": "TYCN",
       "grade": "P3",
@@ -113,6 +103,16 @@
       "rr": 2.06,
       "priceState": "conflict",
       "why": "احتمال الهدف 37% | ربح هدف1 9.3% | عائد متوقع 0.6% | R/R 2.06 | السعر متعارض | تاريخ 7/50 | قيود: تعارض سعر، سعر قديم"
+    },
+    {
+      "symbol": "COMI",
+      "grade": "P3",
+      "action": "watch_only",
+      "targetProbability": 42,
+      "expectedReturnPct": -1.31,
+      "rr": 0.45,
+      "priceState": "conflict",
+      "why": "احتمال الهدف 42% | ربح هدف1 1.5% | عائد متوقع -1.3% | R/R 0.45 | السعر متعارض | تاريخ 8/50 | قيود: تعارض سعر، سعر قديم، R/R ضعيف"
     },
     {
       "symbol": "KORA",
@@ -1005,16 +1005,6 @@
       "why": "احتمال الهدف 30% | ربح هدف1 0.6% | عائد متوقع -2.3% | R/R 0.17 | السعر متعارض | تاريخ 8/50 | قيود: تعارض سعر، سعر قديم، R/R ضعيف"
     },
     {
-      "symbol": "MCRO",
-      "grade": "P3",
-      "action": "watch_only",
-      "targetProbability": 30,
-      "expectedReturnPct": -2.42,
-      "rr": 0.4,
-      "priceState": "conflict",
-      "why": "احتمال الهدف 30% | ربح هدف1 1.7% | عائد متوقع -2.4% | R/R 0.40 | السعر متعارض | تاريخ 7/50 | قيود: تعارض سعر، سعر قديم، R/R ضعيف"
-    },
-    {
       "symbol": "ATQA",
       "grade": "P3",
       "action": "watch_only",
@@ -1173,16 +1163,6 @@
       "rr": 0.86,
       "priceState": "conflict",
       "why": "احتمال الهدف 28% | ربح هدف1 4.5% | عائد متوقع -2.5% | R/R 0.86 | السعر متعارض | تاريخ 7/50 | قيود: تعارض سعر، سعر قديم"
-    },
-    {
-      "symbol": "AALR",
-      "grade": "P3",
-      "action": "watch_only",
-      "targetProbability": 28,
-      "expectedReturnPct": -2.58,
-      "rr": 0.84,
-      "priceState": "conflict",
-      "why": "احتمال الهدف 28% | ربح هدف1 4.5% | عائد متوقع -2.6% | R/R 0.84 | السعر متعارض | تاريخ 7/50 | قيود: تعارض سعر، سعر قديم"
     },
     {
       "symbol": "IDRE",
@@ -1383,16 +1363,6 @@
       "rr": 0.28,
       "priceState": "conflict",
       "why": "احتمال الهدف 29% | ربح هدف1 1.5% | عائد متوقع -3.5% | R/R 0.28 | السعر متعارض | تاريخ 7/50 | قيود: تعارض سعر، سعر قديم، R/R ضعيف"
-    },
-    {
-      "symbol": "ARCC",
-      "grade": "P3",
-      "action": "watch_only",
-      "targetProbability": 29,
-      "expectedReturnPct": -3.49,
-      "rr": 0.24,
-      "priceState": "conflict",
-      "why": "احتمال الهدف 29% | ربح هدف1 1.3% | عائد متوقع -3.5% | R/R 0.24 | السعر متعارض | تاريخ 8/50 | قيود: تعارض سعر، سعر قديم، R/R ضعيف"
     },
     {
       "symbol": "SCEM",
@@ -1992,7 +1962,7 @@
       "expectedReturnPct": -5.61,
       "rr": 0.67,
       "priceState": "precision_risk",
-      "why": "احتمال الهدف 5% | ربح هدف1 4.1% | عائد متوقع -5.6% | R/R 0.67 | السعر دقة غير كافية | تاريخ 7/50 | قيود: تعارض سعر، سعر قديم، دقة سعر غير كافية، R/R ضعيف"
+      "why": "احتمال الهدف 5% | ربح هدف1 4.1% | عائد متوقع -5.6% | R/R 0.67 | السعر دقة غير كافية | تاريخ 7/50 | قيود: سعر قديم، دقة سعر غير كافية، R/R ضعيف"
     },
     {
       "symbol": "UNIP",
@@ -2105,6 +2075,16 @@
       "why": "احتمال الهدف 50% | ربح هدف1 3.5% | عائد متوقع -19.4% | R/R 0.08 | السعر قديم | تاريخ 3/50 | قيود: سعر قديم، R/R ضعيف"
     },
     {
+      "symbol": "MCRO",
+      "grade": "Watch",
+      "action": "watch",
+      "targetProbability": 48,
+      "expectedReturnPct": -1.37,
+      "rr": 0.4,
+      "priceState": "stale",
+      "why": "احتمال الهدف 48% | ربح هدف1 1.7% | عائد متوقع -1.4% | R/R 0.40 | السعر قديم | تاريخ 7/50 | قيود: سعر قديم، R/R ضعيف"
+    },
+    {
       "symbol": "UBEE",
       "grade": "Watch",
       "action": "watch",
@@ -2113,6 +2093,26 @@
       "rr": 1.11,
       "priceState": "stale",
       "why": "احتمال الهدف 46% | ربح هدف1 4.5% | عائد متوقع -0.1% | R/R 1.11 | السعر قديم | تاريخ 7/50 | قيود: سعر قديم"
+    },
+    {
+      "symbol": "AALR",
+      "grade": "Watch",
+      "action": "watch",
+      "targetProbability": 46,
+      "expectedReturnPct": -0.81,
+      "rr": 0.84,
+      "priceState": "stale",
+      "why": "احتمال الهدف 46% | ربح هدف1 4.5% | عائد متوقع -0.8% | R/R 0.84 | السعر قديم | تاريخ 7/50 | قيود: سعر قديم"
+    },
+    {
+      "symbol": "ARCC",
+      "grade": "Watch",
+      "action": "watch",
+      "targetProbability": 47,
+      "expectedReturnPct": -2.28,
+      "rr": 0.24,
+      "priceState": "stale",
+      "why": "احتمال الهدف 47% | ربح هدف1 1.3% | عائد متوقع -2.3% | R/R 0.24 | السعر قديم | تاريخ 8/50 | قيود: سعر قديم، R/R ضعيف"
     },
     {
       "symbol": "ELNA",
