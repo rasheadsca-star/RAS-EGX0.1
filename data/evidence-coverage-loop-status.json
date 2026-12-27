@@ -1,7 +1,7 @@
 {
   "ok": true,
   "engine": "v10_0_real_coverage_recovery_engine",
-  "generatedAt": "2026-12-24T18:50:37.146Z",
+  "generatedAt": "2026-12-27T15:27:25.946Z",
   "delayed": true,
   "note": "V10 uses internal cache as valid analysis evidence and separates analysis/watch coverage from executable trading permission.",
   "summary": {
@@ -24,7 +24,7 @@
     "sourcesOk": 5,
     "currentSourcesOk": 1,
     "staleFallbackSources": 4,
-    "totalExternalRows": 929,
+    "totalExternalRows": 945,
     "exclusionReasons": [
       {
         "reason": "سعر غير موجود",
@@ -111,7 +111,7 @@
       "currentRunOk": true,
       "staleFallback": false,
       "httpStatus": 200,
-      "count": 9,
+      "count": 25,
       "error": "",
       "attempt": 1
     }
@@ -225,7 +225,7 @@
       "exclusionReason": "",
       "basePrice": 206.24,
       "baseVolume": 22915,
-      "baseValue": 1159142
+      "baseValue": 2032973
     },
     {
       "symbol": "ABUK",
@@ -233,8 +233,8 @@
       "coverageStatus": "ANALYSIS_READY_INTERNAL_CACHE",
       "sourceStrengthScore": 100,
       "evidenceScore": 100,
-      "confirmationCount": 8,
-      "confirmations": 8,
+      "confirmationCount": 9,
+      "confirmations": 9,
       "confirmationSources": [
         "internal:price",
         "internal:volume/value",
@@ -243,7 +243,8 @@
         "internal:data quality",
         "external:volume",
         "external:liquidity",
-        "external:supportResistance"
+        "external:supportResistance",
+        "external:priceBoard"
       ],
       "evidenceSources": [
         "internal:price",
@@ -253,7 +254,8 @@
         "internal:data quality",
         "external:volume",
         "external:liquidity",
-        "external:supportResistance"
+        "external:supportResistance",
+        "external:priceBoard"
       ],
       "coreSignalCount": 5,
       "internalCacheUsed": true,
@@ -265,8 +267,8 @@
       "volumeStatus": "حجم/قيمة من الكاش",
       "supportStatus": "دعم/مقاومة من الكاش",
       "planStatus": "خطة سعرية منطقية",
-      "sourceCount": 3,
-      "currentExternalSourceCount": 0,
+      "sourceCount": 4,
+      "currentExternalSourceCount": 1,
       "sources": {
         "volume": {
           "sourceId": "mubasherVolume",
@@ -330,12 +332,31 @@
             "rowText": "ABUK/support-resistance','within",
             "fallback": true
           }
+        },
+        "priceBoard": {
+          "sourceId": "mubasherPrices",
+          "title": "Mubasher EGX Price Board",
+          "currentRunOk": true,
+          "staleFallback": false,
+          "row": {
+            "symbol": "ABUK",
+            "sourceId": "mubasherPrices",
+            "group": "priceBoard",
+            "rowIndex": 12,
+            "name": "ABUK",
+            "cells": [
+              "ABUK\"],\"source\":\"مباشر\",\"created"
+            ],
+            "numeric": [],
+            "rowText": "ABUK\"],\"source\":\"مباشر\",\"created",
+            "fallback": true
+          }
         }
       },
       "exclusionReason": "",
       "basePrice": 67.94,
       "baseVolume": 1477849,
-      "baseValue": 73015448
+      "baseValue": 29758796
     },
     {
       "symbol": "ACAMD",
@@ -445,7 +466,7 @@
       "exclusionReason": "",
       "basePrice": 2.25,
       "baseVolume": 20244005,
-      "baseValue": 47363988
+      "baseValue": 32356644
     },
     {
       "symbol": "ACAP",
@@ -665,7 +686,7 @@
       "exclusionReason": "",
       "basePrice": 9.23,
       "baseVolume": 1145484,
-      "baseValue": 7985945
+      "baseValue": 6940498
     },
     {
       "symbol": "ADCI",
@@ -775,7 +796,7 @@
       "exclusionReason": "",
       "basePrice": 240.97,
       "baseVolume": 58412,
-      "baseValue": 528397
+      "baseValue": 374533
     },
     {
       "symbol": "ADIB",
@@ -885,7 +906,7 @@
       "exclusionReason": "",
       "basePrice": 46.64,
       "baseVolume": 1594922,
-      "baseValue": 13880269
+      "baseValue": 20712614
     },
     {
       "symbol": "ADPC",
@@ -995,7 +1016,7 @@
       "exclusionReason": "",
       "basePrice": 3.45,
       "baseVolume": 1243483,
-      "baseValue": 2710102
+      "baseValue": 5339179
     },
     {
       "symbol": "AFDI",
@@ -1105,7 +1126,7 @@
       "exclusionReason": "",
       "basePrice": 44.34,
       "baseVolume": 91077,
-      "baseValue": 2246109
+      "baseValue": 3517864
     },
     {
       "symbol": "AFMC",
@@ -1215,7 +1236,7 @@
       "exclusionReason": "",
       "basePrice": 69.44,
       "baseVolume": 23685,
-      "baseValue": 3150963
+      "baseValue": 3792849
     },
     {
       "symbol": "AIDC",
@@ -1325,7 +1346,7 @@
       "exclusionReason": "",
       "basePrice": 0.67,
       "baseVolume": 31229358,
-      "baseValue": 10086576
+      "baseValue": 15206269
     },
     {
       "symbol": "AIHC",
@@ -1435,7 +1456,7 @@
       "exclusionReason": "",
       "basePrice": 0.47,
       "baseVolume": 34963570,
-      "baseValue": 10739356
+      "baseValue": 27977116
     },
     {
       "symbol": "AJWA",
@@ -1545,7 +1566,7 @@
       "exclusionReason": "",
       "basePrice": 179.07,
       "baseVolume": 47404,
-      "baseValue": 6507728
+      "baseValue": 18279416
     },
     {
       "symbol": "ALCN",
@@ -1655,7 +1676,7 @@
       "exclusionReason": "",
       "basePrice": 28.34,
       "baseVolume": 150499,
-      "baseValue": 4181251
+      "baseValue": 4364859
     },
     {
       "symbol": "ALUM",
@@ -1765,7 +1786,7 @@
       "exclusionReason": "",
       "basePrice": 21.45,
       "baseVolume": 131456,
-      "baseValue": 492872
+      "baseValue": 2293770
     },
     {
       "symbol": "AMER",
@@ -1875,7 +1896,7 @@
       "exclusionReason": "",
       "basePrice": 2.42,
       "baseVolume": 14698793,
-      "baseValue": 204481888
+      "baseValue": 104645864
     },
     {
       "symbol": "AMES",
@@ -1985,7 +2006,7 @@
       "exclusionReason": "",
       "basePrice": 60.51,
       "baseVolume": 917255,
-      "baseValue": 45903220
+      "baseValue": 27959842
     },
     {
       "symbol": "AMIA",
@@ -2095,7 +2116,7 @@
       "exclusionReason": "",
       "basePrice": 8.72,
       "baseVolume": 351463,
-      "baseValue": 7898480
+      "baseValue": 10543513
     },
     {
       "symbol": "AMOC",
@@ -2205,7 +2226,7 @@
       "exclusionReason": "",
       "basePrice": 7.76,
       "baseVolume": 3388140,
-      "baseValue": 40412908
+      "baseValue": 45803608
     },
     {
       "symbol": "APSW",
@@ -2315,7 +2336,7 @@
       "exclusionReason": "",
       "basePrice": 8.48,
       "baseVolume": 58731,
-      "baseValue": 373694
+      "baseValue": 611241
     },
     {
       "symbol": "ARAB",
@@ -2425,7 +2446,7 @@
       "exclusionReason": "",
       "basePrice": 0.21,
       "baseVolume": 201126446,
-      "baseValue": 217973040
+      "baseValue": 135651520
     },
     {
       "symbol": "ARCC",
@@ -2433,8 +2454,8 @@
       "coverageStatus": "ANALYSIS_READY_INTERNAL_CACHE",
       "sourceStrengthScore": 100,
       "evidenceScore": 100,
-      "confirmationCount": 9,
-      "confirmations": 9,
+      "confirmationCount": 8,
+      "confirmations": 8,
       "confirmationSources": [
         "internal:price",
         "internal:volume/value",
@@ -2443,8 +2464,7 @@
         "internal:data quality",
         "external:volume",
         "external:liquidity",
-        "external:supportResistance",
-        "external:priceBoard"
+        "external:supportResistance"
       ],
       "evidenceSources": [
         "internal:price",
@@ -2454,8 +2474,7 @@
         "internal:data quality",
         "external:volume",
         "external:liquidity",
-        "external:supportResistance",
-        "external:priceBoard"
+        "external:supportResistance"
       ],
       "coreSignalCount": 5,
       "internalCacheUsed": true,
@@ -2467,8 +2486,8 @@
       "volumeStatus": "حجم/قيمة من الكاش",
       "supportStatus": "دعم/مقاومة من الكاش",
       "planStatus": "خطة سعرية منطقية",
-      "sourceCount": 4,
-      "currentExternalSourceCount": 1,
+      "sourceCount": 3,
+      "currentExternalSourceCount": 0,
       "sources": {
         "volume": {
           "sourceId": "mubasherVolume",
@@ -2530,25 +2549,6 @@
             ],
             "numeric": [],
             "rowText": "ARCC/support-resistance','within",
-            "fallback": true
-          }
-        },
-        "priceBoard": {
-          "sourceId": "mubasherPrices",
-          "title": "Mubasher EGX Price Board",
-          "currentRunOk": true,
-          "staleFallback": false,
-          "row": {
-            "symbol": "ARCC",
-            "sourceId": "mubasherPrices",
-            "group": "priceBoard",
-            "rowIndex": 6,
-            "name": "ARCC",
-            "cells": [
-              "ARCC\"],\"source\":\"مباشر\",\"created"
-            ],
-            "numeric": [],
-            "rowText": "ARCC\"],\"source\":\"مباشر\",\"created",
             "fallback": true
           }
         }
@@ -2666,7 +2666,7 @@
       "exclusionReason": "",
       "basePrice": 1.56,
       "baseVolume": 14839261,
-      "baseValue": 15172639
+      "baseValue": 15200338
     },
     {
       "symbol": "ARVA",
@@ -2948,7 +2948,7 @@
       "exclusionReason": "",
       "basePrice": 0.32,
       "baseVolume": 39126645,
-      "baseValue": 3821413
+      "baseValue": 4158018
     },
     {
       "symbol": "ATLC",
@@ -3058,7 +3058,7 @@
       "exclusionReason": "",
       "basePrice": 5.27,
       "baseVolume": 895173,
-      "baseValue": 2477845
+      "baseValue": 4487577
     },
     {
       "symbol": "ATQA",
@@ -3168,7 +3168,7 @@
       "exclusionReason": "",
       "basePrice": 9.47,
       "baseVolume": 4094503,
-      "baseValue": 15031906
+      "baseValue": 14107016
     },
     {
       "symbol": "AXPH",
@@ -3278,7 +3278,7 @@
       "exclusionReason": "",
       "basePrice": 1212.35,
       "baseVolume": 17728,
-      "baseValue": 719356
+      "baseValue": 1688598
     },
     {
       "symbol": "BINV",
@@ -3388,7 +3388,7 @@
       "exclusionReason": "",
       "basePrice": 46.04,
       "baseVolume": 27125,
-      "baseValue": 320026
+      "baseValue": 120861
     },
     {
       "symbol": "BIOC",
@@ -3608,7 +3608,7 @@
       "exclusionReason": "",
       "basePrice": 4.88,
       "baseVolume": 5929934,
-      "baseValue": 13072069
+      "baseValue": 59965584
     },
     {
       "symbol": "BTFH",
@@ -3718,7 +3718,7 @@
       "exclusionReason": "",
       "basePrice": 2.97,
       "baseVolume": 81001361,
-      "baseValue": 53622556
+      "baseValue": 107750440
     },
     {
       "symbol": "CAED",
@@ -3726,8 +3726,8 @@
       "coverageStatus": "ANALYSIS_READY_INTERNAL_CACHE",
       "sourceStrengthScore": 100,
       "evidenceScore": 100,
-      "confirmationCount": 9,
-      "confirmations": 9,
+      "confirmationCount": 8,
+      "confirmations": 8,
       "confirmationSources": [
         "internal:price",
         "internal:volume/value",
@@ -3736,8 +3736,7 @@
         "internal:data quality",
         "external:volume",
         "external:liquidity",
-        "external:supportResistance",
-        "external:priceBoard"
+        "external:supportResistance"
       ],
       "evidenceSources": [
         "internal:price",
@@ -3747,8 +3746,7 @@
         "internal:data quality",
         "external:volume",
         "external:liquidity",
-        "external:supportResistance",
-        "external:priceBoard"
+        "external:supportResistance"
       ],
       "coreSignalCount": 5,
       "internalCacheUsed": true,
@@ -3760,8 +3758,8 @@
       "volumeStatus": "حجم/قيمة من الكاش",
       "supportStatus": "دعم/مقاومة من الكاش",
       "planStatus": "خطة سعرية منطقية",
-      "sourceCount": 4,
-      "currentExternalSourceCount": 1,
+      "sourceCount": 3,
+      "currentExternalSourceCount": 0,
       "sources": {
         "volume": {
           "sourceId": "mubasherVolume",
@@ -3825,31 +3823,12 @@
             "rowText": "CAED/support-resistance','within",
             "fallback": true
           }
-        },
-        "priceBoard": {
-          "sourceId": "mubasherPrices",
-          "title": "Mubasher EGX Price Board",
-          "currentRunOk": true,
-          "staleFallback": false,
-          "row": {
-            "symbol": "CAED",
-            "sourceId": "mubasherPrices",
-            "group": "priceBoard",
-            "rowIndex": 5,
-            "name": "CAED",
-            "cells": [
-              "CAED\"],\"source\":\"مباشر\",\"created"
-            ],
-            "numeric": [],
-            "rowText": "CAED\"],\"source\":\"مباشر\",\"created",
-            "fallback": true
-          }
         }
       },
       "exclusionReason": "",
       "basePrice": 71.33,
       "baseVolume": 70708,
-      "baseValue": 1887359
+      "baseValue": 1898547
     },
     {
       "symbol": "CANA",
@@ -3959,7 +3938,7 @@
       "exclusionReason": "",
       "basePrice": 35.74,
       "baseVolume": 63549,
-      "baseValue": 3100986
+      "baseValue": 15998961
     },
     {
       "symbol": "CCAP",
@@ -4069,7 +4048,7 @@
       "exclusionReason": "",
       "basePrice": 5.04,
       "baseVolume": 149136890,
-      "baseValue": 180722960
+      "baseValue": 517981696
     },
     {
       "symbol": "CCRS",
@@ -4179,7 +4158,7 @@
       "exclusionReason": "",
       "basePrice": 2.32,
       "baseVolume": 3372338,
-      "baseValue": 15882689
+      "baseValue": 11562329
     },
     {
       "symbol": "CEFM",
@@ -4289,7 +4268,7 @@
       "exclusionReason": "",
       "basePrice": 100.07,
       "baseVolume": 7361,
-      "baseValue": 207575
+      "baseValue": 533213
     },
     {
       "symbol": "CERA",
@@ -4399,7 +4378,7 @@
       "exclusionReason": "",
       "basePrice": 1.22,
       "baseVolume": 9182420,
-      "baseValue": 5160006
+      "baseValue": 5399871
     },
     {
       "symbol": "CFGH",
@@ -4509,7 +4488,7 @@
       "exclusionReason": "",
       "basePrice": 0.102,
       "baseVolume": 34730,
-      "baseValue": 347
+      "baseValue": 18756
     },
     {
       "symbol": "CICH",
@@ -4729,7 +4708,7 @@
       "exclusionReason": "",
       "basePrice": 23.92,
       "baseVolume": 171636,
-      "baseValue": 3425495
+      "baseValue": 1929480
     },
     {
       "symbol": "CIRA",
@@ -4737,8 +4716,8 @@
       "coverageStatus": "ANALYSIS_READY_INTERNAL_CACHE",
       "sourceStrengthScore": 100,
       "evidenceScore": 100,
-      "confirmationCount": 8,
-      "confirmations": 8,
+      "confirmationCount": 9,
+      "confirmations": 9,
       "confirmationSources": [
         "internal:price",
         "internal:volume/value",
@@ -4747,7 +4726,8 @@
         "internal:data quality",
         "external:volume",
         "external:liquidity",
-        "external:supportResistance"
+        "external:supportResistance",
+        "external:priceBoard"
       ],
       "evidenceSources": [
         "internal:price",
@@ -4757,7 +4737,8 @@
         "internal:data quality",
         "external:volume",
         "external:liquidity",
-        "external:supportResistance"
+        "external:supportResistance",
+        "external:priceBoard"
       ],
       "coreSignalCount": 5,
       "internalCacheUsed": true,
@@ -4769,8 +4750,8 @@
       "volumeStatus": "حجم/قيمة من الكاش",
       "supportStatus": "دعم/مقاومة من الكاش",
       "planStatus": "خطة سعرية منطقية",
-      "sourceCount": 3,
-      "currentExternalSourceCount": 0,
+      "sourceCount": 4,
+      "currentExternalSourceCount": 1,
       "sources": {
         "volume": {
           "sourceId": "mubasherVolume",
@@ -4834,12 +4815,31 @@
             "rowText": "CIRA/support-resistance','within",
             "fallback": true
           }
+        },
+        "priceBoard": {
+          "sourceId": "mubasherPrices",
+          "title": "Mubasher EGX Price Board",
+          "currentRunOk": true,
+          "staleFallback": false,
+          "row": {
+            "symbol": "CIRA",
+            "sourceId": "mubasherPrices",
+            "group": "priceBoard",
+            "rowIndex": 25,
+            "name": "CIRA",
+            "cells": [
+              "CIRA "
+            ],
+            "numeric": [],
+            "rowText": "CIRA ",
+            "fallback": true
+          }
         }
       },
       "exclusionReason": "",
       "basePrice": 28.8,
       "baseVolume": 1037761,
-      "baseValue": 4245170
+      "baseValue": 3429663
     },
     {
       "symbol": "CLHO",
@@ -4949,7 +4949,7 @@
       "exclusionReason": "",
       "basePrice": 16.5,
       "baseVolume": 2213449,
-      "baseValue": 11444430
+      "baseValue": 25401344
     },
     {
       "symbol": "CNFN",
@@ -5059,7 +5059,7 @@
       "exclusionReason": "",
       "basePrice": 4.76,
       "baseVolume": 6003829,
-      "baseValue": 2473216
+      "baseValue": 5214817
     },
     {
       "symbol": "COMI",
@@ -5169,7 +5169,7 @@
       "exclusionReason": "",
       "basePrice": 127.4,
       "baseVolume": 2459727,
-      "baseValue": 97044032
+      "baseValue": 45097752
     },
     {
       "symbol": "COPR",
@@ -5389,7 +5389,7 @@
       "exclusionReason": "",
       "basePrice": 1.52,
       "baseVolume": 14335649,
-      "baseValue": 142314016
+      "baseValue": 170145104
     },
     {
       "symbol": "CPCI",
@@ -5499,7 +5499,7 @@
       "exclusionReason": "",
       "basePrice": 404.91,
       "baseVolume": 19125,
-      "baseValue": 595511
+      "baseValue": 730186
     },
     {
       "symbol": "CPME",
@@ -5609,7 +5609,7 @@
       "exclusionReason": "",
       "basePrice": 18,
       "baseVolume": 78440,
-      "baseValue": 6697421
+      "baseValue": 1698935
     },
     {
       "symbol": "CRST",
@@ -5829,7 +5829,7 @@
       "exclusionReason": "",
       "basePrice": 32.58,
       "baseVolume": 374486,
-      "baseValue": 3540681
+      "baseValue": 634489
     },
     {
       "symbol": "DAPH",
@@ -5939,7 +5939,7 @@
       "exclusionReason": "",
       "basePrice": 82.29,
       "baseVolume": 55653,
-      "baseValue": 6488907
+      "baseValue": 2910376
     },
     {
       "symbol": "DCCC",
@@ -6173,7 +6173,7 @@
       "exclusionReason": "",
       "basePrice": 2.51,
       "baseVolume": 515980,
-      "baseValue": 31708
+      "baseValue": 70791
     },
     {
       "symbol": "DOMT",
@@ -6283,7 +6283,7 @@
       "exclusionReason": "",
       "basePrice": 27.23,
       "baseVolume": 152975,
-      "baseValue": 798474
+      "baseValue": 31990438
     },
     {
       "symbol": "DSCW",
@@ -6393,7 +6393,7 @@
       "exclusionReason": "",
       "basePrice": 1.73,
       "baseVolume": 13099217,
-      "baseValue": 7611388
+      "baseValue": 15746479
     },
     {
       "symbol": "DTPP",
@@ -6503,7 +6503,7 @@
       "exclusionReason": "",
       "basePrice": 199.26,
       "baseVolume": 859249,
-      "baseValue": 8928214
+      "baseValue": 28966592
     },
     {
       "symbol": "EALR",
@@ -6613,7 +6613,7 @@
       "exclusionReason": "",
       "basePrice": 339.92,
       "baseVolume": 7585,
-      "baseValue": 857098
+      "baseValue": 947131
     },
     {
       "symbol": "EASB",
@@ -6723,7 +6723,7 @@
       "exclusionReason": "",
       "basePrice": 7.54,
       "baseVolume": 2675138,
-      "baseValue": 3124835
+      "baseValue": 2789261
     },
     {
       "symbol": "EAST",
@@ -6833,7 +6833,7 @@
       "exclusionReason": "",
       "basePrice": 37.26,
       "baseVolume": 426116,
-      "baseValue": 24999336
+      "baseValue": 11456819
     },
     {
       "symbol": "EBSC",
@@ -6943,7 +6943,7 @@
       "exclusionReason": "",
       "basePrice": 2.1,
       "baseVolume": 10886117,
-      "baseValue": 2412422
+      "baseValue": 1514534
     },
     {
       "symbol": "ECAP",
@@ -7053,7 +7053,7 @@
       "exclusionReason": "",
       "basePrice": 32.72,
       "baseVolume": 280282,
-      "baseValue": 2895928
+      "baseValue": 1339991
     },
     {
       "symbol": "EDFM",
@@ -7163,7 +7163,7 @@
       "exclusionReason": "",
       "basePrice": 358.96,
       "baseVolume": 870,
-      "baseValue": 133081
+      "baseValue": 119851
     },
     {
       "symbol": "EEII",
@@ -7273,7 +7273,7 @@
       "exclusionReason": "",
       "basePrice": 2.5,
       "baseVolume": 12466359,
-      "baseValue": 9186278
+      "baseValue": 18010342
     },
     {
       "symbol": "EFIC",
@@ -7383,7 +7383,7 @@
       "exclusionReason": "",
       "basePrice": 186.24,
       "baseVolume": 31011,
-      "baseValue": 5992572
+      "baseValue": 3823674
     },
     {
       "symbol": "EFID",
@@ -7493,7 +7493,7 @@
       "exclusionReason": "",
       "basePrice": 27.37,
       "baseVolume": 630474,
-      "baseValue": 16500882
+      "baseValue": 13931646
     },
     {
       "symbol": "EFIH",
@@ -7603,7 +7603,7 @@
       "exclusionReason": "",
       "basePrice": 20.93,
       "baseVolume": 1589570,
-      "baseValue": 10339595
+      "baseValue": 19892034
     },
     {
       "symbol": "EGAL",
@@ -7713,7 +7713,7 @@
       "exclusionReason": "",
       "basePrice": 285.88,
       "baseVolume": 104529,
-      "baseValue": 30848076
+      "baseValue": 30681248
     },
     {
       "symbol": "EGAS",
@@ -7823,7 +7823,7 @@
       "exclusionReason": "",
       "basePrice": 49.63,
       "baseVolume": 61308,
-      "baseValue": 1679139
+      "baseValue": 1165394
     },
     {
       "symbol": "EGBE",
@@ -7933,7 +7933,7 @@
       "exclusionReason": "",
       "basePrice": 0.45,
       "baseVolume": 17684,
-      "baseValue": 1880
+      "baseValue": 422473
     },
     {
       "symbol": "EGCH",
@@ -8043,7 +8043,7 @@
       "exclusionReason": "",
       "basePrice": 12.25,
       "baseVolume": 1714118,
-      "baseValue": 15978594
+      "baseValue": 7696325
     },
     {
       "symbol": "EGTS",
@@ -8153,7 +8153,7 @@
       "exclusionReason": "",
       "basePrice": 17.7,
       "baseVolume": 3524544,
-      "baseValue": 16334748
+      "baseValue": 33984688
     },
     {
       "symbol": "EHDR",
@@ -8263,7 +8263,7 @@
       "exclusionReason": "",
       "basePrice": 2.5,
       "baseVolume": 5283809,
-      "baseValue": 3764554
+      "baseValue": 5233057
     },
     {
       "symbol": "ELEC",
@@ -8271,8 +8271,8 @@
       "coverageStatus": "ANALYSIS_READY_INTERNAL_CACHE",
       "sourceStrengthScore": 100,
       "evidenceScore": 100,
-      "confirmationCount": 8,
-      "confirmations": 8,
+      "confirmationCount": 9,
+      "confirmations": 9,
       "confirmationSources": [
         "internal:price",
         "internal:volume/value",
@@ -8281,7 +8281,8 @@
         "internal:data quality",
         "external:volume",
         "external:liquidity",
-        "external:supportResistance"
+        "external:supportResistance",
+        "external:priceBoard"
       ],
       "evidenceSources": [
         "internal:price",
@@ -8291,7 +8292,8 @@
         "internal:data quality",
         "external:volume",
         "external:liquidity",
-        "external:supportResistance"
+        "external:supportResistance",
+        "external:priceBoard"
       ],
       "coreSignalCount": 5,
       "internalCacheUsed": true,
@@ -8303,8 +8305,8 @@
       "volumeStatus": "حجم/قيمة من الكاش",
       "supportStatus": "دعم/مقاومة من الكاش",
       "planStatus": "خطة سعرية منطقية",
-      "sourceCount": 3,
-      "currentExternalSourceCount": 0,
+      "sourceCount": 4,
+      "currentExternalSourceCount": 1,
       "sources": {
         "volume": {
           "sourceId": "mubasherVolume",
@@ -8368,12 +8370,31 @@
             "rowText": "ELEC/support-resistance','within",
             "fallback": true
           }
+        },
+        "priceBoard": {
+          "sourceId": "mubasherPrices",
+          "title": "Mubasher EGX Price Board",
+          "currentRunOk": true,
+          "staleFallback": false,
+          "row": {
+            "symbol": "ELEC",
+            "sourceId": "mubasherPrices",
+            "group": "priceBoard",
+            "rowIndex": 11,
+            "name": "ELEC",
+            "cells": [
+              "ELEC\"],\"source\":\"مباشر\",\"created"
+            ],
+            "numeric": [],
+            "rowText": "ELEC\"],\"source\":\"مباشر\",\"created",
+            "fallback": true
+          }
         }
       },
       "exclusionReason": "",
       "basePrice": 2.1,
       "baseVolume": 5415040,
-      "baseValue": 26736650
+      "baseValue": 68037144
     },
     {
       "symbol": "ELKA",
@@ -8483,7 +8504,7 @@
       "exclusionReason": "",
       "basePrice": 1.36,
       "baseVolume": 86626327,
-      "baseValue": 3769368
+      "baseValue": 6285812
     },
     {
       "symbol": "ELNA",
@@ -8703,7 +8724,7 @@
       "exclusionReason": "",
       "basePrice": 11.61,
       "baseVolume": 2901189,
-      "baseValue": 20439394
+      "baseValue": 6145619
     },
     {
       "symbol": "ELWA",
@@ -8813,7 +8834,7 @@
       "exclusionReason": "",
       "basePrice": 1.95,
       "baseVolume": 607707,
-      "baseValue": 880903
+      "baseValue": 67492
     },
     {
       "symbol": "EMFD",
@@ -8923,7 +8944,7 @@
       "exclusionReason": "",
       "basePrice": 11.56,
       "baseVolume": 5087250,
-      "baseValue": 10882370
+      "baseValue": 26521054
     },
     {
       "symbol": "ENGC",
@@ -9033,7 +9054,7 @@
       "exclusionReason": "",
       "basePrice": 36.6,
       "baseVolume": 176562,
-      "baseValue": 1619819
+      "baseValue": 3164770
     },
     {
       "symbol": "EOSB",
@@ -9253,7 +9274,7 @@
       "exclusionReason": "",
       "basePrice": 8.7,
       "baseVolume": 292020,
-      "baseValue": 1877823
+      "baseValue": 1716810
     },
     {
       "symbol": "EPPK",
@@ -9261,15 +9282,16 @@
       "coverageStatus": "ANALYSIS_READY_INTERNAL_CACHE",
       "sourceStrengthScore": 100,
       "evidenceScore": 100,
-      "confirmationCount": 6,
-      "confirmations": 6,
+      "confirmationCount": 7,
+      "confirmations": 7,
       "confirmationSources": [
         "internal:price",
         "internal:volume/value",
         "internal:support/resistance",
         "internal:valid plan",
         "internal:data quality",
-        "external:supportResistance"
+        "external:supportResistance",
+        "external:priceBoard"
       ],
       "evidenceSources": [
         "internal:price",
@@ -9277,7 +9299,8 @@
         "internal:support/resistance",
         "internal:valid plan",
         "internal:data quality",
-        "external:supportResistance"
+        "external:supportResistance",
+        "external:priceBoard"
       ],
       "coreSignalCount": 5,
       "internalCacheUsed": true,
@@ -9289,8 +9312,8 @@
       "volumeStatus": "حجم/قيمة من الكاش",
       "supportStatus": "دعم/مقاومة من الكاش",
       "planStatus": "خطة سعرية منطقية",
-      "sourceCount": 1,
-      "currentExternalSourceCount": 0,
+      "sourceCount": 2,
+      "currentExternalSourceCount": 1,
       "sources": {
         "supportResistance": {
           "sourceId": "mubasherSupportResistance",
@@ -9308,6 +9331,25 @@
             ],
             "numeric": [],
             "rowText": "EPPK/support-resistance','within",
+            "fallback": true
+          }
+        },
+        "priceBoard": {
+          "sourceId": "mubasherPrices",
+          "title": "Mubasher EGX Price Board",
+          "currentRunOk": true,
+          "staleFallback": false,
+          "row": {
+            "symbol": "EPPK",
+            "sourceId": "mubasherPrices",
+            "group": "priceBoard",
+            "rowIndex": 23,
+            "name": "EPPK",
+            "cells": [
+              "EPPK\",\"sector"
+            ],
+            "numeric": [],
+            "rowText": "EPPK\",\"sector",
             "fallback": true
           }
         }
@@ -9425,7 +9467,7 @@
       "exclusionReason": "",
       "basePrice": 93.98,
       "baseVolume": 269394,
-      "baseValue": 61529828
+      "baseValue": 50507788
     },
     {
       "symbol": "ETRS",
@@ -9433,8 +9475,8 @@
       "coverageStatus": "ANALYSIS_READY_INTERNAL_CACHE",
       "sourceStrengthScore": 100,
       "evidenceScore": 100,
-      "confirmationCount": 8,
-      "confirmations": 8,
+      "confirmationCount": 9,
+      "confirmations": 9,
       "confirmationSources": [
         "internal:price",
         "internal:volume/value",
@@ -9443,7 +9485,8 @@
         "internal:data quality",
         "external:volume",
         "external:liquidity",
-        "external:supportResistance"
+        "external:supportResistance",
+        "external:priceBoard"
       ],
       "evidenceSources": [
         "internal:price",
@@ -9453,7 +9496,8 @@
         "internal:data quality",
         "external:volume",
         "external:liquidity",
-        "external:supportResistance"
+        "external:supportResistance",
+        "external:priceBoard"
       ],
       "coreSignalCount": 5,
       "internalCacheUsed": true,
@@ -9465,8 +9509,8 @@
       "volumeStatus": "حجم/قيمة من الكاش",
       "supportStatus": "دعم/مقاومة من الكاش",
       "planStatus": "خطة سعرية منطقية",
-      "sourceCount": 3,
-      "currentExternalSourceCount": 0,
+      "sourceCount": 4,
+      "currentExternalSourceCount": 1,
       "sources": {
         "volume": {
           "sourceId": "mubasherVolume",
@@ -9528,6 +9572,25 @@
             ],
             "numeric": [],
             "rowText": "ETRS/support-resistance','within",
+            "fallback": true
+          }
+        },
+        "priceBoard": {
+          "sourceId": "mubasherPrices",
+          "title": "Mubasher EGX Price Board",
+          "currentRunOk": true,
+          "staleFallback": false,
+          "row": {
+            "symbol": "ETRS",
+            "sourceId": "mubasherPrices",
+            "group": "priceBoard",
+            "rowIndex": 10,
+            "name": "ETRS",
+            "cells": [
+              "ETRS\"],\"source\":\"مباشر\",\"created"
+            ],
+            "numeric": [],
+            "rowText": "ETRS\"],\"source\":\"مباشر\",\"created",
             "fallback": true
           }
         }
@@ -9645,7 +9708,7 @@
       "exclusionReason": "",
       "basePrice": 18.33,
       "baseVolume": 1241456,
-      "baseValue": 4840577
+      "baseValue": 23070682
     },
     {
       "symbol": "FAIT",
@@ -9755,7 +9818,7 @@
       "exclusionReason": "",
       "basePrice": 36.98,
       "baseVolume": 105576,
-      "baseValue": 1828145
+      "baseValue": 572972
     },
     {
       "symbol": "FAITA",
@@ -9975,7 +10038,7 @@
       "exclusionReason": "",
       "basePrice": 73.55,
       "baseVolume": 35316,
-      "baseValue": 2077866
+      "baseValue": 1337023
     },
     {
       "symbol": "FWRY",
@@ -10085,7 +10148,7 @@
       "exclusionReason": "",
       "basePrice": 18.37,
       "baseVolume": 5627677,
-      "baseValue": 49052544
+      "baseValue": 28673886
     },
     {
       "symbol": "GBCO",
@@ -10195,7 +10258,7 @@
       "exclusionReason": "",
       "basePrice": 32.07,
       "baseVolume": 1039876,
-      "baseValue": 35859028
+      "baseValue": 78316016
     },
     {
       "symbol": "GDWA",
@@ -10305,7 +10368,7 @@
       "exclusionReason": "",
       "basePrice": 0.76,
       "baseVolume": 9179259,
-      "baseValue": 6909930
+      "baseValue": 4096398
     },
     {
       "symbol": "GGCC",
@@ -10415,7 +10478,7 @@
       "exclusionReason": "",
       "basePrice": 0.49,
       "baseVolume": 54452263,
-      "baseValue": 5680666
+      "baseValue": 4564579
     },
     {
       "symbol": "GGRN",
@@ -10525,7 +10588,7 @@
       "exclusionReason": "",
       "basePrice": 1.41,
       "baseVolume": 7033449,
-      "baseValue": 3165498
+      "baseValue": 1565775
     },
     {
       "symbol": "GIHD",
@@ -10635,7 +10698,7 @@
       "exclusionReason": "",
       "basePrice": 42.06,
       "baseVolume": 75796,
-      "baseValue": 3128564
+      "baseValue": 3440390
     },
     {
       "symbol": "GMCI",
@@ -10745,7 +10808,7 @@
       "exclusionReason": "",
       "basePrice": 1.86,
       "baseVolume": 740993,
-      "baseValue": 15329
+      "baseValue": 92380
     },
     {
       "symbol": "GPIM",
@@ -10855,7 +10918,7 @@
       "exclusionReason": "",
       "basePrice": 1.11,
       "baseVolume": 7243236,
-      "baseValue": 3299610
+      "baseValue": 7632523
     },
     {
       "symbol": "GRCA",
@@ -10965,7 +11028,7 @@
       "exclusionReason": "",
       "basePrice": 52.29,
       "baseVolume": 25066,
-      "baseValue": 5660731
+      "baseValue": 4457185
     },
     {
       "symbol": "GSSC",
@@ -11075,7 +11138,7 @@
       "exclusionReason": "",
       "basePrice": 244.44,
       "baseVolume": 9363,
-      "baseValue": 348075
+      "baseValue": 150066
     },
     {
       "symbol": "GTEX",
@@ -11185,7 +11248,7 @@
       "exclusionReason": "",
       "basePrice": 0.03,
       "baseVolume": 270736,
-      "baseValue": 77
+      "baseValue": 612
     },
     {
       "symbol": "GTWL",
@@ -11295,7 +11358,7 @@
       "exclusionReason": "",
       "basePrice": 89.74,
       "baseVolume": 2088206,
-      "baseValue": 29980794
+      "baseValue": 18980392
     },
     {
       "symbol": "HDBK",
@@ -11405,7 +11468,7 @@
       "exclusionReason": "",
       "basePrice": 166.67,
       "baseVolume": 203039,
-      "baseValue": 13551097
+      "baseValue": 4068898
     },
     {
       "symbol": "HELI",
@@ -11515,7 +11578,7 @@
       "exclusionReason": "",
       "basePrice": 6.43,
       "baseVolume": 10011393,
-      "baseValue": 79716880
+      "baseValue": 26214216
     },
     {
       "symbol": "HRHO",
@@ -11625,7 +11688,7 @@
       "exclusionReason": "",
       "basePrice": 26.96,
       "baseVolume": 2572122,
-      "baseValue": 31624166
+      "baseValue": 27315102
     },
     {
       "symbol": "ICID",
@@ -11735,7 +11798,7 @@
       "exclusionReason": "",
       "basePrice": 7.98,
       "baseVolume": 489696,
-      "baseValue": 65545
+      "baseValue": 40068804
     },
     {
       "symbol": "IDRE",
@@ -11845,7 +11908,7 @@
       "exclusionReason": "",
       "basePrice": 43.65,
       "baseVolume": 381906,
-      "baseValue": 799524
+      "baseValue": 1963626
     },
     {
       "symbol": "IFAP",
@@ -11955,7 +12018,7 @@
       "exclusionReason": "",
       "basePrice": 19.33,
       "baseVolume": 83753,
-      "baseValue": 8190603
+      "baseValue": 4029728
     },
     {
       "symbol": "INFI",
@@ -12065,7 +12128,7 @@
       "exclusionReason": "",
       "basePrice": 93.41,
       "baseVolume": 65963,
-      "baseValue": 11514390
+      "baseValue": 5188337
     },
     {
       "symbol": "IRON",
@@ -12175,7 +12238,7 @@
       "exclusionReason": "",
       "basePrice": 32.21,
       "baseVolume": 169859,
-      "baseValue": 2861742
+      "baseValue": 2838387
     },
     {
       "symbol": "ISMA",
@@ -12285,7 +12348,7 @@
       "exclusionReason": "",
       "basePrice": 28.15,
       "baseVolume": 613331,
-      "baseValue": 2227983
+      "baseValue": 1958395
     },
     {
       "symbol": "ISMQ",
@@ -12395,7 +12458,7 @@
       "exclusionReason": "",
       "basePrice": 9.34,
       "baseVolume": 14471657,
-      "baseValue": 6706082
+      "baseValue": 5157550
     },
     {
       "symbol": "ISPH",
@@ -12505,7 +12568,7 @@
       "exclusionReason": "",
       "basePrice": 11.61,
       "baseVolume": 1798643,
-      "baseValue": 8346792
+      "baseValue": 12944517
     },
     {
       "symbol": "JUFO",
@@ -12615,7 +12678,7 @@
       "exclusionReason": "",
       "basePrice": 29.99,
       "baseVolume": 287540,
-      "baseValue": 7061822
+      "baseValue": 37236728
     },
     {
       "symbol": "KABO",
@@ -12725,7 +12788,7 @@
       "exclusionReason": "",
       "basePrice": 6.33,
       "baseVolume": 2198392,
-      "baseValue": 33633912
+      "baseValue": 62498724
     },
     {
       "symbol": "KORA",
@@ -12835,7 +12898,7 @@
       "exclusionReason": "",
       "basePrice": 3.45,
       "baseVolume": 140856835,
-      "baseValue": 20473484
+      "baseValue": 23299920
     },
     {
       "symbol": "KRDI",
@@ -12945,7 +13008,7 @@
       "exclusionReason": "",
       "basePrice": 0.34,
       "baseVolume": 19477896,
-      "baseValue": 18203246
+      "baseValue": 12999093
     },
     {
       "symbol": "KWIN",
@@ -13055,7 +13118,7 @@
       "exclusionReason": "",
       "basePrice": 67.44,
       "baseVolume": 89909,
-      "baseValue": 2011150
+      "baseValue": 983453
     },
     {
       "symbol": "KZPC",
@@ -13165,7 +13228,7 @@
       "exclusionReason": "",
       "basePrice": 8.47,
       "baseVolume": 327839,
-      "baseValue": 12265072
+      "baseValue": 8614382
     },
     {
       "symbol": "LCSW",
@@ -13275,7 +13338,7 @@
       "exclusionReason": "",
       "basePrice": 28.25,
       "baseVolume": 3819108,
-      "baseValue": 17695266
+      "baseValue": 23710604
     },
     {
       "symbol": "LUTS",
@@ -13385,7 +13448,7 @@
       "exclusionReason": "",
       "basePrice": 0.74,
       "baseVolume": 32204578,
-      "baseValue": 21939222
+      "baseValue": 15102658
     },
     {
       "symbol": "MAAL",
@@ -13495,7 +13558,7 @@
       "exclusionReason": "",
       "basePrice": 7.25,
       "baseVolume": 1608104,
-      "baseValue": 9435692
+      "baseValue": 7258016
     },
     {
       "symbol": "MASR",
@@ -13503,8 +13566,8 @@
       "coverageStatus": "ANALYSIS_READY_INTERNAL_CACHE",
       "sourceStrengthScore": 100,
       "evidenceScore": 100,
-      "confirmationCount": 8,
-      "confirmations": 8,
+      "confirmationCount": 9,
+      "confirmations": 9,
       "confirmationSources": [
         "internal:price",
         "internal:volume/value",
@@ -13513,7 +13576,8 @@
         "internal:data quality",
         "external:volume",
         "external:liquidity",
-        "external:supportResistance"
+        "external:supportResistance",
+        "external:priceBoard"
       ],
       "evidenceSources": [
         "internal:price",
@@ -13523,7 +13587,8 @@
         "internal:data quality",
         "external:volume",
         "external:liquidity",
-        "external:supportResistance"
+        "external:supportResistance",
+        "external:priceBoard"
       ],
       "coreSignalCount": 5,
       "internalCacheUsed": true,
@@ -13535,8 +13600,8 @@
       "volumeStatus": "حجم/قيمة من الكاش",
       "supportStatus": "دعم/مقاومة من الكاش",
       "planStatus": "خطة سعرية منطقية",
-      "sourceCount": 3,
-      "currentExternalSourceCount": 0,
+      "sourceCount": 4,
+      "currentExternalSourceCount": 1,
       "sources": {
         "volume": {
           "sourceId": "mubasherVolume",
@@ -13600,12 +13665,31 @@
             "rowText": "MASR/support-resistance','within",
             "fallback": true
           }
+        },
+        "priceBoard": {
+          "sourceId": "mubasherPrices",
+          "title": "Mubasher EGX Price Board",
+          "currentRunOk": true,
+          "staleFallback": false,
+          "row": {
+            "symbol": "MASR",
+            "sourceId": "mubasherPrices",
+            "group": "priceBoard",
+            "rowIndex": 19,
+            "name": "MASR",
+            "cells": [
+              "MASR\",\"sector"
+            ],
+            "numeric": [],
+            "rowText": "MASR\",\"sector",
+            "fallback": true
+          }
         }
       },
       "exclusionReason": "",
       "basePrice": 7.4,
       "baseVolume": 9192742,
-      "baseValue": 36364852
+      "baseValue": 22447028
     },
     {
       "symbol": "MBSC",
@@ -13715,7 +13799,7 @@
       "exclusionReason": "",
       "basePrice": 242.18,
       "baseVolume": 34237,
-      "baseValue": 16560037
+      "baseValue": 14592524
     },
     {
       "symbol": "MCQE",
@@ -13825,7 +13909,7 @@
       "exclusionReason": "",
       "basePrice": 172.1,
       "baseVolume": 92851,
-      "baseValue": 3771475
+      "baseValue": 9137683
     },
     {
       "symbol": "MCRO",
@@ -13935,7 +14019,7 @@
       "exclusionReason": "",
       "basePrice": 1.2,
       "baseVolume": 12771226,
-      "baseValue": 12729562
+      "baseValue": 11956870
     },
     {
       "symbol": "MEGM",
@@ -14107,7 +14191,7 @@
       "exclusionReason": "",
       "basePrice": 6.89,
       "baseVolume": 1007732,
-      "baseValue": 4258123
+      "baseValue": 3215077
     },
     {
       "symbol": "MEPA",
@@ -14217,7 +14301,7 @@
       "exclusionReason": "",
       "basePrice": 1.57,
       "baseVolume": 3491229,
-      "baseValue": 20566118
+      "baseValue": 8590340
     },
     {
       "symbol": "MFPC",
@@ -14327,7 +14411,7 @@
       "exclusionReason": "",
       "basePrice": 35.72,
       "baseVolume": 1384756,
-      "baseValue": 64552244
+      "baseValue": 32738780
     },
     {
       "symbol": "MFSC",
@@ -14437,7 +14521,7 @@
       "exclusionReason": "",
       "basePrice": 49.48,
       "baseVolume": 351392,
-      "baseValue": 340586
+      "baseValue": 482005
     },
     {
       "symbol": "MHOT",
@@ -14547,7 +14631,7 @@
       "exclusionReason": "",
       "basePrice": 33.98,
       "baseVolume": 337060,
-      "baseValue": 2998472
+      "baseValue": 6119510
     },
     {
       "symbol": "MICH",
@@ -14657,7 +14741,7 @@
       "exclusionReason": "",
       "basePrice": 37.54,
       "baseVolume": 138392,
-      "baseValue": 4388139
+      "baseValue": 9084796
     },
     {
       "symbol": "MILS",
@@ -14767,7 +14851,7 @@
       "exclusionReason": "",
       "basePrice": 129.64,
       "baseVolume": 31424,
-      "baseValue": 792598
+      "baseValue": 1741339
     },
     {
       "symbol": "MIPH",
@@ -14877,7 +14961,7 @@
       "exclusionReason": "",
       "basePrice": 658.44,
       "baseVolume": 586,
-      "baseValue": 70508
+      "baseValue": 105635
     },
     {
       "symbol": "MMAT",
@@ -15097,7 +15181,7 @@
       "exclusionReason": "",
       "basePrice": 0.68,
       "baseVolume": 6540887,
-      "baseValue": 4448831
+      "baseValue": 4920259
     },
     {
       "symbol": "MOIL",
@@ -15207,7 +15291,7 @@
       "exclusionReason": "",
       "basePrice": 0.48,
       "baseVolume": 260595,
-      "baseValue": 44767
+      "baseValue": 83492
     },
     {
       "symbol": "MOIN",
@@ -15317,7 +15401,7 @@
       "exclusionReason": "",
       "basePrice": 23.73,
       "baseVolume": 22961,
-      "baseValue": 50437984
+      "baseValue": 7993310
     },
     {
       "symbol": "MOSC",
@@ -15427,7 +15511,7 @@
       "exclusionReason": "",
       "basePrice": 267.72,
       "baseVolume": 12589,
-      "baseValue": 1490396
+      "baseValue": 2460511
     },
     {
       "symbol": "MPCI",
@@ -15435,8 +15519,8 @@
       "coverageStatus": "ANALYSIS_READY_INTERNAL_CACHE",
       "sourceStrengthScore": 100,
       "evidenceScore": 100,
-      "confirmationCount": 8,
-      "confirmations": 8,
+      "confirmationCount": 9,
+      "confirmations": 9,
       "confirmationSources": [
         "internal:price",
         "internal:volume/value",
@@ -15445,7 +15529,8 @@
         "internal:data quality",
         "external:volume",
         "external:liquidity",
-        "external:supportResistance"
+        "external:supportResistance",
+        "external:priceBoard"
       ],
       "evidenceSources": [
         "internal:price",
@@ -15455,7 +15540,8 @@
         "internal:data quality",
         "external:volume",
         "external:liquidity",
-        "external:supportResistance"
+        "external:supportResistance",
+        "external:priceBoard"
       ],
       "coreSignalCount": 5,
       "internalCacheUsed": true,
@@ -15467,8 +15553,8 @@
       "volumeStatus": "حجم/قيمة من الكاش",
       "supportStatus": "دعم/مقاومة من الكاش",
       "planStatus": "خطة سعرية منطقية",
-      "sourceCount": 3,
-      "currentExternalSourceCount": 0,
+      "sourceCount": 4,
+      "currentExternalSourceCount": 1,
       "sources": {
         "volume": {
           "sourceId": "mubasherVolume",
@@ -15530,6 +15616,25 @@
             ],
             "numeric": [],
             "rowText": "MPCI/support-resistance','within",
+            "fallback": true
+          }
+        },
+        "priceBoard": {
+          "sourceId": "mubasherPrices",
+          "title": "Mubasher EGX Price Board",
+          "currentRunOk": true,
+          "staleFallback": false,
+          "row": {
+            "symbol": "MPCI",
+            "sourceId": "mubasherPrices",
+            "group": "priceBoard",
+            "rowIndex": 13,
+            "name": "MPCI",
+            "cells": [
+              "MPCI\"],\"source\":\"مباشر\",\"created"
+            ],
+            "numeric": [],
+            "rowText": "MPCI\"],\"source\":\"مباشر\",\"created",
             "fallback": true
           }
         }
@@ -15647,7 +15752,7 @@
       "exclusionReason": "",
       "basePrice": 1.84,
       "baseVolume": 17594356,
-      "baseValue": 37874968
+      "baseValue": 21986912
     },
     {
       "symbol": "MPRC",
@@ -15757,7 +15862,7 @@
       "exclusionReason": "",
       "basePrice": 38.62,
       "baseVolume": 853873,
-      "baseValue": 6885970
+      "baseValue": 15439130
     },
     {
       "symbol": "MTIE",
@@ -15867,7 +15972,7 @@
       "exclusionReason": "",
       "basePrice": 9.34,
       "baseVolume": 4696709,
-      "baseValue": 6213555
+      "baseValue": 10362913
     },
     {
       "symbol": "NAHO",
@@ -15977,7 +16082,7 @@
       "exclusionReason": "",
       "basePrice": 0.125,
       "baseVolume": 802,
-      "baseValue": 4832
+      "baseValue": 2752
     },
     {
       "symbol": "NAPR",
@@ -16087,7 +16192,7 @@
       "exclusionReason": "",
       "basePrice": 26.32,
       "baseVolume": 267255,
-      "baseValue": 1189952
+      "baseValue": 2053349
     },
     {
       "symbol": "NARE",
@@ -16197,7 +16302,7 @@
       "exclusionReason": "",
       "basePrice": 13.9,
       "baseVolume": 361946,
-      "baseValue": 1034563
+      "baseValue": 1272040
     },
     {
       "symbol": "NCCW",
@@ -16307,7 +16412,7 @@
       "exclusionReason": "",
       "basePrice": 6.16,
       "baseVolume": 1704394,
-      "baseValue": 4101971
+      "baseValue": 7320823
     },
     {
       "symbol": "NEDA",
@@ -16527,7 +16632,7 @@
       "exclusionReason": "",
       "basePrice": 68,
       "baseVolume": 1505383,
-      "baseValue": 1303282
+      "baseValue": 4540518
     },
     {
       "symbol": "NINH",
@@ -16637,7 +16742,7 @@
       "exclusionReason": "",
       "basePrice": 18.06,
       "baseVolume": 886050,
-      "baseValue": 2992509
+      "baseValue": 52481144
     },
     {
       "symbol": "NIPH",
@@ -16747,7 +16852,7 @@
       "exclusionReason": "",
       "basePrice": 180.06,
       "baseVolume": 1744666,
-      "baseValue": 29549488
+      "baseValue": 47680360
     },
     {
       "symbol": "OBRI",
@@ -16857,7 +16962,7 @@
       "exclusionReason": "",
       "basePrice": 34.94,
       "baseVolume": 2287936,
-      "baseValue": 4270930
+      "baseValue": 7373198
     },
     {
       "symbol": "OCDI",
@@ -16967,7 +17072,7 @@
       "exclusionReason": "",
       "basePrice": 25.36,
       "baseVolume": 4524224,
-      "baseValue": 4596982
+      "baseValue": 24683768
     },
     {
       "symbol": "OCPH",
@@ -17077,7 +17182,7 @@
       "exclusionReason": "",
       "basePrice": 356.52,
       "baseVolume": 32030,
-      "baseValue": 1392604
+      "baseValue": 964858
     },
     {
       "symbol": "ODIN",
@@ -17187,7 +17292,7 @@
       "exclusionReason": "",
       "basePrice": 2.18,
       "baseVolume": 5190241,
-      "baseValue": 2687526
+      "baseValue": 6638434
     },
     {
       "symbol": "OFH",
@@ -17297,7 +17402,7 @@
       "exclusionReason": "",
       "basePrice": 0.6,
       "baseVolume": 20417435,
-      "baseValue": 9696426
+      "baseValue": 21967104
     },
     {
       "symbol": "OIH",
@@ -17407,7 +17512,7 @@
       "exclusionReason": "",
       "basePrice": 1.41,
       "baseVolume": 44825768,
-      "baseValue": 18491424
+      "baseValue": 21751368
     },
     {
       "symbol": "OLFI",
@@ -17517,7 +17622,7 @@
       "exclusionReason": "",
       "basePrice": 22.29,
       "baseVolume": 1040171,
-      "baseValue": 2724313
+      "baseValue": 19360450
     },
     {
       "symbol": "ORAS",
@@ -17627,7 +17732,7 @@
       "exclusionReason": "",
       "basePrice": 720.42,
       "baseVolume": 215556,
-      "baseValue": 324246752
+      "baseValue": 155098448
     },
     {
       "symbol": "ORHD",
@@ -17847,7 +17952,7 @@
       "exclusionReason": "",
       "basePrice": 22.39,
       "baseVolume": 586090,
-      "baseValue": 4236478
+      "baseValue": 5729977
     },
     {
       "symbol": "PHAR",
@@ -17957,7 +18062,7 @@
       "exclusionReason": "",
       "basePrice": 88.21,
       "baseVolume": 259510,
-      "baseValue": 7732850
+      "baseValue": 12236130
     },
     {
       "symbol": "PHDC",
@@ -18067,7 +18172,7 @@
       "exclusionReason": "",
       "basePrice": 14.58,
       "baseVolume": 12620888,
-      "baseValue": 25520408
+      "baseValue": 24325988
     },
     {
       "symbol": "PHGC",
@@ -18177,7 +18282,7 @@
       "exclusionReason": "",
       "basePrice": 0.09,
       "baseVolume": 83641561,
-      "baseValue": 4229134
+      "baseValue": 3810346
     },
     {
       "symbol": "PHTV",
@@ -18287,7 +18392,7 @@
       "exclusionReason": "",
       "basePrice": 272.72,
       "baseVolume": 9236,
-      "baseValue": 67694
+      "baseValue": 1179622
     },
     {
       "symbol": "POUL",
@@ -18397,7 +18502,7 @@
       "exclusionReason": "",
       "basePrice": 38,
       "baseVolume": 1168266,
-      "baseValue": 36714452
+      "baseValue": 20251898
     },
     {
       "symbol": "PRCL",
@@ -18507,7 +18612,7 @@
       "exclusionReason": "",
       "basePrice": 33,
       "baseVolume": 2035543,
-      "baseValue": 8242099
+      "baseValue": 4234754
     },
     {
       "symbol": "PRDC",
@@ -18617,7 +18722,7 @@
       "exclusionReason": "",
       "basePrice": 7.7,
       "baseVolume": 8905574,
-      "baseValue": 5008192
+      "baseValue": 15202443
     },
     {
       "symbol": "PRMH",
@@ -18727,7 +18832,7 @@
       "exclusionReason": "",
       "basePrice": 2.57,
       "baseVolume": 8119854,
-      "baseValue": 287829
+      "baseValue": 706850
     },
     {
       "symbol": "QNBE",
@@ -18947,7 +19052,7 @@
       "exclusionReason": "",
       "basePrice": 9.85,
       "baseVolume": 383965,
-      "baseValue": 2347731
+      "baseValue": 3550913
     },
     {
       "symbol": "RAKT",
@@ -19065,8 +19170,8 @@
       "coverageStatus": "ANALYSIS_READY_INTERNAL_CACHE",
       "sourceStrengthScore": 100,
       "evidenceScore": 100,
-      "confirmationCount": 8,
-      "confirmations": 8,
+      "confirmationCount": 9,
+      "confirmations": 9,
       "confirmationSources": [
         "internal:price",
         "internal:volume/value",
@@ -19075,7 +19180,8 @@
         "internal:data quality",
         "external:volume",
         "external:liquidity",
-        "external:supportResistance"
+        "external:supportResistance",
+        "external:priceBoard"
       ],
       "evidenceSources": [
         "internal:price",
@@ -19085,7 +19191,8 @@
         "internal:data quality",
         "external:volume",
         "external:liquidity",
-        "external:supportResistance"
+        "external:supportResistance",
+        "external:priceBoard"
       ],
       "coreSignalCount": 5,
       "internalCacheUsed": true,
@@ -19097,8 +19204,8 @@
       "volumeStatus": "حجم/قيمة من الكاش",
       "supportStatus": "دعم/مقاومة من الكاش",
       "planStatus": "خطة سعرية منطقية",
-      "sourceCount": 3,
-      "currentExternalSourceCount": 0,
+      "sourceCount": 4,
+      "currentExternalSourceCount": 1,
       "sources": {
         "volume": {
           "sourceId": "mubasherVolume",
@@ -19162,12 +19269,31 @@
             "rowText": "RAYA/support-resistance','within",
             "fallback": true
           }
+        },
+        "priceBoard": {
+          "sourceId": "mubasherPrices",
+          "title": "Mubasher EGX Price Board",
+          "currentRunOk": true,
+          "staleFallback": false,
+          "row": {
+            "symbol": "RAYA",
+            "sourceId": "mubasherPrices",
+            "group": "priceBoard",
+            "rowIndex": 21,
+            "name": "RAYA",
+            "cells": [
+              "RAYA\",\"sector"
+            ],
+            "numeric": [],
+            "rowText": "RAYA\",\"sector",
+            "fallback": true
+          }
         }
       },
       "exclusionReason": "",
       "basePrice": 7.67,
       "baseVolume": 9094994,
-      "baseValue": 23411896
+      "baseValue": 6864646
     },
     {
       "symbol": "RMDA",
@@ -19277,7 +19403,7 @@
       "exclusionReason": "",
       "basePrice": 5.01,
       "baseVolume": 1852658,
-      "baseValue": 16966484
+      "baseValue": 16716127
     },
     {
       "symbol": "ROTO",
@@ -19387,7 +19513,7 @@
       "exclusionReason": "",
       "basePrice": 41.48,
       "baseVolume": 576715,
-      "baseValue": 1779604
+      "baseValue": 2013875
     },
     {
       "symbol": "RREI",
@@ -19395,8 +19521,8 @@
       "coverageStatus": "ANALYSIS_READY_INTERNAL_CACHE",
       "sourceStrengthScore": 100,
       "evidenceScore": 100,
-      "confirmationCount": 8,
-      "confirmations": 8,
+      "confirmationCount": 9,
+      "confirmations": 9,
       "confirmationSources": [
         "internal:price",
         "internal:volume/value",
@@ -19405,7 +19531,8 @@
         "internal:data quality",
         "external:volume",
         "external:liquidity",
-        "external:supportResistance"
+        "external:supportResistance",
+        "external:priceBoard"
       ],
       "evidenceSources": [
         "internal:price",
@@ -19415,7 +19542,8 @@
         "internal:data quality",
         "external:volume",
         "external:liquidity",
-        "external:supportResistance"
+        "external:supportResistance",
+        "external:priceBoard"
       ],
       "coreSignalCount": 5,
       "internalCacheUsed": true,
@@ -19427,8 +19555,8 @@
       "volumeStatus": "حجم/قيمة من الكاش",
       "supportStatus": "دعم/مقاومة من الكاش",
       "planStatus": "خطة سعرية منطقية",
-      "sourceCount": 3,
-      "currentExternalSourceCount": 0,
+      "sourceCount": 4,
+      "currentExternalSourceCount": 1,
       "sources": {
         "volume": {
           "sourceId": "mubasherVolume",
@@ -19492,12 +19620,31 @@
             "rowText": "RREI/support-resistance','within",
             "fallback": true
           }
+        },
+        "priceBoard": {
+          "sourceId": "mubasherPrices",
+          "title": "Mubasher EGX Price Board",
+          "currentRunOk": true,
+          "staleFallback": false,
+          "row": {
+            "symbol": "RREI",
+            "sourceId": "mubasherPrices",
+            "group": "priceBoard",
+            "rowIndex": 15,
+            "name": "RREI",
+            "cells": [
+              "RREI\",\"sector"
+            ],
+            "numeric": [],
+            "rowText": "RREI\",\"sector",
+            "fallback": true
+          }
         }
       },
       "exclusionReason": "",
       "basePrice": 3.47,
       "baseVolume": 1717087,
-      "baseValue": 8716059
+      "baseValue": 4819454
     },
     {
       "symbol": "RTVC",
@@ -19505,15 +19652,16 @@
       "coverageStatus": "ANALYSIS_READY_INTERNAL_CACHE",
       "sourceStrengthScore": 100,
       "evidenceScore": 100,
-      "confirmationCount": 6,
-      "confirmations": 6,
+      "confirmationCount": 7,
+      "confirmations": 7,
       "confirmationSources": [
         "internal:price",
         "internal:volume/value",
         "internal:support/resistance",
         "internal:valid plan",
         "internal:data quality",
-        "external:supportResistance"
+        "external:supportResistance",
+        "external:priceBoard"
       ],
       "evidenceSources": [
         "internal:price",
@@ -19521,7 +19669,8 @@
         "internal:support/resistance",
         "internal:valid plan",
         "internal:data quality",
-        "external:supportResistance"
+        "external:supportResistance",
+        "external:priceBoard"
       ],
       "coreSignalCount": 5,
       "internalCacheUsed": true,
@@ -19533,8 +19682,8 @@
       "volumeStatus": "حجم/قيمة من الكاش",
       "supportStatus": "دعم/مقاومة من الكاش",
       "planStatus": "خطة سعرية منطقية",
-      "sourceCount": 1,
-      "currentExternalSourceCount": 0,
+      "sourceCount": 2,
+      "currentExternalSourceCount": 1,
       "sources": {
         "supportResistance": {
           "sourceId": "mubasherSupportResistance",
@@ -19554,12 +19703,31 @@
             "rowText": "RTVC/support-resistance','within",
             "fallback": true
           }
+        },
+        "priceBoard": {
+          "sourceId": "mubasherPrices",
+          "title": "Mubasher EGX Price Board",
+          "currentRunOk": true,
+          "staleFallback": false,
+          "row": {
+            "symbol": "RTVC",
+            "sourceId": "mubasherPrices",
+            "group": "priceBoard",
+            "rowIndex": 17,
+            "name": "RTVC",
+            "cells": [
+              "RTVC\",\"sector"
+            ],
+            "numeric": [],
+            "rowText": "RTVC\",\"sector",
+            "fallback": true
+          }
         }
       },
       "exclusionReason": "",
       "basePrice": 3.79,
       "baseVolume": 420685,
-      "baseValue": 302196
+      "baseValue": 390076
     },
     {
       "symbol": "RUBX",
@@ -19669,7 +19837,7 @@
       "exclusionReason": "",
       "basePrice": 12.35,
       "baseVolume": 16483375,
-      "baseValue": 21274556
+      "baseValue": 15287812
     },
     {
       "symbol": "SAUD",
@@ -19779,7 +19947,7 @@
       "exclusionReason": "",
       "basePrice": 21.09,
       "baseVolume": 221494,
-      "baseValue": 29351146
+      "baseValue": 5854769
     },
     {
       "symbol": "SCEM",
@@ -19889,7 +20057,7 @@
       "exclusionReason": "",
       "basePrice": 63.32,
       "baseVolume": 167168,
-      "baseValue": 30954544
+      "baseValue": 100915592
     },
     {
       "symbol": "SCFM",
@@ -19999,7 +20167,7 @@
       "exclusionReason": "",
       "basePrice": 238.16,
       "baseVolume": 10591,
-      "baseValue": 249249
+      "baseValue": 847264
     },
     {
       "symbol": "SCTS",
@@ -20109,7 +20277,7 @@
       "exclusionReason": "",
       "basePrice": 626.62,
       "baseVolume": 24420,
-      "baseValue": 1377754
+      "baseValue": 1745804
     },
     {
       "symbol": "SDTI",
@@ -20219,7 +20387,7 @@
       "exclusionReason": "",
       "basePrice": 46.44,
       "baseVolume": 76087,
-      "baseValue": 3490198
+      "baseValue": 9453041
     },
     {
       "symbol": "SEIG",
@@ -20329,7 +20497,7 @@
       "exclusionReason": "",
       "basePrice": 190.54,
       "baseVolume": 15975,
-      "baseValue": 287861
+      "baseValue": 425142
     },
     {
       "symbol": "SIPC",
@@ -20439,7 +20607,7 @@
       "exclusionReason": "",
       "basePrice": 3.38,
       "baseVolume": 1277109,
-      "baseValue": 7036606
+      "baseValue": 15184308
     },
     {
       "symbol": "SKPC",
@@ -20549,7 +20717,7 @@
       "exclusionReason": "",
       "basePrice": 15.88,
       "baseVolume": 1391581,
-      "baseValue": 13763013
+      "baseValue": 12983644
     },
     {
       "symbol": "SMFR",
@@ -20659,7 +20827,7 @@
       "exclusionReason": "",
       "basePrice": 194.67,
       "baseVolume": 2091,
-      "baseValue": 889710
+      "baseValue": 598701
     },
     {
       "symbol": "SNFC",
@@ -20769,7 +20937,7 @@
       "exclusionReason": "",
       "basePrice": 12.08,
       "baseVolume": 914365,
-      "baseValue": 40419428
+      "baseValue": 45088184
     },
     {
       "symbol": "SPIN",
@@ -20879,7 +21047,7 @@
       "exclusionReason": "",
       "basePrice": 14.17,
       "baseVolume": 472129,
-      "baseValue": 4918476
+      "baseValue": 3590127
     },
     {
       "symbol": "SPMD",
@@ -20989,7 +21157,7 @@
       "exclusionReason": "",
       "basePrice": 0.43,
       "baseVolume": 21624669,
-      "baseValue": 14210863
+      "baseValue": 2928964
     },
     {
       "symbol": "SUGR",
@@ -21099,7 +21267,7 @@
       "exclusionReason": "",
       "basePrice": 46.92,
       "baseVolume": 62828,
-      "baseValue": 53791940
+      "baseValue": 16530622
     },
     {
       "symbol": "SVCE",
@@ -21209,7 +21377,7 @@
       "exclusionReason": "",
       "basePrice": 9.63,
       "baseVolume": 15866982,
-      "baseValue": 18365504
+      "baseValue": 181927120
     },
     {
       "symbol": "SWDY",
@@ -21217,8 +21385,8 @@
       "coverageStatus": "ANALYSIS_READY_INTERNAL_CACHE",
       "sourceStrengthScore": 100,
       "evidenceScore": 100,
-      "confirmationCount": 9,
-      "confirmations": 9,
+      "confirmationCount": 8,
+      "confirmations": 8,
       "confirmationSources": [
         "internal:price",
         "internal:volume/value",
@@ -21227,8 +21395,7 @@
         "internal:data quality",
         "external:volume",
         "external:liquidity",
-        "external:supportResistance",
-        "external:priceBoard"
+        "external:supportResistance"
       ],
       "evidenceSources": [
         "internal:price",
@@ -21238,8 +21405,7 @@
         "internal:data quality",
         "external:volume",
         "external:liquidity",
-        "external:supportResistance",
-        "external:priceBoard"
+        "external:supportResistance"
       ],
       "coreSignalCount": 5,
       "internalCacheUsed": true,
@@ -21251,8 +21417,8 @@
       "volumeStatus": "حجم/قيمة من الكاش",
       "supportStatus": "دعم/مقاومة من الكاش",
       "planStatus": "خطة سعرية منطقية",
-      "sourceCount": 4,
-      "currentExternalSourceCount": 1,
+      "sourceCount": 3,
+      "currentExternalSourceCount": 0,
       "sources": {
         "volume": {
           "sourceId": "mubasherVolume",
@@ -21316,31 +21482,12 @@
             "rowText": "SWDY/support-resistance','within",
             "fallback": true
           }
-        },
-        "priceBoard": {
-          "sourceId": "mubasherPrices",
-          "title": "Mubasher EGX Price Board",
-          "currentRunOk": true,
-          "staleFallback": false,
-          "row": {
-            "symbol": "SWDY",
-            "sourceId": "mubasherPrices",
-            "group": "priceBoard",
-            "rowIndex": 7,
-            "name": "SWDY",
-            "cells": [
-              "SWDY\"],\"source\":\"مباشر\",\"created"
-            ],
-            "numeric": [],
-            "rowText": "SWDY\"],\"source\":\"مباشر\",\"created",
-            "fallback": true
-          }
         }
       },
       "exclusionReason": "",
       "basePrice": 87,
       "baseVolume": 91899,
-      "baseValue": 7468838
+      "baseValue": 18252918
     },
     {
       "symbol": "TALM",
@@ -21348,8 +21495,8 @@
       "coverageStatus": "ANALYSIS_READY_INTERNAL_CACHE",
       "sourceStrengthScore": 100,
       "evidenceScore": 100,
-      "confirmationCount": 9,
-      "confirmations": 9,
+      "confirmationCount": 8,
+      "confirmations": 8,
       "confirmationSources": [
         "internal:price",
         "internal:volume/value",
@@ -21358,8 +21505,7 @@
         "internal:data quality",
         "external:volume",
         "external:liquidity",
-        "external:supportResistance",
-        "external:priceBoard"
+        "external:supportResistance"
       ],
       "evidenceSources": [
         "internal:price",
@@ -21369,8 +21515,7 @@
         "internal:data quality",
         "external:volume",
         "external:liquidity",
-        "external:supportResistance",
-        "external:priceBoard"
+        "external:supportResistance"
       ],
       "coreSignalCount": 5,
       "internalCacheUsed": true,
@@ -21382,8 +21527,8 @@
       "volumeStatus": "حجم/قيمة من الكاش",
       "supportStatus": "دعم/مقاومة من الكاش",
       "planStatus": "خطة سعرية منطقية",
-      "sourceCount": 4,
-      "currentExternalSourceCount": 1,
+      "sourceCount": 3,
+      "currentExternalSourceCount": 0,
       "sources": {
         "volume": {
           "sourceId": "mubasherVolume",
@@ -21445,25 +21590,6 @@
             ],
             "numeric": [],
             "rowText": "TALM/support-resistance','within",
-            "fallback": true
-          }
-        },
-        "priceBoard": {
-          "sourceId": "mubasherPrices",
-          "title": "Mubasher EGX Price Board",
-          "currentRunOk": true,
-          "staleFallback": false,
-          "row": {
-            "symbol": "TALM",
-            "sourceId": "mubasherPrices",
-            "group": "priceBoard",
-            "rowIndex": 9,
-            "name": "TALM",
-            "cells": [
-              "TALM\",\"sector"
-            ],
-            "numeric": [],
-            "rowText": "TALM\",\"sector",
             "fallback": true
           }
         }
@@ -21581,7 +21707,7 @@
       "exclusionReason": "",
       "basePrice": 5.25,
       "baseVolume": 2044098,
-      "baseValue": 4631824
+      "baseValue": 2672813
     },
     {
       "symbol": "TAQA",
@@ -21691,7 +21817,7 @@
       "exclusionReason": "",
       "basePrice": 14.46,
       "baseVolume": 1654388,
-      "baseValue": 15585690
+      "baseValue": 41888352
     },
     {
       "symbol": "TMGH",
@@ -21801,7 +21927,7 @@
       "exclusionReason": "",
       "basePrice": 94.97,
       "baseVolume": 2145971,
-      "baseValue": 161510464
+      "baseValue": 88594776
     },
     {
       "symbol": "TRTO",
@@ -21911,7 +22037,7 @@
       "exclusionReason": "",
       "basePrice": 0.06,
       "baseVolume": 1,
-      "baseValue": 638
+      "baseValue": 1722
     },
     {
       "symbol": "TYCN",
@@ -22021,7 +22147,7 @@
       "exclusionReason": "",
       "basePrice": 27.51,
       "baseVolume": 3603158,
-      "baseValue": 2568513
+      "baseValue": 5590985
     },
     {
       "symbol": "UBEE",
@@ -22241,7 +22367,7 @@
       "exclusionReason": "",
       "basePrice": 477.14,
       "baseVolume": 1026,
-      "baseValue": 891143
+      "baseValue": 890925
     },
     {
       "symbol": "UEGC",
@@ -22351,7 +22477,7 @@
       "exclusionReason": "",
       "basePrice": 1.45,
       "baseVolume": 7632424,
-      "baseValue": 9585806
+      "baseValue": 8004222
     },
     {
       "symbol": "UNIP",
@@ -22571,7 +22697,7 @@
       "exclusionReason": "",
       "basePrice": 12.95,
       "baseVolume": 123733,
-      "baseValue": 803879
+      "baseValue": 205937
     },
     {
       "symbol": "VALU",
@@ -22681,7 +22807,7 @@
       "exclusionReason": "",
       "basePrice": 12.05,
       "baseVolume": 1391280,
-      "baseValue": 1606136
+      "baseValue": 8841620
     },
     {
       "symbol": "VLMR",
@@ -22791,7 +22917,7 @@
       "exclusionReason": "",
       "basePrice": 0.67,
       "baseVolume": 23524,
-      "baseValue": 9493
+      "baseValue": 61473
     },
     {
       "symbol": "VLMRA",
@@ -23121,7 +23247,7 @@
       "exclusionReason": "",
       "basePrice": 281.12,
       "baseVolume": 2907,
-      "baseValue": 382551
+      "baseValue": 880055
     },
     {
       "symbol": "ZEOT",
@@ -23231,7 +23357,7 @@
       "exclusionReason": "",
       "basePrice": 11.04,
       "baseVolume": 4197768,
-      "baseValue": 19452656
+      "baseValue": 15973578
     },
     {
       "symbol": "ZMID",
@@ -23591,9 +23717,9 @@
         }
       },
       "exclusionReason": "",
-      "basePrice": 10.23,
-      "baseVolume": 1770669,
-      "baseValue": 18216390
+      "basePrice": 10.32,
+      "baseVolume": 2431349,
+      "baseValue": 24982568
     },
     {
       "symbol": "AIFI",
@@ -23695,9 +23821,9 @@
         }
       },
       "exclusionReason": "",
-      "basePrice": 2.72,
-      "baseVolume": 3277653,
-      "baseValue": 8913275
+      "basePrice": 2.82,
+      "baseVolume": 10771055,
+      "baseValue": 30521542
     },
     {
       "symbol": "GPPL",
