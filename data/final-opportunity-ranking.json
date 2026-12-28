@@ -1,13 +1,13 @@
 {
   "ok": true,
   "engine": "v9_0_stable_core_final_ranking_safe_plan",
-  "generatedAt": "2026-12-27T18:08:26.970Z",
+  "generatedAt": "2026-12-28T19:11:54.043Z",
   "total": 221,
   "summary": {
     "p1": 0,
     "p2": 0,
     "p3": 1,
-    "blocked": 202,
+    "blocked": 201,
     "precisionBlocked": 22
   },
   "rows": [
@@ -52,7 +52,7 @@
       "monitorOnly": true,
       "goalQualityGate": {
         "ok": false,
-        "generatedAt": "2026-12-27T18:08:27.144Z",
+        "generatedAt": "2026-12-28T19:11:54.243Z",
         "requiredMubasherFields": {
           "priceOk": true,
           "liquidityOk": false,
@@ -120,7 +120,7 @@
       "monitorOnly": true,
       "goalQualityGate": {
         "ok": false,
-        "generatedAt": "2026-12-27T18:08:27.144Z",
+        "generatedAt": "2026-12-28T19:11:54.243Z",
         "requiredMubasherFields": {
           "priceOk": true,
           "liquidityOk": false,
@@ -188,7 +188,7 @@
       "monitorOnly": true,
       "goalQualityGate": {
         "ok": false,
-        "generatedAt": "2026-12-27T18:08:27.144Z",
+        "generatedAt": "2026-12-28T19:11:54.243Z",
         "requiredMubasherFields": {
           "priceOk": true,
           "liquidityOk": false,
@@ -255,7 +255,7 @@
       "monitorOnly": true,
       "goalQualityGate": {
         "ok": false,
-        "generatedAt": "2026-12-27T18:08:27.144Z",
+        "generatedAt": "2026-12-28T19:11:54.243Z",
         "requiredMubasherFields": {
           "priceOk": true,
           "liquidityOk": false,
@@ -322,7 +322,7 @@
       "monitorOnly": true,
       "goalQualityGate": {
         "ok": false,
-        "generatedAt": "2026-12-27T18:08:27.144Z",
+        "generatedAt": "2026-12-28T19:11:54.243Z",
         "requiredMubasherFields": {
           "priceOk": true,
           "liquidityOk": false,
@@ -390,7 +390,7 @@
       "monitorOnly": true,
       "goalQualityGate": {
         "ok": false,
-        "generatedAt": "2026-12-27T18:08:27.144Z",
+        "generatedAt": "2026-12-28T19:11:54.243Z",
         "requiredMubasherFields": {
           "priceOk": true,
           "liquidityOk": false,
@@ -457,7 +457,75 @@
       "monitorOnly": true,
       "goalQualityGate": {
         "ok": false,
-        "generatedAt": "2026-12-27T18:08:27.144Z",
+        "generatedAt": "2026-12-28T19:11:54.243Z",
+        "requiredMubasherFields": {
+          "priceOk": true,
+          "liquidityOk": false,
+          "srOk": true,
+          "freshOk": false,
+          "ok": false,
+          "missing": [
+            "السيولة/قيمة أو حجم التداول غير متاحة من مباشر",
+            "لا يوجد تأكيد مصدر مباشر/كاش مباشر صالح"
+          ]
+        },
+        "historySessions": 8,
+        "priceConflict": false,
+        "pricePrecisionRisk": false,
+        "executionAllowed": false,
+        "monitorOnly": true,
+        "reasons": [
+          "السيولة/قيمة أو حجم التداول غير متاحة من مباشر",
+          "لا يوجد تأكيد مصدر مباشر/كاش مباشر صالح",
+          "تاريخ أقل من 20 جلسة: مراقبة فقط"
+        ]
+      },
+      "recommendation": "مراقبة فقط",
+      "signal": "WATCH_ONLY",
+      "exclusionReason": "السيولة/قيمة أو حجم التداول غير متاحة من مباشر، لا يوجد تأكيد مصدر مباشر/كاش مباشر صالح، تاريخ أقل من 20 جلسة: مراقبة فقط"
+    },
+    {
+      "symbol": "HELI",
+      "name": "مصر الجديدة للإسكان والتعمير",
+      "grade": "Watch",
+      "finalScore": 44,
+      "targetProbability": 48,
+      "potentialProfitPct": 0.62,
+      "expectedReturnPct": -1.56,
+      "rr": 0.17,
+      "price": 6.43,
+      "priceDisplay": "6.43",
+      "entryFrom": 6.39,
+      "entryTo": 6.41,
+      "target1": 6.47,
+      "target2": 6.55,
+      "stopLoss": 6.2,
+      "support1": 6.36,
+      "resistance1": 6.47,
+      "priceState": "stale",
+      "precisionRisk": false,
+      "executionAllowed": false,
+      "executionBlockReason": "",
+      "sourceUsed": "history",
+      "historySessions": 8,
+      "confidence": 40,
+      "blocks": [
+        "سعر قديم",
+        "R/R ضعيف"
+      ],
+      "why": "احتمال الهدف 48% | ربح هدف1 0.6% | عائد متوقع -1.6% | R/R 0.17 | السعر قديم | تاريخ 8/50 | قيود: سعر قديم، R/R ضعيف",
+      "name_ar": "مصر الجديدة للإسكان والتعمير",
+      "name_en": "مصر الجديدة للإسكان والتعمير",
+      "finalConfidence": 40,
+      "coreDataReady": false,
+      "missingCoreFields": [
+        "السيولة/قيمة أو حجم التداول غير متاحة من مباشر",
+        "لا يوجد تأكيد مصدر مباشر/كاش مباشر صالح"
+      ],
+      "monitorOnly": true,
+      "goalQualityGate": {
+        "ok": false,
+        "generatedAt": "2026-12-28T19:11:54.243Z",
         "requiredMubasherFields": {
           "priceOk": true,
           "liquidityOk": false,
@@ -524,7 +592,7 @@
       "monitorOnly": true,
       "goalQualityGate": {
         "ok": false,
-        "generatedAt": "2026-12-27T18:08:27.144Z",
+        "generatedAt": "2026-12-28T19:11:54.243Z",
         "requiredMubasherFields": {
           "priceOk": true,
           "liquidityOk": false,
@@ -537,6 +605,74 @@
           ]
         },
         "historySessions": 7,
+        "priceConflict": false,
+        "pricePrecisionRisk": false,
+        "executionAllowed": false,
+        "monitorOnly": true,
+        "reasons": [
+          "السيولة/قيمة أو حجم التداول غير متاحة من مباشر",
+          "لا يوجد تأكيد مصدر مباشر/كاش مباشر صالح",
+          "تاريخ أقل من 20 جلسة: مراقبة فقط"
+        ]
+      },
+      "recommendation": "مراقبة فقط",
+      "signal": "WATCH_ONLY",
+      "exclusionReason": "السيولة/قيمة أو حجم التداول غير متاحة من مباشر، لا يوجد تأكيد مصدر مباشر/كاش مباشر صالح، تاريخ أقل من 20 جلسة: مراقبة فقط"
+    },
+    {
+      "symbol": "ARCC",
+      "name": "العربية للأسمنت",
+      "grade": "Watch",
+      "finalScore": 43,
+      "targetProbability": 47,
+      "potentialProfitPct": 1.3,
+      "expectedReturnPct": -2.28,
+      "rr": 0.24,
+      "price": 55.44,
+      "priceDisplay": "55.44",
+      "entryFrom": 54.03,
+      "entryTo": 55.6,
+      "target1": 56.16,
+      "target2": 57.23,
+      "stopLoss": 52.42,
+      "support1": 53.76,
+      "resistance1": 56.16,
+      "priceState": "stale",
+      "precisionRisk": false,
+      "executionAllowed": false,
+      "executionBlockReason": "",
+      "sourceUsed": "history",
+      "historySessions": 8,
+      "confidence": 40,
+      "blocks": [
+        "سعر قديم",
+        "R/R ضعيف"
+      ],
+      "why": "احتمال الهدف 47% | ربح هدف1 1.3% | عائد متوقع -2.3% | R/R 0.24 | السعر قديم | تاريخ 8/50 | قيود: سعر قديم، R/R ضعيف",
+      "name_ar": "العربية للأسمنت",
+      "name_en": "العربية للأسمنت",
+      "finalConfidence": 40,
+      "coreDataReady": false,
+      "missingCoreFields": [
+        "السيولة/قيمة أو حجم التداول غير متاحة من مباشر",
+        "لا يوجد تأكيد مصدر مباشر/كاش مباشر صالح"
+      ],
+      "monitorOnly": true,
+      "goalQualityGate": {
+        "ok": false,
+        "generatedAt": "2026-12-28T19:11:54.243Z",
+        "requiredMubasherFields": {
+          "priceOk": true,
+          "liquidityOk": false,
+          "srOk": true,
+          "freshOk": false,
+          "ok": false,
+          "missing": [
+            "السيولة/قيمة أو حجم التداول غير متاحة من مباشر",
+            "لا يوجد تأكيد مصدر مباشر/كاش مباشر صالح"
+          ]
+        },
+        "historySessions": 8,
         "priceConflict": false,
         "pricePrecisionRisk": false,
         "executionAllowed": false,
@@ -591,74 +727,7 @@
       "monitorOnly": true,
       "goalQualityGate": {
         "ok": false,
-        "generatedAt": "2026-12-27T18:08:27.144Z",
-        "requiredMubasherFields": {
-          "priceOk": true,
-          "liquidityOk": false,
-          "srOk": true,
-          "freshOk": false,
-          "ok": false,
-          "missing": [
-            "السيولة/قيمة أو حجم التداول غير متاحة من مباشر",
-            "لا يوجد تأكيد مصدر مباشر/كاش مباشر صالح"
-          ]
-        },
-        "historySessions": 7,
-        "priceConflict": false,
-        "pricePrecisionRisk": false,
-        "executionAllowed": false,
-        "monitorOnly": true,
-        "reasons": [
-          "السيولة/قيمة أو حجم التداول غير متاحة من مباشر",
-          "لا يوجد تأكيد مصدر مباشر/كاش مباشر صالح",
-          "تاريخ أقل من 20 جلسة: مراقبة فقط"
-        ]
-      },
-      "recommendation": "مراقبة فقط",
-      "signal": "WATCH_ONLY",
-      "exclusionReason": "السيولة/قيمة أو حجم التداول غير متاحة من مباشر، لا يوجد تأكيد مصدر مباشر/كاش مباشر صالح، تاريخ أقل من 20 جلسة: مراقبة فقط"
-    },
-    {
-      "symbol": "AALR",
-      "name": "العامة لاستصلاح الأراضي والتنمية والتعمير",
-      "grade": "Watch",
-      "finalScore": 45,
-      "targetProbability": 46,
-      "potentialProfitPct": 4.5,
-      "expectedReturnPct": -0.81,
-      "rr": 0.84,
-      "price": 206.24,
-      "priceDisplay": "206.24",
-      "entryFrom": 201.26,
-      "entryTo": 202.71,
-      "target1": 215.52,
-      "target2": 227.37,
-      "stopLoss": 195.25,
-      "support1": 200.26,
-      "resistance1": 215.52,
-      "priceState": "stale",
-      "precisionRisk": false,
-      "executionAllowed": false,
-      "executionBlockReason": "",
-      "sourceUsed": "history",
-      "historySessions": 7,
-      "confidence": 40,
-      "blocks": [
-        "سعر قديم"
-      ],
-      "why": "احتمال الهدف 46% | ربح هدف1 4.5% | عائد متوقع -0.8% | R/R 0.84 | السعر قديم | تاريخ 7/50 | قيود: سعر قديم",
-      "name_ar": "العامة لاستصلاح الأراضي والتنمية والتعمير",
-      "name_en": "العامة لاستصلاح الأراضي والتنمية والتعمير",
-      "finalConfidence": 40,
-      "coreDataReady": false,
-      "missingCoreFields": [
-        "السيولة/قيمة أو حجم التداول غير متاحة من مباشر",
-        "لا يوجد تأكيد مصدر مباشر/كاش مباشر صالح"
-      ],
-      "monitorOnly": true,
-      "goalQualityGate": {
-        "ok": false,
-        "generatedAt": "2026-12-27T18:08:27.144Z",
+        "generatedAt": "2026-12-28T19:11:54.243Z",
         "requiredMubasherFields": {
           "priceOk": true,
           "liquidityOk": false,
@@ -726,7 +795,7 @@
       "monitorOnly": true,
       "goalQualityGate": {
         "ok": false,
-        "generatedAt": "2026-12-27T18:08:27.144Z",
+        "generatedAt": "2026-12-28T19:11:54.243Z",
         "requiredMubasherFields": {
           "priceOk": true,
           "liquidityOk": false,
@@ -794,7 +863,7 @@
       "monitorOnly": true,
       "goalQualityGate": {
         "ok": false,
-        "generatedAt": "2026-12-27T18:08:27.144Z",
+        "generatedAt": "2026-12-28T19:11:54.243Z",
         "requiredMubasherFields": {
           "priceOk": true,
           "liquidityOk": false,
@@ -864,7 +933,7 @@
       "monitorOnly": true,
       "goalQualityGate": {
         "ok": false,
-        "generatedAt": "2026-12-27T18:08:27.144Z",
+        "generatedAt": "2026-12-28T19:11:54.243Z",
         "requiredMubasherFields": {
           "priceOk": false,
           "liquidityOk": false,
@@ -937,7 +1006,7 @@
       "monitorOnly": true,
       "goalQualityGate": {
         "ok": false,
-        "generatedAt": "2026-12-27T18:08:27.144Z",
+        "generatedAt": "2026-12-28T19:11:54.243Z",
         "requiredMubasherFields": {
           "priceOk": false,
           "liquidityOk": false,
@@ -1010,7 +1079,7 @@
       "monitorOnly": true,
       "goalQualityGate": {
         "ok": false,
-        "generatedAt": "2026-12-27T18:08:27.144Z",
+        "generatedAt": "2026-12-28T19:11:54.243Z",
         "requiredMubasherFields": {
           "priceOk": false,
           "liquidityOk": false,
@@ -1083,7 +1152,7 @@
       "monitorOnly": true,
       "goalQualityGate": {
         "ok": false,
-        "generatedAt": "2026-12-27T18:08:27.144Z",
+        "generatedAt": "2026-12-28T19:11:54.243Z",
         "requiredMubasherFields": {
           "priceOk": false,
           "liquidityOk": false,
@@ -1156,7 +1225,7 @@
       "monitorOnly": true,
       "goalQualityGate": {
         "ok": false,
-        "generatedAt": "2026-12-27T18:08:27.144Z",
+        "generatedAt": "2026-12-28T19:11:54.243Z",
         "requiredMubasherFields": {
           "priceOk": false,
           "liquidityOk": false,
@@ -1229,7 +1298,7 @@
       "monitorOnly": true,
       "goalQualityGate": {
         "ok": false,
-        "generatedAt": "2026-12-27T18:08:27.144Z",
+        "generatedAt": "2026-12-28T19:11:54.243Z",
         "requiredMubasherFields": {
           "priceOk": false,
           "liquidityOk": false,
@@ -1302,7 +1371,7 @@
       "monitorOnly": true,
       "goalQualityGate": {
         "ok": false,
-        "generatedAt": "2026-12-27T18:08:27.144Z",
+        "generatedAt": "2026-12-28T19:11:54.243Z",
         "requiredMubasherFields": {
           "priceOk": false,
           "liquidityOk": false,
@@ -1373,7 +1442,7 @@
       "monitorOnly": true,
       "goalQualityGate": {
         "ok": false,
-        "generatedAt": "2026-12-27T18:08:27.144Z",
+        "generatedAt": "2026-12-28T19:11:54.243Z",
         "requiredMubasherFields": {
           "priceOk": true,
           "liquidityOk": false,
@@ -1442,7 +1511,7 @@
       "monitorOnly": true,
       "goalQualityGate": {
         "ok": false,
-        "generatedAt": "2026-12-27T18:08:27.144Z",
+        "generatedAt": "2026-12-28T19:11:54.243Z",
         "requiredMubasherFields": {
           "priceOk": true,
           "liquidityOk": false,
@@ -1511,7 +1580,7 @@
       "monitorOnly": true,
       "goalQualityGate": {
         "ok": false,
-        "generatedAt": "2026-12-27T18:08:27.144Z",
+        "generatedAt": "2026-12-28T19:11:54.243Z",
         "requiredMubasherFields": {
           "priceOk": true,
           "liquidityOk": false,
@@ -1580,7 +1649,7 @@
       "monitorOnly": true,
       "goalQualityGate": {
         "ok": false,
-        "generatedAt": "2026-12-27T18:08:27.144Z",
+        "generatedAt": "2026-12-28T19:11:54.243Z",
         "requiredMubasherFields": {
           "priceOk": true,
           "liquidityOk": false,
@@ -1650,7 +1719,7 @@
       "monitorOnly": true,
       "goalQualityGate": {
         "ok": false,
-        "generatedAt": "2026-12-27T18:08:27.144Z",
+        "generatedAt": "2026-12-28T19:11:54.243Z",
         "requiredMubasherFields": {
           "priceOk": true,
           "liquidityOk": false,
@@ -1720,7 +1789,7 @@
       "monitorOnly": true,
       "goalQualityGate": {
         "ok": false,
-        "generatedAt": "2026-12-27T18:08:27.144Z",
+        "generatedAt": "2026-12-28T19:11:54.243Z",
         "requiredMubasherFields": {
           "priceOk": true,
           "liquidityOk": false,
@@ -1790,7 +1859,7 @@
       "monitorOnly": true,
       "goalQualityGate": {
         "ok": false,
-        "generatedAt": "2026-12-27T18:08:27.144Z",
+        "generatedAt": "2026-12-28T19:11:54.243Z",
         "requiredMubasherFields": {
           "priceOk": true,
           "liquidityOk": false,
@@ -1859,7 +1928,7 @@
       "monitorOnly": true,
       "goalQualityGate": {
         "ok": false,
-        "generatedAt": "2026-12-27T18:08:27.144Z",
+        "generatedAt": "2026-12-28T19:11:54.243Z",
         "requiredMubasherFields": {
           "priceOk": true,
           "liquidityOk": false,
@@ -1929,7 +1998,7 @@
       "monitorOnly": true,
       "goalQualityGate": {
         "ok": false,
-        "generatedAt": "2026-12-27T18:08:27.144Z",
+        "generatedAt": "2026-12-28T19:11:54.243Z",
         "requiredMubasherFields": {
           "priceOk": true,
           "liquidityOk": false,
@@ -1999,7 +2068,7 @@
       "monitorOnly": true,
       "goalQualityGate": {
         "ok": false,
-        "generatedAt": "2026-12-27T18:08:27.144Z",
+        "generatedAt": "2026-12-28T19:11:54.243Z",
         "requiredMubasherFields": {
           "priceOk": true,
           "liquidityOk": false,
@@ -2069,7 +2138,7 @@
       "monitorOnly": true,
       "goalQualityGate": {
         "ok": false,
-        "generatedAt": "2026-12-27T18:08:27.144Z",
+        "generatedAt": "2026-12-28T19:11:54.243Z",
         "requiredMubasherFields": {
           "priceOk": true,
           "liquidityOk": false,
@@ -2139,7 +2208,7 @@
       "monitorOnly": true,
       "goalQualityGate": {
         "ok": false,
-        "generatedAt": "2026-12-27T18:08:27.144Z",
+        "generatedAt": "2026-12-28T19:11:54.243Z",
         "requiredMubasherFields": {
           "priceOk": true,
           "liquidityOk": false,
@@ -2209,7 +2278,7 @@
       "monitorOnly": true,
       "goalQualityGate": {
         "ok": false,
-        "generatedAt": "2026-12-27T18:08:27.144Z",
+        "generatedAt": "2026-12-28T19:11:54.243Z",
         "requiredMubasherFields": {
           "priceOk": true,
           "liquidityOk": false,
@@ -2279,7 +2348,7 @@
       "monitorOnly": true,
       "goalQualityGate": {
         "ok": false,
-        "generatedAt": "2026-12-27T18:08:27.144Z",
+        "generatedAt": "2026-12-28T19:11:54.243Z",
         "requiredMubasherFields": {
           "priceOk": true,
           "liquidityOk": false,
@@ -2349,7 +2418,7 @@
       "monitorOnly": true,
       "goalQualityGate": {
         "ok": false,
-        "generatedAt": "2026-12-27T18:08:27.144Z",
+        "generatedAt": "2026-12-28T19:11:54.243Z",
         "requiredMubasherFields": {
           "priceOk": true,
           "liquidityOk": false,
@@ -2419,7 +2488,7 @@
       "monitorOnly": true,
       "goalQualityGate": {
         "ok": false,
-        "generatedAt": "2026-12-27T18:08:27.144Z",
+        "generatedAt": "2026-12-28T19:11:54.243Z",
         "requiredMubasherFields": {
           "priceOk": true,
           "liquidityOk": false,
@@ -2489,7 +2558,7 @@
       "monitorOnly": true,
       "goalQualityGate": {
         "ok": false,
-        "generatedAt": "2026-12-27T18:08:27.144Z",
+        "generatedAt": "2026-12-28T19:11:54.243Z",
         "requiredMubasherFields": {
           "priceOk": true,
           "liquidityOk": false,
@@ -2559,7 +2628,7 @@
       "monitorOnly": true,
       "goalQualityGate": {
         "ok": false,
-        "generatedAt": "2026-12-27T18:08:27.144Z",
+        "generatedAt": "2026-12-28T19:11:54.243Z",
         "requiredMubasherFields": {
           "priceOk": true,
           "liquidityOk": false,
@@ -2629,7 +2698,7 @@
       "monitorOnly": true,
       "goalQualityGate": {
         "ok": false,
-        "generatedAt": "2026-12-27T18:08:27.144Z",
+        "generatedAt": "2026-12-28T19:11:54.243Z",
         "requiredMubasherFields": {
           "priceOk": true,
           "liquidityOk": false,
@@ -2698,7 +2767,7 @@
       "monitorOnly": true,
       "goalQualityGate": {
         "ok": false,
-        "generatedAt": "2026-12-27T18:08:27.144Z",
+        "generatedAt": "2026-12-28T19:11:54.243Z",
         "requiredMubasherFields": {
           "priceOk": true,
           "liquidityOk": false,
@@ -2768,7 +2837,7 @@
       "monitorOnly": true,
       "goalQualityGate": {
         "ok": false,
-        "generatedAt": "2026-12-27T18:08:27.144Z",
+        "generatedAt": "2026-12-28T19:11:54.243Z",
         "requiredMubasherFields": {
           "priceOk": true,
           "liquidityOk": false,
@@ -2838,7 +2907,7 @@
       "monitorOnly": true,
       "goalQualityGate": {
         "ok": false,
-        "generatedAt": "2026-12-27T18:08:27.144Z",
+        "generatedAt": "2026-12-28T19:11:54.243Z",
         "requiredMubasherFields": {
           "priceOk": true,
           "liquidityOk": false,
@@ -2908,7 +2977,7 @@
       "monitorOnly": true,
       "goalQualityGate": {
         "ok": false,
-        "generatedAt": "2026-12-27T18:08:27.144Z",
+        "generatedAt": "2026-12-28T19:11:54.243Z",
         "requiredMubasherFields": {
           "priceOk": true,
           "liquidityOk": false,
@@ -2978,7 +3047,7 @@
       "monitorOnly": true,
       "goalQualityGate": {
         "ok": false,
-        "generatedAt": "2026-12-27T18:08:27.144Z",
+        "generatedAt": "2026-12-28T19:11:54.243Z",
         "requiredMubasherFields": {
           "priceOk": true,
           "liquidityOk": false,
@@ -3048,7 +3117,7 @@
       "monitorOnly": true,
       "goalQualityGate": {
         "ok": false,
-        "generatedAt": "2026-12-27T18:08:27.144Z",
+        "generatedAt": "2026-12-28T19:11:54.243Z",
         "requiredMubasherFields": {
           "priceOk": true,
           "liquidityOk": false,
@@ -3118,7 +3187,7 @@
       "monitorOnly": true,
       "goalQualityGate": {
         "ok": false,
-        "generatedAt": "2026-12-27T18:08:27.144Z",
+        "generatedAt": "2026-12-28T19:11:54.243Z",
         "requiredMubasherFields": {
           "priceOk": true,
           "liquidityOk": false,
@@ -3188,7 +3257,7 @@
       "monitorOnly": true,
       "goalQualityGate": {
         "ok": false,
-        "generatedAt": "2026-12-27T18:08:27.144Z",
+        "generatedAt": "2026-12-28T19:11:54.243Z",
         "requiredMubasherFields": {
           "priceOk": true,
           "liquidityOk": false,
@@ -3258,7 +3327,7 @@
       "monitorOnly": true,
       "goalQualityGate": {
         "ok": false,
-        "generatedAt": "2026-12-27T18:08:27.144Z",
+        "generatedAt": "2026-12-28T19:11:54.243Z",
         "requiredMubasherFields": {
           "priceOk": true,
           "liquidityOk": false,
@@ -3328,7 +3397,7 @@
       "monitorOnly": true,
       "goalQualityGate": {
         "ok": false,
-        "generatedAt": "2026-12-27T18:08:27.144Z",
+        "generatedAt": "2026-12-28T19:11:54.243Z",
         "requiredMubasherFields": {
           "priceOk": true,
           "liquidityOk": false,
@@ -3397,7 +3466,7 @@
       "monitorOnly": true,
       "goalQualityGate": {
         "ok": false,
-        "generatedAt": "2026-12-27T18:08:27.144Z",
+        "generatedAt": "2026-12-28T19:11:54.243Z",
         "requiredMubasherFields": {
           "priceOk": true,
           "liquidityOk": false,
@@ -3467,7 +3536,7 @@
       "monitorOnly": true,
       "goalQualityGate": {
         "ok": false,
-        "generatedAt": "2026-12-27T18:08:27.144Z",
+        "generatedAt": "2026-12-28T19:11:54.243Z",
         "requiredMubasherFields": {
           "priceOk": true,
           "liquidityOk": false,
@@ -3536,7 +3605,7 @@
       "monitorOnly": true,
       "goalQualityGate": {
         "ok": false,
-        "generatedAt": "2026-12-27T18:08:27.144Z",
+        "generatedAt": "2026-12-28T19:11:54.243Z",
         "requiredMubasherFields": {
           "priceOk": true,
           "liquidityOk": false,
@@ -3606,7 +3675,7 @@
       "monitorOnly": true,
       "goalQualityGate": {
         "ok": false,
-        "generatedAt": "2026-12-27T18:08:27.144Z",
+        "generatedAt": "2026-12-28T19:11:54.243Z",
         "requiredMubasherFields": {
           "priceOk": true,
           "liquidityOk": false,
@@ -3675,7 +3744,7 @@
       "monitorOnly": true,
       "goalQualityGate": {
         "ok": false,
-        "generatedAt": "2026-12-27T18:08:27.144Z",
+        "generatedAt": "2026-12-28T19:11:54.243Z",
         "requiredMubasherFields": {
           "priceOk": true,
           "liquidityOk": false,
@@ -3745,7 +3814,7 @@
       "monitorOnly": true,
       "goalQualityGate": {
         "ok": false,
-        "generatedAt": "2026-12-27T18:08:27.144Z",
+        "generatedAt": "2026-12-28T19:11:54.243Z",
         "requiredMubasherFields": {
           "priceOk": true,
           "liquidityOk": false,
@@ -3815,7 +3884,7 @@
       "monitorOnly": true,
       "goalQualityGate": {
         "ok": false,
-        "generatedAt": "2026-12-27T18:08:27.144Z",
+        "generatedAt": "2026-12-28T19:11:54.243Z",
         "requiredMubasherFields": {
           "priceOk": true,
           "liquidityOk": false,
@@ -3884,7 +3953,7 @@
       "monitorOnly": true,
       "goalQualityGate": {
         "ok": false,
-        "generatedAt": "2026-12-27T18:08:27.144Z",
+        "generatedAt": "2026-12-28T19:11:54.243Z",
         "requiredMubasherFields": {
           "priceOk": true,
           "liquidityOk": false,
@@ -3954,7 +4023,7 @@
       "monitorOnly": true,
       "goalQualityGate": {
         "ok": false,
-        "generatedAt": "2026-12-27T18:08:27.144Z",
+        "generatedAt": "2026-12-28T19:11:54.243Z",
         "requiredMubasherFields": {
           "priceOk": true,
           "liquidityOk": false,
@@ -4024,7 +4093,7 @@
       "monitorOnly": true,
       "goalQualityGate": {
         "ok": false,
-        "generatedAt": "2026-12-27T18:08:27.144Z",
+        "generatedAt": "2026-12-28T19:11:54.243Z",
         "requiredMubasherFields": {
           "priceOk": true,
           "liquidityOk": false,
@@ -4094,7 +4163,7 @@
       "monitorOnly": true,
       "goalQualityGate": {
         "ok": false,
-        "generatedAt": "2026-12-27T18:08:27.144Z",
+        "generatedAt": "2026-12-28T19:11:54.243Z",
         "requiredMubasherFields": {
           "priceOk": true,
           "liquidityOk": false,
@@ -4164,7 +4233,7 @@
       "monitorOnly": true,
       "goalQualityGate": {
         "ok": false,
-        "generatedAt": "2026-12-27T18:08:27.144Z",
+        "generatedAt": "2026-12-28T19:11:54.243Z",
         "requiredMubasherFields": {
           "priceOk": true,
           "liquidityOk": false,
@@ -4234,7 +4303,7 @@
       "monitorOnly": true,
       "goalQualityGate": {
         "ok": false,
-        "generatedAt": "2026-12-27T18:08:27.144Z",
+        "generatedAt": "2026-12-28T19:11:54.243Z",
         "requiredMubasherFields": {
           "priceOk": true,
           "liquidityOk": false,
@@ -4304,7 +4373,7 @@
       "monitorOnly": true,
       "goalQualityGate": {
         "ok": false,
-        "generatedAt": "2026-12-27T18:08:27.144Z",
+        "generatedAt": "2026-12-28T19:11:54.243Z",
         "requiredMubasherFields": {
           "priceOk": true,
           "liquidityOk": false,
@@ -4374,7 +4443,7 @@
       "monitorOnly": true,
       "goalQualityGate": {
         "ok": false,
-        "generatedAt": "2026-12-27T18:08:27.144Z",
+        "generatedAt": "2026-12-28T19:11:54.243Z",
         "requiredMubasherFields": {
           "priceOk": true,
           "liquidityOk": false,
@@ -4444,7 +4513,7 @@
       "monitorOnly": true,
       "goalQualityGate": {
         "ok": false,
-        "generatedAt": "2026-12-27T18:08:27.144Z",
+        "generatedAt": "2026-12-28T19:11:54.243Z",
         "requiredMubasherFields": {
           "priceOk": true,
           "liquidityOk": false,
@@ -4514,7 +4583,7 @@
       "monitorOnly": true,
       "goalQualityGate": {
         "ok": false,
-        "generatedAt": "2026-12-27T18:08:27.144Z",
+        "generatedAt": "2026-12-28T19:11:54.243Z",
         "requiredMubasherFields": {
           "priceOk": true,
           "liquidityOk": false,
@@ -4584,7 +4653,7 @@
       "monitorOnly": true,
       "goalQualityGate": {
         "ok": false,
-        "generatedAt": "2026-12-27T18:08:27.144Z",
+        "generatedAt": "2026-12-28T19:11:54.243Z",
         "requiredMubasherFields": {
           "priceOk": true,
           "liquidityOk": false,
@@ -4654,7 +4723,7 @@
       "monitorOnly": true,
       "goalQualityGate": {
         "ok": false,
-        "generatedAt": "2026-12-27T18:08:27.144Z",
+        "generatedAt": "2026-12-28T19:11:54.243Z",
         "requiredMubasherFields": {
           "priceOk": true,
           "liquidityOk": false,
@@ -4723,7 +4792,7 @@
       "monitorOnly": true,
       "goalQualityGate": {
         "ok": false,
-        "generatedAt": "2026-12-27T18:08:27.144Z",
+        "generatedAt": "2026-12-28T19:11:54.243Z",
         "requiredMubasherFields": {
           "priceOk": true,
           "liquidityOk": false,
@@ -4792,7 +4861,7 @@
       "monitorOnly": true,
       "goalQualityGate": {
         "ok": false,
-        "generatedAt": "2026-12-27T18:08:27.144Z",
+        "generatedAt": "2026-12-28T19:11:54.243Z",
         "requiredMubasherFields": {
           "priceOk": true,
           "liquidityOk": false,
@@ -4862,7 +4931,7 @@
       "monitorOnly": true,
       "goalQualityGate": {
         "ok": false,
-        "generatedAt": "2026-12-27T18:08:27.144Z",
+        "generatedAt": "2026-12-28T19:11:54.243Z",
         "requiredMubasherFields": {
           "priceOk": true,
           "liquidityOk": false,
@@ -4932,7 +5001,7 @@
       "monitorOnly": true,
       "goalQualityGate": {
         "ok": false,
-        "generatedAt": "2026-12-27T18:08:27.144Z",
+        "generatedAt": "2026-12-28T19:11:54.243Z",
         "requiredMubasherFields": {
           "priceOk": true,
           "liquidityOk": false,
@@ -5002,7 +5071,7 @@
       "monitorOnly": true,
       "goalQualityGate": {
         "ok": false,
-        "generatedAt": "2026-12-27T18:08:27.144Z",
+        "generatedAt": "2026-12-28T19:11:54.243Z",
         "requiredMubasherFields": {
           "priceOk": true,
           "liquidityOk": false,
@@ -5071,7 +5140,7 @@
       "monitorOnly": true,
       "goalQualityGate": {
         "ok": false,
-        "generatedAt": "2026-12-27T18:08:27.144Z",
+        "generatedAt": "2026-12-28T19:11:54.243Z",
         "requiredMubasherFields": {
           "priceOk": true,
           "liquidityOk": false,
@@ -5140,7 +5209,7 @@
       "monitorOnly": true,
       "goalQualityGate": {
         "ok": false,
-        "generatedAt": "2026-12-27T18:08:27.144Z",
+        "generatedAt": "2026-12-28T19:11:54.243Z",
         "requiredMubasherFields": {
           "priceOk": true,
           "liquidityOk": false,
@@ -5209,7 +5278,7 @@
       "monitorOnly": true,
       "goalQualityGate": {
         "ok": false,
-        "generatedAt": "2026-12-27T18:08:27.144Z",
+        "generatedAt": "2026-12-28T19:11:54.243Z",
         "requiredMubasherFields": {
           "priceOk": true,
           "liquidityOk": false,
@@ -5278,7 +5347,7 @@
       "monitorOnly": true,
       "goalQualityGate": {
         "ok": false,
-        "generatedAt": "2026-12-27T18:08:27.144Z",
+        "generatedAt": "2026-12-28T19:11:54.243Z",
         "requiredMubasherFields": {
           "priceOk": true,
           "liquidityOk": false,
@@ -5348,7 +5417,7 @@
       "monitorOnly": true,
       "goalQualityGate": {
         "ok": false,
-        "generatedAt": "2026-12-27T18:08:27.144Z",
+        "generatedAt": "2026-12-28T19:11:54.243Z",
         "requiredMubasherFields": {
           "priceOk": true,
           "liquidityOk": false,
@@ -5375,74 +5444,6 @@
       "recommendation": "مراقبة فقط",
       "signal": "WATCH_ONLY",
       "exclusionReason": "السيولة/قيمة أو حجم التداول غير متاحة من مباشر، لا يوجد تأكيد مصدر مباشر/كاش مباشر صالح، تعارض سعر أو حظر سابق في محرك السعر، تاريخ أقل من 20 جلسة: مراقبة فقط"
-    },
-    {
-      "symbol": "MOSC",
-      "name": "مصر للزيوت والصابون",
-      "grade": "Blocked",
-      "finalScore": 37,
-      "targetProbability": 36,
-      "potentialProfitPct": 5.65,
-      "expectedReturnPct": 0.01,
-      "rr": 1.79,
-      "price": 267.72,
-      "priceDisplay": "267.72",
-      "entryFrom": 265.9,
-      "entryTo": 270.4,
-      "target1": 282.85,
-      "target2": 293.88,
-      "stopLoss": 259.25,
-      "support1": 265.9,
-      "resistance1": 282.85,
-      "priceState": "stale",
-      "precisionRisk": false,
-      "executionAllowed": false,
-      "executionBlockReason": "توجد قيود تمنع التنفيذ",
-      "sourceUsed": "history",
-      "historySessions": 7,
-      "confidence": 55,
-      "blocks": [
-        "سعر قديم",
-        "إشارة مخاطر"
-      ],
-      "why": "احتمال الهدف 36% | ربح هدف1 5.7% | عائد متوقع 0.0% | R/R 1.79 | السعر قديم | تاريخ 7/50 | قيود: سعر قديم، إشارة مخاطر",
-      "name_ar": "مصر للزيوت والصابون",
-      "name_en": "مصر للزيوت والصابون",
-      "finalConfidence": 55,
-      "coreDataReady": false,
-      "missingCoreFields": [
-        "السيولة/قيمة أو حجم التداول غير متاحة من مباشر",
-        "لا يوجد تأكيد مصدر مباشر/كاش مباشر صالح"
-      ],
-      "monitorOnly": true,
-      "goalQualityGate": {
-        "ok": false,
-        "generatedAt": "2026-12-27T18:08:27.144Z",
-        "requiredMubasherFields": {
-          "priceOk": true,
-          "liquidityOk": false,
-          "srOk": true,
-          "freshOk": false,
-          "ok": false,
-          "missing": [
-            "السيولة/قيمة أو حجم التداول غير متاحة من مباشر",
-            "لا يوجد تأكيد مصدر مباشر/كاش مباشر صالح"
-          ]
-        },
-        "historySessions": 7,
-        "priceConflict": false,
-        "pricePrecisionRisk": false,
-        "executionAllowed": false,
-        "monitorOnly": true,
-        "reasons": [
-          "السيولة/قيمة أو حجم التداول غير متاحة من مباشر",
-          "لا يوجد تأكيد مصدر مباشر/كاش مباشر صالح",
-          "تاريخ أقل من 20 جلسة: مراقبة فقط"
-        ]
-      },
-      "recommendation": "مراقبة فقط",
-      "signal": "WATCH_ONLY",
-      "exclusionReason": "السيولة/قيمة أو حجم التداول غير متاحة من مباشر، لا يوجد تأكيد مصدر مباشر/كاش مباشر صالح، تاريخ أقل من 20 جلسة: مراقبة فقط"
     },
     {
       "symbol": "ISMA",
@@ -5485,7 +5486,7 @@
       "monitorOnly": true,
       "goalQualityGate": {
         "ok": false,
-        "generatedAt": "2026-12-27T18:08:27.144Z",
+        "generatedAt": "2026-12-28T19:11:54.243Z",
         "requiredMubasherFields": {
           "priceOk": true,
           "liquidityOk": false,
@@ -5554,7 +5555,7 @@
       "monitorOnly": true,
       "goalQualityGate": {
         "ok": false,
-        "generatedAt": "2026-12-27T18:08:27.144Z",
+        "generatedAt": "2026-12-28T19:11:54.243Z",
         "requiredMubasherFields": {
           "priceOk": true,
           "liquidityOk": false,
@@ -5623,7 +5624,7 @@
       "monitorOnly": true,
       "goalQualityGate": {
         "ok": false,
-        "generatedAt": "2026-12-27T18:08:27.144Z",
+        "generatedAt": "2026-12-28T19:11:54.243Z",
         "requiredMubasherFields": {
           "priceOk": true,
           "liquidityOk": false,
@@ -5692,7 +5693,7 @@
       "monitorOnly": true,
       "goalQualityGate": {
         "ok": false,
-        "generatedAt": "2026-12-27T18:08:27.144Z",
+        "generatedAt": "2026-12-28T19:11:54.243Z",
         "requiredMubasherFields": {
           "priceOk": true,
           "liquidityOk": false,
@@ -5761,7 +5762,7 @@
       "monitorOnly": true,
       "goalQualityGate": {
         "ok": false,
-        "generatedAt": "2026-12-27T18:08:27.144Z",
+        "generatedAt": "2026-12-28T19:11:54.243Z",
         "requiredMubasherFields": {
           "priceOk": true,
           "liquidityOk": false,
@@ -5830,7 +5831,7 @@
       "monitorOnly": true,
       "goalQualityGate": {
         "ok": false,
-        "generatedAt": "2026-12-27T18:08:27.144Z",
+        "generatedAt": "2026-12-28T19:11:54.243Z",
         "requiredMubasherFields": {
           "priceOk": true,
           "liquidityOk": false,
@@ -5900,7 +5901,7 @@
       "monitorOnly": true,
       "goalQualityGate": {
         "ok": false,
-        "generatedAt": "2026-12-27T18:08:27.144Z",
+        "generatedAt": "2026-12-28T19:11:54.243Z",
         "requiredMubasherFields": {
           "priceOk": true,
           "liquidityOk": false,
@@ -5969,7 +5970,7 @@
       "monitorOnly": true,
       "goalQualityGate": {
         "ok": false,
-        "generatedAt": "2026-12-27T18:08:27.144Z",
+        "generatedAt": "2026-12-28T19:11:54.243Z",
         "requiredMubasherFields": {
           "priceOk": true,
           "liquidityOk": false,
@@ -6038,7 +6039,7 @@
       "monitorOnly": true,
       "goalQualityGate": {
         "ok": false,
-        "generatedAt": "2026-12-27T18:08:27.144Z",
+        "generatedAt": "2026-12-28T19:11:54.243Z",
         "requiredMubasherFields": {
           "priceOk": true,
           "liquidityOk": false,
@@ -6107,7 +6108,7 @@
       "monitorOnly": true,
       "goalQualityGate": {
         "ok": false,
-        "generatedAt": "2026-12-27T18:08:27.144Z",
+        "generatedAt": "2026-12-28T19:11:54.243Z",
         "requiredMubasherFields": {
           "priceOk": true,
           "liquidityOk": false,
@@ -6177,7 +6178,7 @@
       "monitorOnly": true,
       "goalQualityGate": {
         "ok": false,
-        "generatedAt": "2026-12-27T18:08:27.144Z",
+        "generatedAt": "2026-12-28T19:11:54.243Z",
         "requiredMubasherFields": {
           "priceOk": true,
           "liquidityOk": false,
@@ -6246,7 +6247,7 @@
       "monitorOnly": true,
       "goalQualityGate": {
         "ok": false,
-        "generatedAt": "2026-12-27T18:08:27.144Z",
+        "generatedAt": "2026-12-28T19:11:54.243Z",
         "requiredMubasherFields": {
           "priceOk": true,
           "liquidityOk": false,
@@ -6316,7 +6317,7 @@
       "monitorOnly": true,
       "goalQualityGate": {
         "ok": false,
-        "generatedAt": "2026-12-27T18:08:27.144Z",
+        "generatedAt": "2026-12-28T19:11:54.243Z",
         "requiredMubasherFields": {
           "priceOk": true,
           "liquidityOk": false,
@@ -6386,7 +6387,7 @@
       "monitorOnly": true,
       "goalQualityGate": {
         "ok": false,
-        "generatedAt": "2026-12-27T18:08:27.144Z",
+        "generatedAt": "2026-12-28T19:11:54.243Z",
         "requiredMubasherFields": {
           "priceOk": true,
           "liquidityOk": false,
@@ -6455,7 +6456,7 @@
       "monitorOnly": true,
       "goalQualityGate": {
         "ok": false,
-        "generatedAt": "2026-12-27T18:08:27.144Z",
+        "generatedAt": "2026-12-28T19:11:54.243Z",
         "requiredMubasherFields": {
           "priceOk": true,
           "liquidityOk": false,
@@ -6524,7 +6525,7 @@
       "monitorOnly": true,
       "goalQualityGate": {
         "ok": false,
-        "generatedAt": "2026-12-27T18:08:27.144Z",
+        "generatedAt": "2026-12-28T19:11:54.243Z",
         "requiredMubasherFields": {
           "priceOk": true,
           "liquidityOk": false,
@@ -6594,7 +6595,7 @@
       "monitorOnly": true,
       "goalQualityGate": {
         "ok": false,
-        "generatedAt": "2026-12-27T18:08:27.144Z",
+        "generatedAt": "2026-12-28T19:11:54.243Z",
         "requiredMubasherFields": {
           "priceOk": true,
           "liquidityOk": false,
@@ -6664,7 +6665,7 @@
       "monitorOnly": true,
       "goalQualityGate": {
         "ok": false,
-        "generatedAt": "2026-12-27T18:08:27.144Z",
+        "generatedAt": "2026-12-28T19:11:54.243Z",
         "requiredMubasherFields": {
           "priceOk": true,
           "liquidityOk": false,
@@ -6734,7 +6735,7 @@
       "monitorOnly": true,
       "goalQualityGate": {
         "ok": false,
-        "generatedAt": "2026-12-27T18:08:27.144Z",
+        "generatedAt": "2026-12-28T19:11:54.243Z",
         "requiredMubasherFields": {
           "priceOk": true,
           "liquidityOk": false,
@@ -6804,7 +6805,7 @@
       "monitorOnly": true,
       "goalQualityGate": {
         "ok": false,
-        "generatedAt": "2026-12-27T18:08:27.144Z",
+        "generatedAt": "2026-12-28T19:11:54.243Z",
         "requiredMubasherFields": {
           "priceOk": true,
           "liquidityOk": false,
@@ -6874,7 +6875,7 @@
       "monitorOnly": true,
       "goalQualityGate": {
         "ok": false,
-        "generatedAt": "2026-12-27T18:08:27.144Z",
+        "generatedAt": "2026-12-28T19:11:54.243Z",
         "requiredMubasherFields": {
           "priceOk": true,
           "liquidityOk": false,
@@ -6944,7 +6945,7 @@
       "monitorOnly": true,
       "goalQualityGate": {
         "ok": false,
-        "generatedAt": "2026-12-27T18:08:27.144Z",
+        "generatedAt": "2026-12-28T19:11:54.243Z",
         "requiredMubasherFields": {
           "priceOk": true,
           "liquidityOk": false,
@@ -7014,7 +7015,7 @@
       "monitorOnly": true,
       "goalQualityGate": {
         "ok": false,
-        "generatedAt": "2026-12-27T18:08:27.144Z",
+        "generatedAt": "2026-12-28T19:11:54.243Z",
         "requiredMubasherFields": {
           "priceOk": true,
           "liquidityOk": false,
@@ -7084,7 +7085,7 @@
       "monitorOnly": true,
       "goalQualityGate": {
         "ok": false,
-        "generatedAt": "2026-12-27T18:08:27.144Z",
+        "generatedAt": "2026-12-28T19:11:54.243Z",
         "requiredMubasherFields": {
           "priceOk": true,
           "liquidityOk": false,
@@ -7154,7 +7155,7 @@
       "monitorOnly": true,
       "goalQualityGate": {
         "ok": false,
-        "generatedAt": "2026-12-27T18:08:27.144Z",
+        "generatedAt": "2026-12-28T19:11:54.243Z",
         "requiredMubasherFields": {
           "priceOk": true,
           "liquidityOk": false,
@@ -7224,7 +7225,7 @@
       "monitorOnly": true,
       "goalQualityGate": {
         "ok": false,
-        "generatedAt": "2026-12-27T18:08:27.144Z",
+        "generatedAt": "2026-12-28T19:11:54.243Z",
         "requiredMubasherFields": {
           "priceOk": true,
           "liquidityOk": false,
@@ -7294,7 +7295,7 @@
       "monitorOnly": true,
       "goalQualityGate": {
         "ok": false,
-        "generatedAt": "2026-12-27T18:08:27.144Z",
+        "generatedAt": "2026-12-28T19:11:54.243Z",
         "requiredMubasherFields": {
           "priceOk": true,
           "liquidityOk": false,
@@ -7363,7 +7364,7 @@
       "monitorOnly": true,
       "goalQualityGate": {
         "ok": false,
-        "generatedAt": "2026-12-27T18:08:27.144Z",
+        "generatedAt": "2026-12-28T19:11:54.243Z",
         "requiredMubasherFields": {
           "priceOk": true,
           "liquidityOk": false,
@@ -7433,7 +7434,7 @@
       "monitorOnly": true,
       "goalQualityGate": {
         "ok": false,
-        "generatedAt": "2026-12-27T18:08:27.144Z",
+        "generatedAt": "2026-12-28T19:11:54.243Z",
         "requiredMubasherFields": {
           "priceOk": true,
           "liquidityOk": false,
@@ -7503,7 +7504,7 @@
       "monitorOnly": true,
       "goalQualityGate": {
         "ok": false,
-        "generatedAt": "2026-12-27T18:08:27.144Z",
+        "generatedAt": "2026-12-28T19:11:54.243Z",
         "requiredMubasherFields": {
           "priceOk": true,
           "liquidityOk": false,
@@ -7573,7 +7574,7 @@
       "monitorOnly": true,
       "goalQualityGate": {
         "ok": false,
-        "generatedAt": "2026-12-27T18:08:27.144Z",
+        "generatedAt": "2026-12-28T19:11:54.243Z",
         "requiredMubasherFields": {
           "priceOk": true,
           "liquidityOk": false,
@@ -7643,7 +7644,7 @@
       "monitorOnly": true,
       "goalQualityGate": {
         "ok": false,
-        "generatedAt": "2026-12-27T18:08:27.144Z",
+        "generatedAt": "2026-12-28T19:11:54.243Z",
         "requiredMubasherFields": {
           "priceOk": true,
           "liquidityOk": false,
@@ -7713,7 +7714,7 @@
       "monitorOnly": true,
       "goalQualityGate": {
         "ok": false,
-        "generatedAt": "2026-12-27T18:08:27.144Z",
+        "generatedAt": "2026-12-28T19:11:54.243Z",
         "requiredMubasherFields": {
           "priceOk": true,
           "liquidityOk": false,
@@ -7783,7 +7784,7 @@
       "monitorOnly": true,
       "goalQualityGate": {
         "ok": false,
-        "generatedAt": "2026-12-27T18:08:27.144Z",
+        "generatedAt": "2026-12-28T19:11:54.243Z",
         "requiredMubasherFields": {
           "priceOk": true,
           "liquidityOk": false,
@@ -7853,7 +7854,7 @@
       "monitorOnly": true,
       "goalQualityGate": {
         "ok": false,
-        "generatedAt": "2026-12-27T18:08:27.144Z",
+        "generatedAt": "2026-12-28T19:11:54.243Z",
         "requiredMubasherFields": {
           "priceOk": true,
           "liquidityOk": false,
@@ -7923,7 +7924,7 @@
       "monitorOnly": true,
       "goalQualityGate": {
         "ok": false,
-        "generatedAt": "2026-12-27T18:08:27.144Z",
+        "generatedAt": "2026-12-28T19:11:54.243Z",
         "requiredMubasherFields": {
           "priceOk": true,
           "liquidityOk": false,
@@ -7936,76 +7937,6 @@
           ]
         },
         "historySessions": 7,
-        "priceConflict": true,
-        "pricePrecisionRisk": false,
-        "executionAllowed": false,
-        "monitorOnly": true,
-        "reasons": [
-          "السيولة/قيمة أو حجم التداول غير متاحة من مباشر",
-          "لا يوجد تأكيد مصدر مباشر/كاش مباشر صالح",
-          "تعارض سعر أو حظر سابق في محرك السعر",
-          "تاريخ أقل من 20 جلسة: مراقبة فقط"
-        ]
-      },
-      "recommendation": "مراقبة فقط",
-      "signal": "WATCH_ONLY",
-      "exclusionReason": "السيولة/قيمة أو حجم التداول غير متاحة من مباشر، لا يوجد تأكيد مصدر مباشر/كاش مباشر صالح، تعارض سعر أو حظر سابق في محرك السعر، تاريخ أقل من 20 جلسة: مراقبة فقط"
-    },
-    {
-      "symbol": "HELI",
-      "name": "مصر الجديدة للإسكان والتعمير",
-      "grade": "Blocked",
-      "finalScore": 26,
-      "targetProbability": 30,
-      "potentialProfitPct": 0.62,
-      "expectedReturnPct": -2.32,
-      "rr": 0.17,
-      "price": 6.43,
-      "priceDisplay": "6.43",
-      "entryFrom": 6.39,
-      "entryTo": 6.41,
-      "target1": 6.47,
-      "target2": 6.55,
-      "stopLoss": 6.2,
-      "support1": 6.36,
-      "resistance1": 6.47,
-      "priceState": "conflict",
-      "precisionRisk": false,
-      "executionAllowed": false,
-      "executionBlockReason": "توجد قيود تمنع التنفيذ",
-      "sourceUsed": "history",
-      "historySessions": 8,
-      "confidence": 40,
-      "blocks": [
-        "تعارض سعر",
-        "سعر قديم",
-        "R/R ضعيف"
-      ],
-      "why": "احتمال الهدف 30% | ربح هدف1 0.6% | عائد متوقع -2.3% | R/R 0.17 | السعر متعارض | تاريخ 8/50 | قيود: تعارض سعر، سعر قديم، R/R ضعيف",
-      "name_ar": "مصر الجديدة للإسكان والتعمير",
-      "name_en": "مصر الجديدة للإسكان والتعمير",
-      "finalConfidence": 40,
-      "coreDataReady": false,
-      "missingCoreFields": [
-        "السيولة/قيمة أو حجم التداول غير متاحة من مباشر",
-        "لا يوجد تأكيد مصدر مباشر/كاش مباشر صالح"
-      ],
-      "monitorOnly": true,
-      "goalQualityGate": {
-        "ok": false,
-        "generatedAt": "2026-12-27T18:08:27.144Z",
-        "requiredMubasherFields": {
-          "priceOk": true,
-          "liquidityOk": false,
-          "srOk": true,
-          "freshOk": false,
-          "ok": false,
-          "missing": [
-            "السيولة/قيمة أو حجم التداول غير متاحة من مباشر",
-            "لا يوجد تأكيد مصدر مباشر/كاش مباشر صالح"
-          ]
-        },
-        "historySessions": 8,
         "priceConflict": true,
         "pricePrecisionRisk": false,
         "executionAllowed": false,
@@ -8063,7 +7994,7 @@
       "monitorOnly": true,
       "goalQualityGate": {
         "ok": false,
-        "generatedAt": "2026-12-27T18:08:27.144Z",
+        "generatedAt": "2026-12-28T19:11:54.243Z",
         "requiredMubasherFields": {
           "priceOk": true,
           "liquidityOk": false,
@@ -8133,7 +8064,7 @@
       "monitorOnly": true,
       "goalQualityGate": {
         "ok": false,
-        "generatedAt": "2026-12-27T18:08:27.144Z",
+        "generatedAt": "2026-12-28T19:11:54.243Z",
         "requiredMubasherFields": {
           "priceOk": true,
           "liquidityOk": false,
@@ -8203,7 +8134,7 @@
       "monitorOnly": true,
       "goalQualityGate": {
         "ok": false,
-        "generatedAt": "2026-12-27T18:08:27.144Z",
+        "generatedAt": "2026-12-28T19:11:54.243Z",
         "requiredMubasherFields": {
           "priceOk": true,
           "liquidityOk": false,
@@ -8273,7 +8204,7 @@
       "monitorOnly": true,
       "goalQualityGate": {
         "ok": false,
-        "generatedAt": "2026-12-27T18:08:27.144Z",
+        "generatedAt": "2026-12-28T19:11:54.243Z",
         "requiredMubasherFields": {
           "priceOk": true,
           "liquidityOk": false,
@@ -8342,7 +8273,7 @@
       "monitorOnly": true,
       "goalQualityGate": {
         "ok": false,
-        "generatedAt": "2026-12-27T18:08:27.144Z",
+        "generatedAt": "2026-12-28T19:11:54.243Z",
         "requiredMubasherFields": {
           "priceOk": true,
           "liquidityOk": false,
@@ -8412,7 +8343,7 @@
       "monitorOnly": true,
       "goalQualityGate": {
         "ok": false,
-        "generatedAt": "2026-12-27T18:08:27.144Z",
+        "generatedAt": "2026-12-28T19:11:54.243Z",
         "requiredMubasherFields": {
           "priceOk": true,
           "liquidityOk": false,
@@ -8481,7 +8412,7 @@
       "monitorOnly": true,
       "goalQualityGate": {
         "ok": false,
-        "generatedAt": "2026-12-27T18:08:27.144Z",
+        "generatedAt": "2026-12-28T19:11:54.243Z",
         "requiredMubasherFields": {
           "priceOk": true,
           "liquidityOk": false,
@@ -8551,7 +8482,7 @@
       "monitorOnly": true,
       "goalQualityGate": {
         "ok": false,
-        "generatedAt": "2026-12-27T18:08:27.144Z",
+        "generatedAt": "2026-12-28T19:11:54.243Z",
         "requiredMubasherFields": {
           "priceOk": true,
           "liquidityOk": false,
@@ -8621,7 +8552,7 @@
       "monitorOnly": true,
       "goalQualityGate": {
         "ok": false,
-        "generatedAt": "2026-12-27T18:08:27.144Z",
+        "generatedAt": "2026-12-28T19:11:54.243Z",
         "requiredMubasherFields": {
           "priceOk": true,
           "liquidityOk": false,
@@ -8691,7 +8622,7 @@
       "monitorOnly": true,
       "goalQualityGate": {
         "ok": false,
-        "generatedAt": "2026-12-27T18:08:27.144Z",
+        "generatedAt": "2026-12-28T19:11:54.243Z",
         "requiredMubasherFields": {
           "priceOk": true,
           "liquidityOk": false,
@@ -8761,7 +8692,7 @@
       "monitorOnly": true,
       "goalQualityGate": {
         "ok": false,
-        "generatedAt": "2026-12-27T18:08:27.144Z",
+        "generatedAt": "2026-12-28T19:11:54.243Z",
         "requiredMubasherFields": {
           "priceOk": true,
           "liquidityOk": false,
@@ -8831,7 +8762,7 @@
       "monitorOnly": true,
       "goalQualityGate": {
         "ok": false,
-        "generatedAt": "2026-12-27T18:08:27.144Z",
+        "generatedAt": "2026-12-28T19:11:54.243Z",
         "requiredMubasherFields": {
           "priceOk": true,
           "liquidityOk": false,
@@ -8901,7 +8832,7 @@
       "monitorOnly": true,
       "goalQualityGate": {
         "ok": false,
-        "generatedAt": "2026-12-27T18:08:27.144Z",
+        "generatedAt": "2026-12-28T19:11:54.243Z",
         "requiredMubasherFields": {
           "priceOk": true,
           "liquidityOk": false,
@@ -8971,7 +8902,7 @@
       "monitorOnly": true,
       "goalQualityGate": {
         "ok": false,
-        "generatedAt": "2026-12-27T18:08:27.144Z",
+        "generatedAt": "2026-12-28T19:11:54.243Z",
         "requiredMubasherFields": {
           "priceOk": true,
           "liquidityOk": false,
@@ -9041,7 +8972,7 @@
       "monitorOnly": true,
       "goalQualityGate": {
         "ok": false,
-        "generatedAt": "2026-12-27T18:08:27.144Z",
+        "generatedAt": "2026-12-28T19:11:54.243Z",
         "requiredMubasherFields": {
           "priceOk": true,
           "liquidityOk": false,
@@ -9111,7 +9042,7 @@
       "monitorOnly": true,
       "goalQualityGate": {
         "ok": false,
-        "generatedAt": "2026-12-27T18:08:27.144Z",
+        "generatedAt": "2026-12-28T19:11:54.243Z",
         "requiredMubasherFields": {
           "priceOk": true,
           "liquidityOk": false,
@@ -9180,7 +9111,7 @@
       "monitorOnly": true,
       "goalQualityGate": {
         "ok": false,
-        "generatedAt": "2026-12-27T18:08:27.144Z",
+        "generatedAt": "2026-12-28T19:11:54.243Z",
         "requiredMubasherFields": {
           "priceOk": true,
           "liquidityOk": false,
@@ -9250,7 +9181,7 @@
       "monitorOnly": true,
       "goalQualityGate": {
         "ok": false,
-        "generatedAt": "2026-12-27T18:08:27.144Z",
+        "generatedAt": "2026-12-28T19:11:54.243Z",
         "requiredMubasherFields": {
           "priceOk": true,
           "liquidityOk": false,
@@ -9320,7 +9251,7 @@
       "monitorOnly": true,
       "goalQualityGate": {
         "ok": false,
-        "generatedAt": "2026-12-27T18:08:27.144Z",
+        "generatedAt": "2026-12-28T19:11:54.243Z",
         "requiredMubasherFields": {
           "priceOk": true,
           "liquidityOk": false,
@@ -9390,7 +9321,7 @@
       "monitorOnly": true,
       "goalQualityGate": {
         "ok": false,
-        "generatedAt": "2026-12-27T18:08:27.144Z",
+        "generatedAt": "2026-12-28T19:11:54.243Z",
         "requiredMubasherFields": {
           "priceOk": true,
           "liquidityOk": false,
@@ -9460,7 +9391,7 @@
       "monitorOnly": true,
       "goalQualityGate": {
         "ok": false,
-        "generatedAt": "2026-12-27T18:08:27.144Z",
+        "generatedAt": "2026-12-28T19:11:54.243Z",
         "requiredMubasherFields": {
           "priceOk": true,
           "liquidityOk": false,
@@ -9530,7 +9461,7 @@
       "monitorOnly": true,
       "goalQualityGate": {
         "ok": false,
-        "generatedAt": "2026-12-27T18:08:27.144Z",
+        "generatedAt": "2026-12-28T19:11:54.243Z",
         "requiredMubasherFields": {
           "priceOk": true,
           "liquidityOk": false,
@@ -9600,7 +9531,7 @@
       "monitorOnly": true,
       "goalQualityGate": {
         "ok": false,
-        "generatedAt": "2026-12-27T18:08:27.144Z",
+        "generatedAt": "2026-12-28T19:11:54.243Z",
         "requiredMubasherFields": {
           "priceOk": true,
           "liquidityOk": false,
@@ -9670,7 +9601,7 @@
       "monitorOnly": true,
       "goalQualityGate": {
         "ok": false,
-        "generatedAt": "2026-12-27T18:08:27.144Z",
+        "generatedAt": "2026-12-28T19:11:54.243Z",
         "requiredMubasherFields": {
           "priceOk": true,
           "liquidityOk": false,
@@ -9740,7 +9671,7 @@
       "monitorOnly": true,
       "goalQualityGate": {
         "ok": false,
-        "generatedAt": "2026-12-27T18:08:27.144Z",
+        "generatedAt": "2026-12-28T19:11:54.243Z",
         "requiredMubasherFields": {
           "priceOk": true,
           "liquidityOk": false,
@@ -9810,7 +9741,7 @@
       "monitorOnly": true,
       "goalQualityGate": {
         "ok": false,
-        "generatedAt": "2026-12-27T18:08:27.144Z",
+        "generatedAt": "2026-12-28T19:11:54.243Z",
         "requiredMubasherFields": {
           "priceOk": true,
           "liquidityOk": false,
@@ -9879,7 +9810,7 @@
       "monitorOnly": true,
       "goalQualityGate": {
         "ok": false,
-        "generatedAt": "2026-12-27T18:08:27.144Z",
+        "generatedAt": "2026-12-28T19:11:54.243Z",
         "requiredMubasherFields": {
           "priceOk": true,
           "liquidityOk": false,
@@ -9949,7 +9880,7 @@
       "monitorOnly": true,
       "goalQualityGate": {
         "ok": false,
-        "generatedAt": "2026-12-27T18:08:27.144Z",
+        "generatedAt": "2026-12-28T19:11:54.243Z",
         "requiredMubasherFields": {
           "priceOk": true,
           "liquidityOk": false,
@@ -10019,7 +9950,7 @@
       "monitorOnly": true,
       "goalQualityGate": {
         "ok": false,
-        "generatedAt": "2026-12-27T18:08:27.144Z",
+        "generatedAt": "2026-12-28T19:11:54.243Z",
         "requiredMubasherFields": {
           "priceOk": true,
           "liquidityOk": false,
@@ -10089,7 +10020,7 @@
       "monitorOnly": true,
       "goalQualityGate": {
         "ok": false,
-        "generatedAt": "2026-12-27T18:08:27.144Z",
+        "generatedAt": "2026-12-28T19:11:54.243Z",
         "requiredMubasherFields": {
           "priceOk": true,
           "liquidityOk": false,
@@ -10159,7 +10090,7 @@
       "monitorOnly": true,
       "goalQualityGate": {
         "ok": false,
-        "generatedAt": "2026-12-27T18:08:27.144Z",
+        "generatedAt": "2026-12-28T19:11:54.243Z",
         "requiredMubasherFields": {
           "priceOk": true,
           "liquidityOk": false,
@@ -10229,7 +10160,7 @@
       "monitorOnly": true,
       "goalQualityGate": {
         "ok": false,
-        "generatedAt": "2026-12-27T18:08:27.144Z",
+        "generatedAt": "2026-12-28T19:11:54.243Z",
         "requiredMubasherFields": {
           "priceOk": true,
           "liquidityOk": false,
@@ -10299,7 +10230,7 @@
       "monitorOnly": true,
       "goalQualityGate": {
         "ok": false,
-        "generatedAt": "2026-12-27T18:08:27.144Z",
+        "generatedAt": "2026-12-28T19:11:54.243Z",
         "requiredMubasherFields": {
           "priceOk": true,
           "liquidityOk": false,
@@ -10369,7 +10300,7 @@
       "monitorOnly": true,
       "goalQualityGate": {
         "ok": false,
-        "generatedAt": "2026-12-27T18:08:27.144Z",
+        "generatedAt": "2026-12-28T19:11:54.243Z",
         "requiredMubasherFields": {
           "priceOk": true,
           "liquidityOk": false,
@@ -10439,7 +10370,7 @@
       "monitorOnly": true,
       "goalQualityGate": {
         "ok": false,
-        "generatedAt": "2026-12-27T18:08:27.144Z",
+        "generatedAt": "2026-12-28T19:11:54.243Z",
         "requiredMubasherFields": {
           "priceOk": true,
           "liquidityOk": false,
@@ -10509,7 +10440,7 @@
       "monitorOnly": true,
       "goalQualityGate": {
         "ok": false,
-        "generatedAt": "2026-12-27T18:08:27.144Z",
+        "generatedAt": "2026-12-28T19:11:54.243Z",
         "requiredMubasherFields": {
           "priceOk": true,
           "liquidityOk": false,
@@ -10579,7 +10510,7 @@
       "monitorOnly": true,
       "goalQualityGate": {
         "ok": false,
-        "generatedAt": "2026-12-27T18:08:27.144Z",
+        "generatedAt": "2026-12-28T19:11:54.243Z",
         "requiredMubasherFields": {
           "priceOk": true,
           "liquidityOk": false,
@@ -10649,7 +10580,7 @@
       "monitorOnly": true,
       "goalQualityGate": {
         "ok": false,
-        "generatedAt": "2026-12-27T18:08:27.144Z",
+        "generatedAt": "2026-12-28T19:11:54.243Z",
         "requiredMubasherFields": {
           "priceOk": true,
           "liquidityOk": false,
@@ -10662,76 +10593,6 @@
           ]
         },
         "historySessions": 7,
-        "priceConflict": true,
-        "pricePrecisionRisk": false,
-        "executionAllowed": false,
-        "monitorOnly": true,
-        "reasons": [
-          "السيولة/قيمة أو حجم التداول غير متاحة من مباشر",
-          "لا يوجد تأكيد مصدر مباشر/كاش مباشر صالح",
-          "تعارض سعر أو حظر سابق في محرك السعر",
-          "تاريخ أقل من 20 جلسة: مراقبة فقط"
-        ]
-      },
-      "recommendation": "مراقبة فقط",
-      "signal": "WATCH_ONLY",
-      "exclusionReason": "السيولة/قيمة أو حجم التداول غير متاحة من مباشر، لا يوجد تأكيد مصدر مباشر/كاش مباشر صالح، تعارض سعر أو حظر سابق في محرك السعر، تاريخ أقل من 20 جلسة: مراقبة فقط"
-    },
-    {
-      "symbol": "ARCC",
-      "name": "العربية للأسمنت",
-      "grade": "Blocked",
-      "finalScore": 25,
-      "targetProbability": 29,
-      "potentialProfitPct": 1.3,
-      "expectedReturnPct": -3.49,
-      "rr": 0.24,
-      "price": 55.44,
-      "priceDisplay": "55.44",
-      "entryFrom": 54.03,
-      "entryTo": 55.6,
-      "target1": 56.16,
-      "target2": 57.23,
-      "stopLoss": 52.42,
-      "support1": 53.76,
-      "resistance1": 56.16,
-      "priceState": "conflict",
-      "precisionRisk": false,
-      "executionAllowed": false,
-      "executionBlockReason": "توجد قيود تمنع التنفيذ",
-      "sourceUsed": "history",
-      "historySessions": 8,
-      "confidence": 40,
-      "blocks": [
-        "تعارض سعر",
-        "سعر قديم",
-        "R/R ضعيف"
-      ],
-      "why": "احتمال الهدف 29% | ربح هدف1 1.3% | عائد متوقع -3.5% | R/R 0.24 | السعر متعارض | تاريخ 8/50 | قيود: تعارض سعر، سعر قديم، R/R ضعيف",
-      "name_ar": "العربية للأسمنت",
-      "name_en": "العربية للأسمنت",
-      "finalConfidence": 40,
-      "coreDataReady": false,
-      "missingCoreFields": [
-        "السيولة/قيمة أو حجم التداول غير متاحة من مباشر",
-        "لا يوجد تأكيد مصدر مباشر/كاش مباشر صالح"
-      ],
-      "monitorOnly": true,
-      "goalQualityGate": {
-        "ok": false,
-        "generatedAt": "2026-12-27T18:08:27.144Z",
-        "requiredMubasherFields": {
-          "priceOk": true,
-          "liquidityOk": false,
-          "srOk": true,
-          "freshOk": false,
-          "ok": false,
-          "missing": [
-            "السيولة/قيمة أو حجم التداول غير متاحة من مباشر",
-            "لا يوجد تأكيد مصدر مباشر/كاش مباشر صالح"
-          ]
-        },
-        "historySessions": 8,
         "priceConflict": true,
         "pricePrecisionRisk": false,
         "executionAllowed": false,
@@ -10789,7 +10650,7 @@
       "monitorOnly": true,
       "goalQualityGate": {
         "ok": false,
-        "generatedAt": "2026-12-27T18:08:27.144Z",
+        "generatedAt": "2026-12-28T19:11:54.243Z",
         "requiredMubasherFields": {
           "priceOk": true,
           "liquidityOk": false,
@@ -10859,7 +10720,7 @@
       "monitorOnly": true,
       "goalQualityGate": {
         "ok": false,
-        "generatedAt": "2026-12-27T18:08:27.144Z",
+        "generatedAt": "2026-12-28T19:11:54.243Z",
         "requiredMubasherFields": {
           "priceOk": true,
           "liquidityOk": false,
@@ -10929,7 +10790,7 @@
       "monitorOnly": true,
       "goalQualityGate": {
         "ok": false,
-        "generatedAt": "2026-12-27T18:08:27.144Z",
+        "generatedAt": "2026-12-28T19:11:54.243Z",
         "requiredMubasherFields": {
           "priceOk": true,
           "liquidityOk": false,
@@ -10999,7 +10860,7 @@
       "monitorOnly": true,
       "goalQualityGate": {
         "ok": false,
-        "generatedAt": "2026-12-27T18:08:27.144Z",
+        "generatedAt": "2026-12-28T19:11:54.243Z",
         "requiredMubasherFields": {
           "priceOk": true,
           "liquidityOk": false,
@@ -11069,7 +10930,7 @@
       "monitorOnly": true,
       "goalQualityGate": {
         "ok": false,
-        "generatedAt": "2026-12-27T18:08:27.144Z",
+        "generatedAt": "2026-12-28T19:11:54.243Z",
         "requiredMubasherFields": {
           "priceOk": true,
           "liquidityOk": false,
@@ -11139,7 +11000,7 @@
       "monitorOnly": true,
       "goalQualityGate": {
         "ok": false,
-        "generatedAt": "2026-12-27T18:08:27.144Z",
+        "generatedAt": "2026-12-28T19:11:54.243Z",
         "requiredMubasherFields": {
           "priceOk": true,
           "liquidityOk": false,
@@ -11208,7 +11069,7 @@
       "monitorOnly": true,
       "goalQualityGate": {
         "ok": false,
-        "generatedAt": "2026-12-27T18:08:27.144Z",
+        "generatedAt": "2026-12-28T19:11:54.243Z",
         "requiredMubasherFields": {
           "priceOk": true,
           "liquidityOk": false,
@@ -11278,7 +11139,7 @@
       "monitorOnly": true,
       "goalQualityGate": {
         "ok": false,
-        "generatedAt": "2026-12-27T18:08:27.144Z",
+        "generatedAt": "2026-12-28T19:11:54.243Z",
         "requiredMubasherFields": {
           "priceOk": true,
           "liquidityOk": false,
@@ -11347,7 +11208,7 @@
       "monitorOnly": true,
       "goalQualityGate": {
         "ok": false,
-        "generatedAt": "2026-12-27T18:08:27.144Z",
+        "generatedAt": "2026-12-28T19:11:54.243Z",
         "requiredMubasherFields": {
           "priceOk": true,
           "liquidityOk": false,
@@ -11417,7 +11278,7 @@
       "monitorOnly": true,
       "goalQualityGate": {
         "ok": false,
-        "generatedAt": "2026-12-27T18:08:27.144Z",
+        "generatedAt": "2026-12-28T19:11:54.243Z",
         "requiredMubasherFields": {
           "priceOk": true,
           "liquidityOk": false,
@@ -11486,7 +11347,7 @@
       "monitorOnly": true,
       "goalQualityGate": {
         "ok": false,
-        "generatedAt": "2026-12-27T18:08:27.144Z",
+        "generatedAt": "2026-12-28T19:11:54.243Z",
         "requiredMubasherFields": {
           "priceOk": true,
           "liquidityOk": false,
@@ -11556,7 +11417,7 @@
       "monitorOnly": true,
       "goalQualityGate": {
         "ok": false,
-        "generatedAt": "2026-12-27T18:08:27.144Z",
+        "generatedAt": "2026-12-28T19:11:54.243Z",
         "requiredMubasherFields": {
           "priceOk": true,
           "liquidityOk": false,
@@ -11569,6 +11430,75 @@
           ]
         },
         "historySessions": 8,
+        "priceConflict": true,
+        "pricePrecisionRisk": false,
+        "executionAllowed": false,
+        "monitorOnly": true,
+        "reasons": [
+          "السيولة/قيمة أو حجم التداول غير متاحة من مباشر",
+          "لا يوجد تأكيد مصدر مباشر/كاش مباشر صالح",
+          "تعارض سعر أو حظر سابق في محرك السعر",
+          "تاريخ أقل من 20 جلسة: مراقبة فقط"
+        ]
+      },
+      "recommendation": "مراقبة فقط",
+      "signal": "WATCH_ONLY",
+      "exclusionReason": "السيولة/قيمة أو حجم التداول غير متاحة من مباشر، لا يوجد تأكيد مصدر مباشر/كاش مباشر صالح، تعارض سعر أو حظر سابق في محرك السعر، تاريخ أقل من 20 جلسة: مراقبة فقط"
+    },
+    {
+      "symbol": "AALR",
+      "name": "العامة لاستصلاح الأراضي والتنمية والتعمير",
+      "grade": "Blocked",
+      "finalScore": 26,
+      "targetProbability": 28,
+      "potentialProfitPct": 4.5,
+      "expectedReturnPct": -2.58,
+      "rr": 0.84,
+      "price": 206.24,
+      "priceDisplay": "206.24",
+      "entryFrom": 201.26,
+      "entryTo": 202.71,
+      "target1": 215.52,
+      "target2": 227.37,
+      "stopLoss": 195.25,
+      "support1": 200.26,
+      "resistance1": 215.52,
+      "priceState": "conflict",
+      "precisionRisk": false,
+      "executionAllowed": false,
+      "executionBlockReason": "توجد قيود تمنع التنفيذ",
+      "sourceUsed": "history",
+      "historySessions": 7,
+      "confidence": 40,
+      "blocks": [
+        "تعارض سعر",
+        "سعر قديم"
+      ],
+      "why": "احتمال الهدف 28% | ربح هدف1 4.5% | عائد متوقع -2.6% | R/R 0.84 | السعر متعارض | تاريخ 7/50 | قيود: تعارض سعر، سعر قديم",
+      "name_ar": "العامة لاستصلاح الأراضي والتنمية والتعمير",
+      "name_en": "العامة لاستصلاح الأراضي والتنمية والتعمير",
+      "finalConfidence": 40,
+      "coreDataReady": false,
+      "missingCoreFields": [
+        "السيولة/قيمة أو حجم التداول غير متاحة من مباشر",
+        "لا يوجد تأكيد مصدر مباشر/كاش مباشر صالح"
+      ],
+      "monitorOnly": true,
+      "goalQualityGate": {
+        "ok": false,
+        "generatedAt": "2026-12-28T19:11:54.243Z",
+        "requiredMubasherFields": {
+          "priceOk": true,
+          "liquidityOk": false,
+          "srOk": true,
+          "freshOk": false,
+          "ok": false,
+          "missing": [
+            "السيولة/قيمة أو حجم التداول غير متاحة من مباشر",
+            "لا يوجد تأكيد مصدر مباشر/كاش مباشر صالح"
+          ]
+        },
+        "historySessions": 7,
         "priceConflict": true,
         "pricePrecisionRisk": false,
         "executionAllowed": false,
@@ -11626,7 +11556,7 @@
       "monitorOnly": true,
       "goalQualityGate": {
         "ok": false,
-        "generatedAt": "2026-12-27T18:08:27.144Z",
+        "generatedAt": "2026-12-28T19:11:54.243Z",
         "requiredMubasherFields": {
           "priceOk": true,
           "liquidityOk": false,
@@ -11696,7 +11626,7 @@
       "monitorOnly": true,
       "goalQualityGate": {
         "ok": false,
-        "generatedAt": "2026-12-27T18:08:27.144Z",
+        "generatedAt": "2026-12-28T19:11:54.243Z",
         "requiredMubasherFields": {
           "priceOk": true,
           "liquidityOk": false,
@@ -11766,7 +11696,7 @@
       "monitorOnly": true,
       "goalQualityGate": {
         "ok": false,
-        "generatedAt": "2026-12-27T18:08:27.144Z",
+        "generatedAt": "2026-12-28T19:11:54.243Z",
         "requiredMubasherFields": {
           "priceOk": true,
           "liquidityOk": false,
@@ -11835,7 +11765,7 @@
       "monitorOnly": true,
       "goalQualityGate": {
         "ok": false,
-        "generatedAt": "2026-12-27T18:08:27.144Z",
+        "generatedAt": "2026-12-28T19:11:54.243Z",
         "requiredMubasherFields": {
           "priceOk": true,
           "liquidityOk": false,
@@ -11905,7 +11835,7 @@
       "monitorOnly": true,
       "goalQualityGate": {
         "ok": false,
-        "generatedAt": "2026-12-27T18:08:27.144Z",
+        "generatedAt": "2026-12-28T19:11:54.243Z",
         "requiredMubasherFields": {
           "priceOk": true,
           "liquidityOk": false,
@@ -11975,7 +11905,7 @@
       "monitorOnly": true,
       "goalQualityGate": {
         "ok": false,
-        "generatedAt": "2026-12-27T18:08:27.144Z",
+        "generatedAt": "2026-12-28T19:11:54.243Z",
         "requiredMubasherFields": {
           "priceOk": true,
           "liquidityOk": false,
@@ -12044,7 +11974,7 @@
       "monitorOnly": true,
       "goalQualityGate": {
         "ok": false,
-        "generatedAt": "2026-12-27T18:08:27.144Z",
+        "generatedAt": "2026-12-28T19:11:54.243Z",
         "requiredMubasherFields": {
           "priceOk": true,
           "liquidityOk": false,
@@ -12114,7 +12044,7 @@
       "monitorOnly": true,
       "goalQualityGate": {
         "ok": false,
-        "generatedAt": "2026-12-27T18:08:27.144Z",
+        "generatedAt": "2026-12-28T19:11:54.243Z",
         "requiredMubasherFields": {
           "priceOk": true,
           "liquidityOk": false,
@@ -12184,7 +12114,7 @@
       "monitorOnly": true,
       "goalQualityGate": {
         "ok": false,
-        "generatedAt": "2026-12-27T18:08:27.144Z",
+        "generatedAt": "2026-12-28T19:11:54.243Z",
         "requiredMubasherFields": {
           "priceOk": true,
           "liquidityOk": false,
@@ -12254,7 +12184,7 @@
       "monitorOnly": true,
       "goalQualityGate": {
         "ok": false,
-        "generatedAt": "2026-12-27T18:08:27.144Z",
+        "generatedAt": "2026-12-28T19:11:54.243Z",
         "requiredMubasherFields": {
           "priceOk": true,
           "liquidityOk": false,
@@ -12324,7 +12254,7 @@
       "monitorOnly": true,
       "goalQualityGate": {
         "ok": false,
-        "generatedAt": "2026-12-27T18:08:27.144Z",
+        "generatedAt": "2026-12-28T19:11:54.243Z",
         "requiredMubasherFields": {
           "priceOk": true,
           "liquidityOk": false,
@@ -12394,7 +12324,7 @@
       "monitorOnly": true,
       "goalQualityGate": {
         "ok": false,
-        "generatedAt": "2026-12-27T18:08:27.144Z",
+        "generatedAt": "2026-12-28T19:11:54.243Z",
         "requiredMubasherFields": {
           "priceOk": true,
           "liquidityOk": false,
@@ -12464,7 +12394,7 @@
       "monitorOnly": true,
       "goalQualityGate": {
         "ok": false,
-        "generatedAt": "2026-12-27T18:08:27.144Z",
+        "generatedAt": "2026-12-28T19:11:54.243Z",
         "requiredMubasherFields": {
           "priceOk": true,
           "liquidityOk": false,
@@ -12534,7 +12464,7 @@
       "monitorOnly": true,
       "goalQualityGate": {
         "ok": false,
-        "generatedAt": "2026-12-27T18:08:27.144Z",
+        "generatedAt": "2026-12-28T19:11:54.243Z",
         "requiredMubasherFields": {
           "priceOk": true,
           "liquidityOk": false,
@@ -12604,7 +12534,7 @@
       "monitorOnly": true,
       "goalQualityGate": {
         "ok": false,
-        "generatedAt": "2026-12-27T18:08:27.144Z",
+        "generatedAt": "2026-12-28T19:11:54.243Z",
         "requiredMubasherFields": {
           "priceOk": true,
           "liquidityOk": false,
@@ -12674,7 +12604,7 @@
       "monitorOnly": true,
       "goalQualityGate": {
         "ok": false,
-        "generatedAt": "2026-12-27T18:08:27.144Z",
+        "generatedAt": "2026-12-28T19:11:54.243Z",
         "requiredMubasherFields": {
           "priceOk": true,
           "liquidityOk": false,
@@ -12743,7 +12673,7 @@
       "monitorOnly": true,
       "goalQualityGate": {
         "ok": false,
-        "generatedAt": "2026-12-27T18:08:27.144Z",
+        "generatedAt": "2026-12-28T19:11:54.243Z",
         "requiredMubasherFields": {
           "priceOk": true,
           "liquidityOk": false,
@@ -12813,7 +12743,7 @@
       "monitorOnly": true,
       "goalQualityGate": {
         "ok": false,
-        "generatedAt": "2026-12-27T18:08:27.144Z",
+        "generatedAt": "2026-12-28T19:11:54.243Z",
         "requiredMubasherFields": {
           "priceOk": true,
           "liquidityOk": false,
@@ -12883,7 +12813,7 @@
       "monitorOnly": true,
       "goalQualityGate": {
         "ok": false,
-        "generatedAt": "2026-12-27T18:08:27.144Z",
+        "generatedAt": "2026-12-28T19:11:54.243Z",
         "requiredMubasherFields": {
           "priceOk": true,
           "liquidityOk": false,
@@ -12953,7 +12883,7 @@
       "monitorOnly": true,
       "goalQualityGate": {
         "ok": false,
-        "generatedAt": "2026-12-27T18:08:27.144Z",
+        "generatedAt": "2026-12-28T19:11:54.243Z",
         "requiredMubasherFields": {
           "priceOk": true,
           "liquidityOk": false,
@@ -13023,7 +12953,7 @@
       "monitorOnly": true,
       "goalQualityGate": {
         "ok": false,
-        "generatedAt": "2026-12-27T18:08:27.144Z",
+        "generatedAt": "2026-12-28T19:11:54.243Z",
         "requiredMubasherFields": {
           "priceOk": true,
           "liquidityOk": false,
@@ -13092,7 +13022,7 @@
       "monitorOnly": true,
       "goalQualityGate": {
         "ok": false,
-        "generatedAt": "2026-12-27T18:08:27.144Z",
+        "generatedAt": "2026-12-28T19:11:54.243Z",
         "requiredMubasherFields": {
           "priceOk": true,
           "liquidityOk": false,
@@ -13162,7 +13092,77 @@
       "monitorOnly": true,
       "goalQualityGate": {
         "ok": false,
-        "generatedAt": "2026-12-27T18:08:27.144Z",
+        "generatedAt": "2026-12-28T19:11:54.243Z",
+        "requiredMubasherFields": {
+          "priceOk": true,
+          "liquidityOk": false,
+          "srOk": true,
+          "freshOk": false,
+          "ok": false,
+          "missing": [
+            "السيولة/قيمة أو حجم التداول غير متاحة من مباشر",
+            "لا يوجد تأكيد مصدر مباشر/كاش مباشر صالح"
+          ]
+        },
+        "historySessions": 7,
+        "priceConflict": true,
+        "pricePrecisionRisk": false,
+        "executionAllowed": false,
+        "monitorOnly": true,
+        "reasons": [
+          "السيولة/قيمة أو حجم التداول غير متاحة من مباشر",
+          "لا يوجد تأكيد مصدر مباشر/كاش مباشر صالح",
+          "تعارض سعر أو حظر سابق في محرك السعر",
+          "تاريخ أقل من 20 جلسة: مراقبة فقط"
+        ]
+      },
+      "recommendation": "مراقبة فقط",
+      "signal": "WATCH_ONLY",
+      "exclusionReason": "السيولة/قيمة أو حجم التداول غير متاحة من مباشر، لا يوجد تأكيد مصدر مباشر/كاش مباشر صالح، تعارض سعر أو حظر سابق في محرك السعر، تاريخ أقل من 20 جلسة: مراقبة فقط"
+    },
+    {
+      "symbol": "MOSC",
+      "name": "مصر للزيوت والصابون",
+      "grade": "Blocked",
+      "finalScore": 18,
+      "targetProbability": 18,
+      "potentialProfitPct": 5.65,
+      "expectedReturnPct": -1.58,
+      "rr": 1.79,
+      "price": 267.72,
+      "priceDisplay": "267.72",
+      "entryFrom": 265.9,
+      "entryTo": 270.4,
+      "target1": 282.85,
+      "target2": 293.88,
+      "stopLoss": 259.25,
+      "support1": 265.9,
+      "resistance1": 282.85,
+      "priceState": "conflict",
+      "precisionRisk": false,
+      "executionAllowed": false,
+      "executionBlockReason": "توجد قيود تمنع التنفيذ",
+      "sourceUsed": "history",
+      "historySessions": 7,
+      "confidence": 45,
+      "blocks": [
+        "تعارض سعر",
+        "سعر قديم",
+        "إشارة مخاطر"
+      ],
+      "why": "احتمال الهدف 18% | ربح هدف1 5.7% | عائد متوقع -1.6% | R/R 1.79 | السعر متعارض | تاريخ 7/50 | قيود: تعارض سعر، سعر قديم، إشارة مخاطر",
+      "name_ar": "مصر للزيوت والصابون",
+      "name_en": "مصر للزيوت والصابون",
+      "finalConfidence": 45,
+      "coreDataReady": false,
+      "missingCoreFields": [
+        "السيولة/قيمة أو حجم التداول غير متاحة من مباشر",
+        "لا يوجد تأكيد مصدر مباشر/كاش مباشر صالح"
+      ],
+      "monitorOnly": true,
+      "goalQualityGate": {
+        "ok": false,
+        "generatedAt": "2026-12-28T19:11:54.243Z",
         "requiredMubasherFields": {
           "priceOk": true,
           "liquidityOk": false,
@@ -13232,7 +13232,7 @@
       "monitorOnly": true,
       "goalQualityGate": {
         "ok": false,
-        "generatedAt": "2026-12-27T18:08:27.144Z",
+        "generatedAt": "2026-12-28T19:11:54.243Z",
         "requiredMubasherFields": {
           "priceOk": true,
           "liquidityOk": false,
@@ -13301,7 +13301,7 @@
       "monitorOnly": true,
       "goalQualityGate": {
         "ok": false,
-        "generatedAt": "2026-12-27T18:08:27.144Z",
+        "generatedAt": "2026-12-28T19:11:54.243Z",
         "requiredMubasherFields": {
           "priceOk": true,
           "liquidityOk": false,
@@ -13371,7 +13371,7 @@
       "monitorOnly": true,
       "goalQualityGate": {
         "ok": false,
-        "generatedAt": "2026-12-27T18:08:27.144Z",
+        "generatedAt": "2026-12-28T19:11:54.243Z",
         "requiredMubasherFields": {
           "priceOk": true,
           "liquidityOk": false,
@@ -13441,7 +13441,7 @@
       "monitorOnly": true,
       "goalQualityGate": {
         "ok": false,
-        "generatedAt": "2026-12-27T18:08:27.144Z",
+        "generatedAt": "2026-12-28T19:11:54.243Z",
         "requiredMubasherFields": {
           "priceOk": true,
           "liquidityOk": false,
@@ -13512,7 +13512,7 @@
       "monitorOnly": true,
       "goalQualityGate": {
         "ok": false,
-        "generatedAt": "2026-12-27T18:08:27.144Z",
+        "generatedAt": "2026-12-28T19:11:54.243Z",
         "requiredMubasherFields": {
           "priceOk": true,
           "liquidityOk": false,
@@ -13583,7 +13583,7 @@
       "monitorOnly": true,
       "goalQualityGate": {
         "ok": false,
-        "generatedAt": "2026-12-27T18:08:27.144Z",
+        "generatedAt": "2026-12-28T19:11:54.243Z",
         "requiredMubasherFields": {
           "priceOk": true,
           "liquidityOk": false,
@@ -13654,7 +13654,7 @@
       "monitorOnly": true,
       "goalQualityGate": {
         "ok": false,
-        "generatedAt": "2026-12-27T18:08:27.144Z",
+        "generatedAt": "2026-12-28T19:11:54.243Z",
         "requiredMubasherFields": {
           "priceOk": true,
           "liquidityOk": false,
@@ -13724,7 +13724,7 @@
       "monitorOnly": true,
       "goalQualityGate": {
         "ok": false,
-        "generatedAt": "2026-12-27T18:08:27.144Z",
+        "generatedAt": "2026-12-28T19:11:54.243Z",
         "requiredMubasherFields": {
           "priceOk": true,
           "liquidityOk": false,
@@ -13795,7 +13795,7 @@
       "monitorOnly": true,
       "goalQualityGate": {
         "ok": false,
-        "generatedAt": "2026-12-27T18:08:27.144Z",
+        "generatedAt": "2026-12-28T19:11:54.243Z",
         "requiredMubasherFields": {
           "priceOk": true,
           "liquidityOk": false,
@@ -13867,7 +13867,7 @@
       "monitorOnly": true,
       "goalQualityGate": {
         "ok": false,
-        "generatedAt": "2026-12-27T18:08:27.144Z",
+        "generatedAt": "2026-12-28T19:11:54.243Z",
         "requiredMubasherFields": {
           "priceOk": true,
           "liquidityOk": false,
@@ -13938,7 +13938,7 @@
       "monitorOnly": true,
       "goalQualityGate": {
         "ok": false,
-        "generatedAt": "2026-12-27T18:08:27.144Z",
+        "generatedAt": "2026-12-28T19:11:54.243Z",
         "requiredMubasherFields": {
           "priceOk": true,
           "liquidityOk": false,
@@ -14008,7 +14008,7 @@
       "monitorOnly": true,
       "goalQualityGate": {
         "ok": false,
-        "generatedAt": "2026-12-27T18:08:27.144Z",
+        "generatedAt": "2026-12-28T19:11:54.243Z",
         "requiredMubasherFields": {
           "priceOk": true,
           "liquidityOk": false,
@@ -14081,7 +14081,7 @@
       "monitorOnly": true,
       "goalQualityGate": {
         "ok": false,
-        "generatedAt": "2026-12-27T18:08:27.144Z",
+        "generatedAt": "2026-12-28T19:11:54.243Z",
         "requiredMubasherFields": {
           "priceOk": true,
           "liquidityOk": false,
@@ -14152,7 +14152,7 @@
       "monitorOnly": true,
       "goalQualityGate": {
         "ok": false,
-        "generatedAt": "2026-12-27T18:08:27.144Z",
+        "generatedAt": "2026-12-28T19:11:54.243Z",
         "requiredMubasherFields": {
           "priceOk": true,
           "liquidityOk": false,
@@ -14223,7 +14223,7 @@
       "monitorOnly": true,
       "goalQualityGate": {
         "ok": false,
-        "generatedAt": "2026-12-27T18:08:27.144Z",
+        "generatedAt": "2026-12-28T19:11:54.243Z",
         "requiredMubasherFields": {
           "priceOk": true,
           "liquidityOk": false,
@@ -14293,7 +14293,7 @@
       "monitorOnly": true,
       "goalQualityGate": {
         "ok": false,
-        "generatedAt": "2026-12-27T18:08:27.144Z",
+        "generatedAt": "2026-12-28T19:11:54.243Z",
         "requiredMubasherFields": {
           "priceOk": true,
           "liquidityOk": false,
@@ -14365,7 +14365,7 @@
       "monitorOnly": true,
       "goalQualityGate": {
         "ok": false,
-        "generatedAt": "2026-12-27T18:08:27.144Z",
+        "generatedAt": "2026-12-28T19:11:54.243Z",
         "requiredMubasherFields": {
           "priceOk": true,
           "liquidityOk": false,
@@ -14435,7 +14435,7 @@
       "monitorOnly": true,
       "goalQualityGate": {
         "ok": false,
-        "generatedAt": "2026-12-27T18:08:27.144Z",
+        "generatedAt": "2026-12-28T19:11:54.243Z",
         "requiredMubasherFields": {
           "priceOk": true,
           "liquidityOk": false,
@@ -14506,7 +14506,7 @@
       "monitorOnly": true,
       "goalQualityGate": {
         "ok": false,
-        "generatedAt": "2026-12-27T18:08:27.144Z",
+        "generatedAt": "2026-12-28T19:11:54.243Z",
         "requiredMubasherFields": {
           "priceOk": true,
           "liquidityOk": false,
@@ -14578,7 +14578,7 @@
       "monitorOnly": true,
       "goalQualityGate": {
         "ok": false,
-        "generatedAt": "2026-12-27T18:08:27.144Z",
+        "generatedAt": "2026-12-28T19:11:54.243Z",
         "requiredMubasherFields": {
           "priceOk": true,
           "liquidityOk": false,
@@ -14649,7 +14649,7 @@
       "monitorOnly": true,
       "goalQualityGate": {
         "ok": false,
-        "generatedAt": "2026-12-27T18:08:27.144Z",
+        "generatedAt": "2026-12-28T19:11:54.243Z",
         "requiredMubasherFields": {
           "priceOk": true,
           "liquidityOk": false,
@@ -14721,7 +14721,7 @@
       "monitorOnly": true,
       "goalQualityGate": {
         "ok": false,
-        "generatedAt": "2026-12-27T18:08:27.144Z",
+        "generatedAt": "2026-12-28T19:11:54.243Z",
         "requiredMubasherFields": {
           "priceOk": true,
           "liquidityOk": false,
@@ -14793,7 +14793,7 @@
       "monitorOnly": true,
       "goalQualityGate": {
         "ok": false,
-        "generatedAt": "2026-12-27T18:08:27.144Z",
+        "generatedAt": "2026-12-28T19:11:54.243Z",
         "requiredMubasherFields": {
           "priceOk": true,
           "liquidityOk": false,
@@ -14847,11 +14847,12 @@
       "historySessions": 7,
       "confidence": 45,
       "blocks": [
+        "تعارض سعر",
         "سعر قديم",
         "دقة سعر غير كافية",
         "R/R ضعيف"
       ],
-      "why": "احتمال الهدف 5% | ربح هدف1 4.1% | عائد متوقع -5.6% | R/R 0.67 | السعر دقة غير كافية | تاريخ 7/50 | قيود: سعر قديم، دقة سعر غير كافية، R/R ضعيف",
+      "why": "احتمال الهدف 5% | ربح هدف1 4.1% | عائد متوقع -5.6% | R/R 0.67 | السعر دقة غير كافية | تاريخ 7/50 | قيود: تعارض سعر، سعر قديم، دقة سعر غير كافية، R/R ضعيف",
       "name_ar": "الجيزة العامة للمقاولات",
       "name_en": "الجيزة العامة للمقاولات",
       "finalConfidence": 45,
@@ -14863,7 +14864,7 @@
       "monitorOnly": true,
       "goalQualityGate": {
         "ok": false,
-        "generatedAt": "2026-12-27T18:08:27.144Z",
+        "generatedAt": "2026-12-28T19:11:54.243Z",
         "requiredMubasherFields": {
           "priceOk": true,
           "liquidityOk": false,
@@ -14936,7 +14937,7 @@
       "monitorOnly": true,
       "goalQualityGate": {
         "ok": false,
-        "generatedAt": "2026-12-27T18:08:27.144Z",
+        "generatedAt": "2026-12-28T19:11:54.243Z",
         "requiredMubasherFields": {
           "priceOk": true,
           "liquidityOk": false,
@@ -15009,7 +15010,7 @@
       "monitorOnly": true,
       "goalQualityGate": {
         "ok": false,
-        "generatedAt": "2026-12-27T18:08:27.144Z",
+        "generatedAt": "2026-12-28T19:11:54.243Z",
         "requiredMubasherFields": {
           "priceOk": true,
           "liquidityOk": false,
@@ -15081,7 +15082,7 @@
       "monitorOnly": true,
       "goalQualityGate": {
         "ok": false,
-        "generatedAt": "2026-12-27T18:08:27.144Z",
+        "generatedAt": "2026-12-28T19:11:54.243Z",
         "requiredMubasherFields": {
           "priceOk": true,
           "liquidityOk": false,
@@ -15153,7 +15154,7 @@
       "monitorOnly": true,
       "goalQualityGate": {
         "ok": false,
-        "generatedAt": "2026-12-27T18:08:27.144Z",
+        "generatedAt": "2026-12-28T19:11:54.243Z",
         "requiredMubasherFields": {
           "priceOk": true,
           "liquidityOk": false,
@@ -15226,7 +15227,7 @@
       "monitorOnly": true,
       "goalQualityGate": {
         "ok": false,
-        "generatedAt": "2026-12-27T18:08:27.144Z",
+        "generatedAt": "2026-12-28T19:11:54.243Z",
         "requiredMubasherFields": {
           "priceOk": true,
           "liquidityOk": false,
@@ -15298,7 +15299,7 @@
       "monitorOnly": true,
       "goalQualityGate": {
         "ok": false,
-        "generatedAt": "2026-12-27T18:08:27.144Z",
+        "generatedAt": "2026-12-28T19:11:54.243Z",
         "requiredMubasherFields": {
           "priceOk": true,
           "liquidityOk": false,
@@ -15370,7 +15371,7 @@
       "monitorOnly": true,
       "goalQualityGate": {
         "ok": false,
-        "generatedAt": "2026-12-27T18:08:27.144Z",
+        "generatedAt": "2026-12-28T19:11:54.243Z",
         "requiredMubasherFields": {
           "priceOk": true,
           "liquidityOk": false,
@@ -15441,7 +15442,7 @@
       "monitorOnly": true,
       "goalQualityGate": {
         "ok": false,
-        "generatedAt": "2026-12-27T18:08:27.144Z",
+        "generatedAt": "2026-12-28T19:11:54.243Z",
         "requiredMubasherFields": {
           "priceOk": true,
           "liquidityOk": false,
@@ -15472,5 +15473,5 @@
     }
   ],
   "note": "V9.0 Stable Core: final ranking preserves safe entry/target/stop plans and blocks unsafe sub-1 EGP rounded prices.",
-  "qualityHardenedAt": "2026-12-27T18:08:27.144Z"
+  "qualityHardenedAt": "2026-12-28T19:11:54.243Z"
 }

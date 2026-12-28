@@ -1,13 +1,13 @@
 {
   "ok": true,
   "engine": "v10_0_mubasher_alternative_sources_loop",
-  "generatedAt": "2026-12-27T18:08:10.599Z",
+  "generatedAt": "2026-12-28T19:11:38.035Z",
   "summary": {
     "sources": 6,
     "sourcesOk": 5,
     "currentSourcesOk": 1,
     "staleFallbackSources": 4,
-    "totalRows": 945,
+    "totalRows": 937,
     "uniqueSymbols": 222
   },
   "sources": [
@@ -85,7 +85,7 @@
       "currentRunOk": true,
       "staleFallback": false,
       "httpStatus": 200,
-      "count": 25,
+      "count": 17,
       "error": "",
       "attempt": 1
     }
@@ -240,7 +240,7 @@
             "symbol": "ABUK",
             "sourceId": "mubasherPrices",
             "group": "priceBoard",
-            "rowIndex": 12,
+            "rowIndex": 15,
             "name": "ABUK",
             "cells": [
               "ABUK\"],\"source\":\"مباشر\",\"created"
@@ -255,8 +255,8 @@
     {
       "symbol": "ACAMD",
       "name": "العربية لإدارة وتطوير الأصول",
-      "sourceCount": 3,
-      "currentExternalSourceCount": 0,
+      "sourceCount": 4,
+      "currentExternalSourceCount": 1,
       "sources": {
         "volume": {
           "sourceId": "mubasherVolume",
@@ -318,6 +318,25 @@
             ],
             "numeric": [],
             "rowText": "ACAMD/support-resistance','within",
+            "fallback": true
+          }
+        },
+        "priceBoard": {
+          "sourceId": "mubasherPrices",
+          "title": "Mubasher EGX Price Board",
+          "currentRunOk": true,
+          "staleFallback": false,
+          "row": {
+            "symbol": "ACAMD",
+            "sourceId": "mubasherPrices",
+            "group": "priceBoard",
+            "rowIndex": 11,
+            "name": "ACAMD",
+            "cells": [
+              "ACAMD\",\"sector"
+            ],
+            "numeric": [],
+            "rowText": "ACAMD\",\"sector",
             "fallback": true
           }
         }
@@ -3051,8 +3070,8 @@
     {
       "symbol": "CIRA",
       "name": "القاهرة للاستثمار والتنمية العقارية",
-      "sourceCount": 4,
-      "currentExternalSourceCount": 1,
+      "sourceCount": 3,
+      "currentExternalSourceCount": 0,
       "sources": {
         "volume": {
           "sourceId": "mubasherVolume",
@@ -3114,25 +3133,6 @@
             ],
             "numeric": [],
             "rowText": "CIRA/support-resistance','within",
-            "fallback": true
-          }
-        },
-        "priceBoard": {
-          "sourceId": "mubasherPrices",
-          "title": "Mubasher EGX Price Board",
-          "currentRunOk": true,
-          "staleFallback": false,
-          "row": {
-            "symbol": "CIRA",
-            "sourceId": "mubasherPrices",
-            "group": "priceBoard",
-            "rowIndex": 15,
-            "name": "CIRA",
-            "cells": [
-              "CIRA "
-            ],
-            "numeric": [],
-            "rowText": "CIRA ",
             "fallback": true
           }
         }
@@ -5400,7 +5400,7 @@
             "symbol": "ELEC",
             "sourceId": "mubasherPrices",
             "group": "priceBoard",
-            "rowIndex": 11,
+            "rowIndex": 17,
             "name": "ELEC",
             "cells": [
               "ELEC\"],\"source\":\"مباشر\",\"created"
@@ -5983,8 +5983,8 @@
     {
       "symbol": "EPPK",
       "name": "الأهرام للطباعة والتغليف",
-      "sourceCount": 2,
-      "currentExternalSourceCount": 1,
+      "sourceCount": 1,
+      "currentExternalSourceCount": 0,
       "sources": {
         "supportResistance": {
           "sourceId": "mubasherSupportResistance",
@@ -6002,25 +6002,6 @@
             ],
             "numeric": [],
             "rowText": "EPPK/support-resistance','within",
-            "fallback": true
-          }
-        },
-        "priceBoard": {
-          "sourceId": "mubasherPrices",
-          "title": "Mubasher EGX Price Board",
-          "currentRunOk": true,
-          "staleFallback": false,
-          "row": {
-            "symbol": "EPPK",
-            "sourceId": "mubasherPrices",
-            "group": "priceBoard",
-            "rowIndex": 25,
-            "name": "EPPK",
-            "cells": [
-              "EPPK\",\"sector"
-            ],
-            "numeric": [],
-            "rowText": "EPPK\",\"sector",
             "fallback": true
           }
         }
@@ -6100,8 +6081,8 @@
     {
       "symbol": "ETRS",
       "name": "إيجيترانس",
-      "sourceCount": 4,
-      "currentExternalSourceCount": 1,
+      "sourceCount": 3,
+      "currentExternalSourceCount": 0,
       "sources": {
         "volume": {
           "sourceId": "mubasherVolume",
@@ -6163,25 +6144,6 @@
             ],
             "numeric": [],
             "rowText": "ETRS/support-resistance','within",
-            "fallback": true
-          }
-        },
-        "priceBoard": {
-          "sourceId": "mubasherPrices",
-          "title": "Mubasher EGX Price Board",
-          "currentRunOk": true,
-          "staleFallback": false,
-          "row": {
-            "symbol": "ETRS",
-            "sourceId": "mubasherPrices",
-            "group": "priceBoard",
-            "rowIndex": 10,
-            "name": "ETRS",
-            "cells": [
-              "ETRS\"],\"source\":\"مباشر\",\"created"
-            ],
-            "numeric": [],
-            "rowText": "ETRS\"],\"source\":\"مباشر\",\"created",
             "fallback": true
           }
         }
@@ -8821,7 +8783,7 @@
             "symbol": "MASR",
             "sourceId": "mubasherPrices",
             "group": "priceBoard",
-            "rowIndex": 21,
+            "rowIndex": 9,
             "name": "MASR",
             "cells": [
               "MASR\",\"sector"
@@ -10074,7 +10036,7 @@
             "symbol": "MPCI",
             "sourceId": "mubasherPrices",
             "group": "priceBoard",
-            "rowIndex": 13,
+            "rowIndex": 16,
             "name": "MPCI",
             "cells": [
               "MPCI\"],\"source\":\"مباشر\",\"created"
@@ -12361,8 +12323,8 @@
     {
       "symbol": "RAYA",
       "name": "راية القابضة",
-      "sourceCount": 4,
-      "currentExternalSourceCount": 1,
+      "sourceCount": 3,
+      "currentExternalSourceCount": 0,
       "sources": {
         "volume": {
           "sourceId": "mubasherVolume",
@@ -12424,25 +12386,6 @@
             ],
             "numeric": [],
             "rowText": "RAYA/support-resistance','within",
-            "fallback": true
-          }
-        },
-        "priceBoard": {
-          "sourceId": "mubasherPrices",
-          "title": "Mubasher EGX Price Board",
-          "currentRunOk": true,
-          "staleFallback": false,
-          "row": {
-            "symbol": "RAYA",
-            "sourceId": "mubasherPrices",
-            "group": "priceBoard",
-            "rowIndex": 23,
-            "name": "RAYA",
-            "cells": [
-              "RAYA\",\"sector"
-            ],
-            "numeric": [],
-            "rowText": "RAYA\",\"sector",
             "fallback": true
           }
         }
@@ -12593,8 +12536,8 @@
     {
       "symbol": "RREI",
       "name": "العربية للاستثمارات العقارية",
-      "sourceCount": 4,
-      "currentExternalSourceCount": 1,
+      "sourceCount": 3,
+      "currentExternalSourceCount": 0,
       "sources": {
         "volume": {
           "sourceId": "mubasherVolume",
@@ -12658,33 +12601,14 @@
             "rowText": "RREI/support-resistance','within",
             "fallback": true
           }
-        },
-        "priceBoard": {
-          "sourceId": "mubasherPrices",
-          "title": "Mubasher EGX Price Board",
-          "currentRunOk": true,
-          "staleFallback": false,
-          "row": {
-            "symbol": "RREI",
-            "sourceId": "mubasherPrices",
-            "group": "priceBoard",
-            "rowIndex": 17,
-            "name": "RREI",
-            "cells": [
-              "RREI\",\"sector"
-            ],
-            "numeric": [],
-            "rowText": "RREI\",\"sector",
-            "fallback": true
-          }
         }
       }
     },
     {
       "symbol": "RTVC",
       "name": "رمكو لإنشاء القرى السياحية",
-      "sourceCount": 2,
-      "currentExternalSourceCount": 1,
+      "sourceCount": 1,
+      "currentExternalSourceCount": 0,
       "sources": {
         "supportResistance": {
           "sourceId": "mubasherSupportResistance",
@@ -12702,25 +12626,6 @@
             ],
             "numeric": [],
             "rowText": "RTVC/support-resistance','within",
-            "fallback": true
-          }
-        },
-        "priceBoard": {
-          "sourceId": "mubasherPrices",
-          "title": "Mubasher EGX Price Board",
-          "currentRunOk": true,
-          "staleFallback": false,
-          "row": {
-            "symbol": "RTVC",
-            "sourceId": "mubasherPrices",
-            "group": "priceBoard",
-            "rowIndex": 19,
-            "name": "RTVC",
-            "cells": [
-              "RTVC\",\"sector"
-            ],
-            "numeric": [],
-            "rowText": "RTVC\",\"sector",
             "fallback": true
           }
         }
