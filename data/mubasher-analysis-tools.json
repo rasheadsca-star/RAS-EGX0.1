@@ -1,12 +1,12 @@
 {
   "ok": true,
   "engine": "v10_0_mubasher_alternative_sources_loop",
-  "generatedAt": "2026-12-28T22:34:56.197Z",
+  "generatedAt": "2026-12-29T16:35:17.049Z",
   "summary": {
     "sources": 6,
     "sourcesOk": 5,
-    "currentSourcesOk": 1,
-    "staleFallbackSources": 4,
+    "currentSourcesOk": 0,
+    "staleFallbackSources": 5,
     "totalRows": 937,
     "uniqueSymbols": 222
   },
@@ -71,9 +71,9 @@
       "ok": false,
       "currentRunOk": false,
       "staleFallback": false,
-      "httpStatus": 404,
+      "httpStatus": 403,
       "count": 0,
-      "error": "no rows parsed; status 404",
+      "error": "no rows parsed; status 403",
       "attempt": 1
     },
     {
@@ -82,11 +82,11 @@
       "title": "Mubasher EGX Price Board",
       "url": "https://www.mubasher.info/markets/EGX",
       "ok": true,
-      "currentRunOk": true,
-      "staleFallback": false,
+      "currentRunOk": false,
+      "staleFallback": true,
       "httpStatus": 200,
       "count": 17,
-      "error": "",
+      "error": "current source unavailable; preserved last good rows",
       "attempt": 1
     }
   ],
@@ -166,7 +166,7 @@
       "symbol": "ABUK",
       "name": "أبو قير للأسمدة",
       "sourceCount": 4,
-      "currentExternalSourceCount": 1,
+      "currentExternalSourceCount": 0,
       "sources": {
         "volume": {
           "sourceId": "mubasherVolume",
@@ -234,8 +234,8 @@
         "priceBoard": {
           "sourceId": "mubasherPrices",
           "title": "Mubasher EGX Price Board",
-          "currentRunOk": true,
-          "staleFallback": false,
+          "currentRunOk": false,
+          "staleFallback": true,
           "row": {
             "symbol": "ABUK",
             "sourceId": "mubasherPrices",
@@ -256,7 +256,7 @@
       "symbol": "ACAMD",
       "name": "العربية لإدارة وتطوير الأصول",
       "sourceCount": 4,
-      "currentExternalSourceCount": 1,
+      "currentExternalSourceCount": 0,
       "sources": {
         "volume": {
           "sourceId": "mubasherVolume",
@@ -324,8 +324,8 @@
         "priceBoard": {
           "sourceId": "mubasherPrices",
           "title": "Mubasher EGX Price Board",
-          "currentRunOk": true,
-          "staleFallback": false,
+          "currentRunOk": false,
+          "staleFallback": true,
           "row": {
             "symbol": "ACAMD",
             "sourceId": "mubasherPrices",
@@ -5326,7 +5326,7 @@
       "symbol": "ELEC",
       "name": "الكابلات الكهربائية المصرية",
       "sourceCount": 4,
-      "currentExternalSourceCount": 1,
+      "currentExternalSourceCount": 0,
       "sources": {
         "volume": {
           "sourceId": "mubasherVolume",
@@ -5394,8 +5394,8 @@
         "priceBoard": {
           "sourceId": "mubasherPrices",
           "title": "Mubasher EGX Price Board",
-          "currentRunOk": true,
-          "staleFallback": false,
+          "currentRunOk": false,
+          "staleFallback": true,
           "row": {
             "symbol": "ELEC",
             "sourceId": "mubasherPrices",
@@ -8709,7 +8709,7 @@
       "symbol": "MASR",
       "name": "مدينة مصر للإسكان والتعمير",
       "sourceCount": 4,
-      "currentExternalSourceCount": 1,
+      "currentExternalSourceCount": 0,
       "sources": {
         "volume": {
           "sourceId": "mubasherVolume",
@@ -8777,8 +8777,8 @@
         "priceBoard": {
           "sourceId": "mubasherPrices",
           "title": "Mubasher EGX Price Board",
-          "currentRunOk": true,
-          "staleFallback": false,
+          "currentRunOk": false,
+          "staleFallback": true,
           "row": {
             "symbol": "MASR",
             "sourceId": "mubasherPrices",
@@ -9962,7 +9962,7 @@
       "symbol": "MPCI",
       "name": "ممفيس للأدوية",
       "sourceCount": 4,
-      "currentExternalSourceCount": 1,
+      "currentExternalSourceCount": 0,
       "sources": {
         "volume": {
           "sourceId": "mubasherVolume",
@@ -10030,8 +10030,8 @@
         "priceBoard": {
           "sourceId": "mubasherPrices",
           "title": "Mubasher EGX Price Board",
-          "currentRunOk": true,
-          "staleFallback": false,
+          "currentRunOk": false,
+          "staleFallback": true,
           "row": {
             "symbol": "MPCI",
             "sourceId": "mubasherPrices",
